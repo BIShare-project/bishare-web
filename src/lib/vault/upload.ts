@@ -146,7 +146,7 @@ export class Uploader {
     return this.items.some((i) => i.state === "queued" || i.state === "preparing" || i.state === "sending" || i.state === "finishing");
   }
 
-  /** Files into [parent]; names that are taken get " (1)" when they are committed. */
+  /** Files into [parent], each under its own name exactly, even when the folder has one by that name (as Google Drive does). */
   add(files: File[], parent: string | null): void {
     for (const file of files) {
       const id = generateObjectId();
@@ -288,7 +288,7 @@ export class Uploader {
       // 5. Commit with the sealed metadata, then the thumbnail.
       this.set(item.id, { state: "finishing" });
       const objectId = generateObjectId();
-      const name = this.index.freeName(item.parent, file.name);
+      const name = file.name;
       const meta: ObjectMeta = { kind: "file", name, parent: item.parent, mtimeMs, size: file.size, mime, fileKey, hash };
       await retry(async () => this.client.complete(r.uploadId, { objectId, encMeta: await this.ops.seal(objectId, meta), ...(parts ? { parts } : {}) }));
       job.uploadId = undefined;
@@ -365,8 +365,8 @@ export class Uploader {
   private async link(job: Job, holder: DriveObject, mime: string, mtimeMs: number): Promise<boolean> {
     if (!holder.blobId || !holder.fileKey) return false;
     const objectId = generateObjectId();
-    const name = this.index.freeName(job.item.parent, job.file.name);
-    const meta = metaOf(holder, { name, parent: job.item.parent, mtimeMs, mime });
+    // The holder's Live Photo group is its own, not this file's.
+    const meta = metaOf(holder, { name: job.file.name, parent: job.item.parent, mtimeMs, mime, liveGroup: undefined });
     const r = await this.client.ops([{ opId: `link-${objectId}`, type: "link", objectId, encMeta: await this.ops.seal(objectId, meta), blobId: holder.blobId }]);
     const res = r.results[0];
     if (!res?.ok && res?.code === "VAULT_BLOB_NOT_FOUND") return false;

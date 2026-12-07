@@ -407,7 +407,12 @@ export interface ObjectMeta {
   hash?: Uint8Array;
   /** "deflate" when the blob holds the bytes compressed (files); size and hash stay those of the file. */
   compression?: "deflate";
+  /** The photo and the motion of one Live Photo carry the same group (files); kept through rename and move. */
+  liveGroup?: string;
 }
+
+/** A Live Photo group: 1 to 64 of A-Z a-z 0-9 - _ (VAULT-SPEC "Live Photos"). */
+const LIVE_GROUP = /^[A-Za-z0-9_-]{1,64}$/;
 
 function validateMeta(m: ObjectMeta): void {
   if (!m.name) throw new VaultError("bad_meta", "empty name");
@@ -421,6 +426,7 @@ function validateMeta(m: ObjectMeta): void {
     if (m.fileKey?.length !== KEY_SIZE) throw new VaultError("bad_meta", "file without file key");
     if (m.hash?.length !== 32) throw new VaultError("bad_meta", "file without hash");
     if (m.compression !== undefined && m.compression !== "deflate") throw new VaultError("bad_meta", "unknown compression");
+    if (m.liveGroup !== undefined && !LIVE_GROUP.test(m.liveGroup)) throw new VaultError("bad_meta", "bad live group");
   } else if (m.kind !== "dir") {
     throw new VaultError("bad_meta", "unknown kind");
   }
@@ -436,6 +442,7 @@ export function metaToJson(m: ObjectMeta): string {
     wire.fk = b64u(m.fileKey!);
     wire.h = b64u(m.hash!);
     if (m.compression) wire.z = m.compression;
+    if (m.liveGroup !== undefined) wire.lg = m.liveGroup;
   }
   return JSON.stringify(wire);
 }
@@ -489,6 +496,8 @@ export function metaFromJson(json: string): ObjectMeta {
       if (j.z !== "deflate") throw new VaultError("bad_meta", "unknown compression");
       meta.compression = "deflate";
     }
+    // A group that does not parse is dropped, not refused: only the pairing is lost.
+    if (typeof j.lg === "string" && LIVE_GROUP.test(j.lg)) meta.liveGroup = j.lg;
   }
   validateMeta(meta);
   return meta;

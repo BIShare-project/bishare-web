@@ -27,6 +27,8 @@ export function metaOf(o: DriveObject, change: Partial<ObjectMeta> = {}): Object
     m.fileKey = o.fileKey;
     m.hash = o.hash;
     if (o.compression) m.compression = o.compression;
+    // A Live Photo half stays one through rename, move and copy.
+    if (o.liveGroup) m.liveGroup = o.liveGroup;
   }
   return { ...m, ...change };
 }
@@ -69,7 +71,7 @@ export class DriveOps {
   async mkdir(name: string, parent: string | null): Promise<string> {
     if (!validName(name)) throw new DriveApiError(422, "VAULT_BAD_NAME", "Not a valid name");
     const id = generateObjectId();
-    const meta: ObjectMeta = { kind: "dir", name: this.index.freeName(parent, name.trim()), parent, mtimeMs: Date.now() };
+    const meta: ObjectMeta = { kind: "dir", name: name.trim(), parent, mtimeMs: Date.now() };
     await this.send([{ opId: opId(), type: "mkdir", objectId: id, encMeta: await this.seal(id, meta) }]);
     return id;
   }
@@ -78,8 +80,8 @@ export class DriveOps {
     name = name.trim();
     if (!validName(name)) throw new DriveApiError(422, "VAULT_BAD_NAME", "Not a valid name");
     const o = this.object(id);
+    // Kept exactly, even when a sibling has it (as Google Drive does).
     if (name === o.name) return;
-    if (name.toLowerCase() !== o.name.toLowerCase()) name = this.index.freeName(o.parent, name);
     await this.send([{ opId: opId(), type: "meta", objectId: id, encMeta: await this.seal(id, metaOf(o, { name })) }]);
   }
 
@@ -90,13 +92,10 @@ export class DriveOps {
       if (ids.some((id) => above.has(id))) throw new DriveApiError(409, "VAULT_MOVE_INTO_ITSELF", "A folder cannot go into itself");
     }
     const ops: Op[] = [];
-    const taken = new Set<string>();
     for (const id of ids) {
       const o = this.object(id);
       if (o.parent === parent) continue;
-      const name = this.index.freeName(parent, o.name, taken);
-      taken.add(name.toLowerCase());
-      ops.push({ opId: opId(), type: "meta", objectId: id, encMeta: await this.seal(id, metaOf(o, { name, parent })) });
+      ops.push({ opId: opId(), type: "meta", objectId: id, encMeta: await this.seal(id, metaOf(o, { parent })) });
     }
     if (ops.length) await this.send(ops);
   }
@@ -110,7 +109,8 @@ export class DriveOps {
     const ops: Op[] = [];
     const taken = new Set<string>();
     const copyOne = async (o: DriveObject, into: string | null, top: boolean) => {
-      const name = top ? this.index.freeName(into, o.name, taken) : o.name;
+      // A copy keeps its name, except beside its original (same folder), where " (1)" tells them apart.
+      const name = top && into === o.parent ? this.index.freeName(into, o.name, taken) : o.name;
       if (top) taken.add(name.toLowerCase());
       const id = generateObjectId();
       const meta = metaOf(o, { name, parent: into });

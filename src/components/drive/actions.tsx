@@ -91,9 +91,24 @@ export function useActions() {
         }
         // Several, or a folder: one zip, folders kept.
         const entries: { o: DriveObject; path: string }[] = [];
+        // Two items may share a name in the Drive; inside one zip folder they cannot.
+        const used = new Map<string, Set<string>>();
+        const unique = (prefix: string, name: string) => {
+          const seen = used.get(prefix) ?? new Set<string>();
+          used.set(prefix, seen);
+          const dot = name.lastIndexOf(".");
+          const [stem, ext] = dot > 0 ? [name.slice(0, dot), name.slice(dot)] : [name, ""];
+          let out = name;
+          for (let n = 1; seen.has(out.toLowerCase()); n++) out = `${stem} (${n})${ext}`;
+          seen.add(out.toLowerCase());
+          return out;
+        };
         const walk = (o: DriveObject, prefix: string) => {
-          if (o.kind === "file") entries.push({ o, path: prefix + o.name });
-          else for (const c of index.children(o.id)) walk(c, `${prefix}${o.name}/`);
+          if (o.kind === "file") entries.push({ o, path: prefix + unique(prefix, o.name) });
+          else {
+            const dir = `${prefix}${unique(prefix, o.name)}/`;
+            for (const c of index.children(o.id)) walk(c, dir);
+          }
         };
         for (const o of objs) walk(o, "");
         const total = entries.reduce((a, e) => a + (e.o.size ?? 0), 0);
