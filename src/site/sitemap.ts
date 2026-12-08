@@ -19,6 +19,7 @@ const ROUTES: Array<{
   { path: "/airdrop-for-windows", priority: 0.9, changeFrequency: "monthly" },
   { path: "/airdrop-alternative", priority: 0.9, changeFrequency: "monthly" },
   { path: "/send-files-iphone-to-android", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/send-video-iphone-to-android", priority: 0.9, changeFrequency: "monthly" },
   { path: "/send-files-android-to-iphone", priority: 0.9, changeFrequency: "monthly" },
   { path: "/transfer-files-pc-to-phone", priority: 0.9, changeFrequency: "monthly" },
   { path: "/transfer-files-phone-to-pc", priority: 0.9, changeFrequency: "monthly" },

@@ -13,14 +13,15 @@ import { ArrowUpRight } from "@/ui/icons";
 // slug (without leading slash) → curated related siblings.
 const CLUSTER: Record<string, string[]> = {
   "airdrop-for-windows": ["airdrop-not-working", "airdrop-alternative", "airdrop-online", "share-files-mac-to-windows", "transfer-files-iphone-to-pc", "transfer-photos-from-iphone-to-pc"],
-  "airdrop-for-android": ["how-to-airdrop", "airdrop-alternative", "airdrop-for-windows", "send-files-iphone-to-android", "nearby-share-alternative", "android-file-transfer-mac"],
+  "airdrop-for-android": ["how-to-airdrop", "airdrop-alternative", "airdrop-for-windows", "send-files-iphone-to-android", "send-video-iphone-to-android", "nearby-share-alternative", "android-file-transfer-mac"],
   "airdrop-alternative": ["airdrop-not-working", "airdrop-online", "airdrop-for-windows", "airdrop-for-android", "send-files-iphone-to-android", "best-file-sharing-app", "localsend-alternative"],
   "wetransfer-alternative": ["send-large-files", "firefox-send-alternative", "smash-alternative", "share-files-without-account"],
   "snapdrop-alternative": ["sharedrop-alternative", "airdrop-online", "localsend-alternative", "nearby-share-alternative", "best-file-sharing-app", "wormhole-alternative", "shareit-alternative"],
   "sharedrop-alternative": ["snapdrop-alternative", "airdrop-online", "nearby-share-alternative", "shareit-alternative", "wetransfer-alternative"],
   "nearby-share-alternative": ["airdrop-for-android", "shareit-alternative", "snapdrop-alternative", "airdrop-alternative", "android-file-transfer-mac"],
   "shareit-alternative": ["nearby-share-alternative", "airdrop-for-android", "send-anywhere-alternative", "sharedrop-alternative"],
-  "send-files-iphone-to-android": ["send-files-android-to-iphone", "airdrop-alternative", "airdrop-for-android", "transfer-files-pc-to-phone"],
+  "send-files-iphone-to-android": ["send-video-iphone-to-android", "send-files-android-to-iphone", "airdrop-alternative", "airdrop-for-android", "transfer-files-pc-to-phone"],
+  "send-video-iphone-to-android": ["send-files-iphone-to-android", "airdrop-for-android", "send-large-files", "airdrop-online", "send-files-android-to-iphone"],
   "send-files-android-to-iphone": ["send-files-iphone-to-android", "airdrop-for-android", "nearby-share-alternative", "airdrop-alternative", "transfer-files-to-ipad"],
   "transfer-files-pc-to-phone": ["transfer-files-phone-to-pc", "share-files-mac-to-windows", "send-large-files", "airdrop-for-windows", "transfer-files-to-ipad"],
   "transfer-files-phone-to-pc": ["transfer-files-iphone-to-pc", "android-file-transfer-mac", "transfer-photos-from-iphone-to-pc", "airdrop-for-windows", "transfer-files-pc-to-phone", "share-files-mac-to-windows", "wifi-file-transfer"],

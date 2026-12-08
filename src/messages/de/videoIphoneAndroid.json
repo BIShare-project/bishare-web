@@ -1,0 +1,336 @@
+{
+  "meta": {
+    "title": "Video vom iPhone auf Android senden ohne Qualitätsverlust (2026)",
+    "description": "Senden Sie ein Video vom iPhone auf Android, ohne dass es unscharf wird: AirDrop an Quick Share, iCloud- oder Google-Fotos-Links, WhatsApp als Dokument oder direkt hier."
+  },
+  "hero": {
+    "eyebrow": "iPhone → Android · Video",
+    "title": "So senden Sie ein Video vom iPhone auf Android",
+    "body": "Den Clip zu senden ist leicht. Schwerer ist, dass er genauso aussieht wie auf dem iPhone: Die meisten gängigen Wege verkleinern das Video still und leise auf dem Weg zum Android-Handy, und manche liefern eine Datei, die das Handy schlecht abspielt. Diese Anleitung zeigt für jeden Weg, <strong>was wirklich ankommt</strong>, und enthält ein eigenes Sende-Tool: Öffnen Sie diese Seite auf beiden Handys, und die Originaldatei geht direkt hinüber. <highlight>Kostenlos, ohne Konto und ohne Installation auf einem der beiden Geräte.</highlight>",
+    "ctaPrimary": "BIShare kostenlos holen",
+    "ctaSecondary": "So funktioniert es"
+  },
+  "updated": "Aktualisiert im Dezember 2026 · Quick-Share-Geräteliste geprüft am 8. Dezember 2026",
+  "disclosure": "Wir entwickeln BIShare, das Sende-Tool auf dieser Seite und einen der Wege unten. Wo eine eingebaute Option besser ist, steht das hier: Auf einem Handy der Quick-Share-Liste braucht AirDrop keine Webseite.",
+  "try": {
+    "title": "Video direkt von dieser Seite senden",
+    "body": "Öffnen Sie diese Seite in Safari auf dem iPhone und in Chrome auf dem Android-Handy, beide im selben WLAN. Starten Sie auf beiden In der Nähe und tippen Sie auf den Namen des Android-Handys. Damit das Original unverändert ankommt, sichern Sie das Video zuerst in Dateien und wählen es über Datei auswählen: Safari gibt einer Webseite eine umgewandelte Kopie von allem, was direkt aus der Fotomediathek kommt. Verschiedene Netzwerke? Wechseln Sie zu Privater Code.",
+    "start": "In der Nähe hier starten",
+    "note": "Nach dem Start ist dieses Gerät für andere in deinem Netz sichtbar, die BIShare geöffnet haben, bis du den Tab schließt.",
+    "full": "Vollständigen Versand öffnen",
+    "off": "In der Nähe ist im Moment abgeschaltet. Der vollständige Versand funktioniert weiterhin."
+  },
+  "quick": {
+    "title": "Kurze Antwort",
+    "items": [
+      "<strong>Beide Handys vor Ihnen, gleiches WLAN:</strong> Nutzen Sie das Tool oben, Safari auf dem iPhone und Chrome auf Android. Wählen Sie den Clip aus der Dateien-App statt aus der Mediathek, dann geht das Original ohne App und ohne Upload auf einen Server hinüber.",
+      "<strong>Gegenüber ein aktuelles Pixel, Galaxy S oder Galaxy Z:</strong> AirDrop erreicht es. Stellen Sie AirDrop auf dem iPhone auf „Für alle für 10 Minuten“ und teilen Sie den Clip aus Fotos wie an einen Mac.",
+      "<strong>Die andere Person ist woanders:</strong> Senden Sie einen Link statt der Datei. BIShare-Links fassen bis zu 100 GB, und „iCloud-Link kopieren“ in Fotos hält ein Video 30 Tage lang abrufbar.",
+      "<strong>Nur WhatsApp gemeinsam:</strong> Hängen Sie den Clip als Dokument an, nicht als Video. Als Video gilt eine Grenze von 100 MB und 720p, als Dokument geht er bis 2 GB unverändert durch.",
+      "<strong>Verzichten Sie auf die einfache SMS:</strong> Nachrichten erreicht Android per RCS oder MMS, und laut Apple kann der Clip unterwegs umgewandelt werden. Gut zum Anschauen, nicht zum Aufbewahren.",
+      "<strong>Ton ja, Bild nein, oder blasse Farben:</strong> Der Clip ist 4K-HEVC oder HDR. Die Lösung steht weiter unten bei den Einstellungen."
+    ]
+  },
+  "blurry": {
+    "title": "Warum iPhone-Videos auf Android schlechter aussehen",
+    "body": "Die Unschärfe kommt selten vom Android-Handy. Sie kommt vom Übertragungsweg, der den Clip neu kodiert, um Daten zu sparen, oder ein Format liefert, mit dem das Handy schlecht umgehen kann. Diese sechs Ursachen erklären fast jeden Fall.",
+    "items": {
+      "0": {
+        "h": "Messenger kodieren alles neu, was als Video gesendet wird",
+        "b": "Laut WhatsApp-Hilfe liegt die Standardgrenze bei schneller Verbindung bei 100 MB und 720p, bei langsamer bei 64 MB und 480p. Ein Clip in 4K kommt mit einem Bruchteil seiner Auflösung an. Telegram macht dasselbe mit allem, was als Video statt als Datei geht."
+      },
+      "1": {
+        "h": "SMS war nie für Video gedacht",
+        "b": "Seit iOS 18 spricht Nachrichten mit Android-Handys per RCS, sofern der Mobilfunkanbieter es unterstützt, und fällt sonst auf MMS zurück. Die MMS-Grenzen legen die Anbieter fest, und sie liegen weit unter der Größe eines normalen Clips, also wird das Video stark komprimiert. RCS ist großzügiger, doch weder Apple noch Google nennen eine Größe, die garantiert unverändert ankommt."
+      },
+      "2": {
+        "h": "Ein Cloud-Backup behält womöglich eine verkleinerte Kopie",
+        "b": "Google Fotos rechnet im Modus Speicherplatz sparen laut eigener Hilfe jedes Video über 1080p auf 1080p herunter. Wird dieses Backup geteilt, bekommt die Person auf Android die verkleinerte Kopie. In Originalqualität behält Google die Auflösung, mit der gefilmt wurde."
+      },
+      "3": {
+        "h": "HDR-Material auf einem Bildschirm, der es nicht erwartet",
+        "b": "Auf unterstützten Modellen filmt das iPhone standardmäßig in Dolby Vision HDR. Spielt ein Handy oder eine App dieses HDR-Format nicht ab, kann das Bild flau, grau oder überbelichtet wirken, obwohl bei der Übertragung nichts verloren ging."
+      },
+      "4": {
+        "h": "HEVC in einer Größe, die das Handy nicht dekodiert",
+        "b": "Das iPhone nimmt ohne andere Einstellung in HEVC (H.265) auf. Die Android-Entwicklerdokumentation garantiert die HEVC-Dekodierung auf Handys nur bis Main Profile Level 3, also etwa 960 × 540. Aktuelle Handys schaffen weit mehr, doch ein älteres oder günstiges Modell kann ruckeln, ein stehendes Bild zeigen oder nur den Ton abspielen. H.264 dagegen unterstützt jede Android-Version."
+      },
+      "5": {
+        "h": "Eine Webseite bekommt eine umgewandelte Kopie aus der Mediathek",
+        "b": "Lässt Safari eine Seite ein Video aus der Fotomediathek wählen, fordert es von Fotos die kompatibelste Version an: H.264 und, wie Entwickler gemessen haben, oft eine geringere Auflösung. Für ein altes Android ist das praktisch, aber es ist nicht das Original. Derselbe Clip, über Datei auswählen aus der Dateien-App gewählt, kommt Byte für Byte bei der Seite an."
+      }
+    }
+  },
+  "methods": {
+    "title": "Sieben Wege, die das Originalvideo erhalten",
+    "consLabel": "Der Haken:",
+    "items": {
+      "0": {
+        "name": "Diese Seite (BIShare In der Nähe im Browser)",
+        "tag": "Gleiches WLAN, nichts installieren",
+        "facts": "Safari auf dem iPhone + Chrome auf Android · Originaldatei, wenn aus Dateien gewählt · keine Grenze außer freiem Speicher · Ende-zu-Ende-verschlüsselt · kostenlos",
+        "body": "Jedes Handy öffnet diese Seite, startet In der Nähe und sieht das andere mit Namen. Der Clip geht über Ihr eigenes Netzwerk direkt von Browser zu Browser, und auf Android wird er während des Empfangs in den Speicher geschrieben statt im Arbeitsspeicher gehalten, daher ist auch eine lange 4K-Datei kein Problem. Wählen Sie ihn über Datei auswählen (nachdem Sie ihn in Dateien gesichert haben), um das Original zu senden; aus der Mediathek gewählt, gibt Safari eine H.264-Kopie weiter, die jedes Android abspielt. <goTransfer>Das vollständige Sende-Tool</goTransfer> bietet zusätzlich Privater Code für zwei Handys in verschiedenen Netzwerken.",
+        "cons": "Lassen Sie Safari im Vordergrund und das iPhone entsperrt, bis der Balken voll ist; iOS pausiert eine Seite im Hintergrund. Gastnetzwerke, die Geräte voneinander trennen, brauchen Privater Code."
+      },
+      "1": {
+        "name": "AirDrop an Quick Share",
+        "tag": "Eingebaut, auf den von Google gelisteten Handys",
+        "facts": "Pixel 8a und neuer · Galaxy S24, S25, S26 · Z Fold6/Flip6 und neuer · einzelne Spitzenmodelle von OnePlus, OPPO, Xiaomi, HONOR und vivo · in Bluetooth-Reichweite",
+        "body": "Google hat Quick Share beigebracht, auf AirDrop zu antworten: Ein unterstütztes Android erscheint jetzt im AirDrop-Fenster des iPhones neben Macs in der Nähe. Vor dem Teilen steht das iPhone auf „Für alle für 10 Minuten“, und das Android-Handy muss von allen empfangen; auf einem Galaxy muss zusätzlich das Teilen mit Apple-Geräten an sein. Danach wählen Sie den Clip in Fotos und tippen auf das Handy. Unsere <goAirdropAndroid>AirDrop-Anleitung für Android</goAirdropAndroid> zeigt die Einstellungen jeder Marke.",
+        "cons": "Nur für Modelle der Liste; ein Galaxy A, ein älteres Pixel und die meisten Mittelklasse-Handys fehlen. Laut Apple kann AirDrop außerdem ein kompatibleres Format senden, wenn der Empfänger HEVC nicht unterstützt."
+      },
+      "2": {
+        "name": "Ein BIShare-Link",
+        "tag": "Das Android-Handy ist woanders",
+        "facts": "Bis 100 GB · läuft nach 6, 12 oder 24 Stunden ab · vor dem Upload im Browser verschlüsselt · öffnet in Chrome",
+        "body": "Sichern Sie den Clip in Dateien, legen Sie ihn in Safari über Datei auswählen auf <goTransfer>bishare.app/transfer</goTransfer>, warten Sie, bis der Upload fertig ist, und schicken Sie den Link auf beliebigem Weg weiter. Die andere Person tippt darauf, und die Datei lädt im Browser genau so herunter, wie sie losging. Weil das Video schon auf dem iPhone versiegelt wird, können wir die Kopie auf unseren Servern nicht lesen.",
+        "cons": "Der Link funktioniert höchstens 24 Stunden: Er dient der Übergabe, nicht der Archivierung. Der Upload dauert so lange, wie Ihre Mobil- oder WLAN-Uploadrate es erlaubt."
+      },
+      "3": {
+        "name": "iCloud-Link aus Fotos",
+        "tag": "Auf dem iPhone eingebaut",
+        "facts": "Jeder Android-Browser · läuft nach 30 Tagen ab · jeder mit dem Link kann zusehen · iCloud-Fotos erforderlich",
+        "body": "Wählen Sie den Clip in Fotos, tippen Sie auf Teilen und dann auf „iCloud-Link kopieren“. Fügen Sie den Link in einen beliebigen Chat ein; auf Android öffnet er sich im Browser mit einer Download-Schaltfläche. iCloud-Fotos bewahrt Originalformat, Auflösung und Bildrate, und genau das gibt der Link weiter.",
+        "cons": "iCloud-Fotos muss aktiv sein, und laut Apple gibt es iCloud-Links nicht in allen Ländern oder Regionen. Wer den Link bekommt, kann das Video bis zum Ablauf ansehen."
+      },
+      "4": {
+        "name": "Google Fotos in Originalqualität",
+        "tag": "Wenn Sie es beide schon nutzen",
+        "facts": "Videos bis 10 GB · geteilter Link oder geteiltes Album · Google-Konto auf dem iPhone",
+        "body": "Installieren Sie Google Fotos auf dem iPhone, stellen Sie die Sicherung auf Originalqualität, lassen Sie den Clip hochladen und teilen Sie ihn als Link oder in einem geteilten Album. Viele Android-Handys haben Google Fotos bereits, und der Clip erscheint dort neben den eigenen Videos.",
+        "cons": "Im Modus Speicherplatz sparen wird alles über 1080p vorher verkleinert, prüfen Sie also die Einstellung vor dem Upload. Alles zählt gegen Ihren Google-Speicher."
+      },
+      "5": {
+        "name": "WhatsApp oder Telegram, als Datei",
+        "tag": "Der Messenger, den Sie schon haben",
+        "facts": "WhatsApp-Dokument: bis 2 GB · Telegram-Datei: 2 GB, mit Premium 4 GB · Konto auf beiden Handys",
+        "body": "Der Trick: Geben Sie der App eine Datei, kein Element aus der Galerie. Kopieren Sie den Clip zuerst in Dateien (Teilen, In Dateien sichern). WhatsApp: + tippen, Dokument, dann zur Datei navigieren. Telegram: Büroklammer, Datei. Die App überspringt so ihren Video-Encoder, und das Android-Handy bekommt die volle Auflösung und die Originaltonspur.",
+        "cons": "Wählen Sie den Clip versehentlich als Foto oder Video, wird er komprimiert. Ein WhatsApp-Dokument erscheint als Dateisymbol: Die Person muss zum Öffnen tippen, eine Vorschau gibt es nicht."
+      },
+      "6": {
+        "name": "Mail Drop",
+        "tag": "Ein großer Clip per E-Mail",
+        "facts": "Bis 5 GB pro Nachricht · der Empfänger hat 30 Tage zum Herunterladen · iCloud Mail oder die Mail-App des iPhones",
+        "body": "Hängen Sie das Video in der Mail-App des iPhones an und senden Sie es an eine beliebige Adresse, auch Gmail. Ist der Anhang für eine normale E-Mail zu groß, bietet Mail Mail Drop an: Die Datei geht in iCloud, und die Nachricht enthält einen Download-Link.",
+        "cons": "Eine Nachricht fasst höchstens 5 GB, und Apple begrenzt den gesamten Mail-Drop-Speicher auf 1 TB. Die Person muss die E-Mail finden und den Clip innerhalb von 30 Tagen laden."
+      }
+    }
+  },
+  "table": {
+    "title": "Welcher Weg was erhält",
+    "cols": {
+      "feature": "Was Sie bekommen",
+      "bishare": "BIShare (Seite oder Link)",
+      "quickshare": "AirDrop an Quick Share",
+      "icloud": "iCloud-Link",
+      "photos": "Google Fotos",
+      "whatsapp": "WhatsApp-Dokument",
+      "messages": "SMS"
+    },
+    "rows": {
+      "r0": "Originaldatei kommt an",
+      "r1": "Funktioniert mit jedem Android-Handy",
+      "r2": "Auf keinem Gerät etwas installieren",
+      "r3": "Funktioniert über Entfernung",
+      "r4": "Kein Konto nötig"
+    },
+    "note": "Geprüft im Dezember 2026. AirDrop an Quick Share funktioniert nur mit den von Google gelisteten Android-Handys, und laut Apple kann AirDrop zu einem kompatibleren Format wechseln, wenn der Empfänger kein HEVC abspielt. Google Fotos behält das Original nur in Originalqualität, WhatsApp nur, wenn der Clip als Dokument mit höchstens 2 GB geht. BIShare sendet das Original, wenn der Clip aus der Dateien-App gewählt wird, und erreicht ein entferntes Handy per Link oder Privater Code. Eine SMS läuft je nach Anbieter über RCS oder MMS."
+  },
+  "steps": {
+    "title": "Schritt für Schritt: vom iPhone auf Android über diese Seite",
+    "items": {
+      "0": {
+        "h": "Bringen Sie beide Handys ins selbe WLAN",
+        "b": "Das Netzwerk zu Hause oder im Büro passt. Ein Gastnetz oder Hotel-WLAN hindert Geräte oft daran, sich zu sehen; dann nutzen Sie Privater Code aus dem letzten Schritt."
+      },
+      "1": {
+        "h": "Sichern Sie das Video in Dateien",
+        "b": "Öffnen Sie den Clip in Fotos, tippen Sie auf Teilen und dann auf In Dateien sichern. Diese Kopie ist das Original; der Weg über die Mediathek in Safari würde der Seite eine umgewandelte Version geben."
+      },
+      "2": {
+        "h": "Öffnen Sie diese Seite auf beiden Handys und tippen Sie auf In der Nähe hier starten",
+        "b": "Safari auf dem iPhone, Chrome oder ein anderer aktueller Browser auf dem Android-Handy. Jedes bekommt einen Zufallsnamen, angezeigt als „Du bist …“, und sieht das andere einen Moment später."
+      },
+      "3": {
+        "h": "Senden",
+        "b": "Tippen Sie auf dem iPhone auf den Namen des Android-Handys, wählen Sie Datei auswählen und dann den gesicherten Clip. Tippen Sie auf dem Android-Handy auf Annehmen, und lassen Sie Safari auf dem iPhone offen, während sich der Balken füllt."
+      },
+      "4": {
+        "h": "Auf Android speichern oder einen Code nutzen",
+        "b": "Ist der Balken voll, tippen Sie auf dem Android-Handy auf Speichern, und der Clip landet in den Downloads. Haben sich die Handys nie gesehen, stellen Sie beide auf Privater Code, erstellen auf einem einen Code, geben ihn auf dem anderen ein und senden genauso."
+      }
+    }
+  },
+  "settings": {
+    "title": "iPhone-Einstellungen, die bestimmen, wie es auf Android aussieht",
+    "body": "Sie ändern, was die Kamera ab jetzt aufnimmt. Vorhandene Clips behalten ihr Format: Für sie nutzen Sie einen der Wege oben, der umwandelt, oder spielen sie in einer App ab, die HEVC und HDR beherrscht.",
+    "items": {
+      "0": {
+        "h": "Formate: Maximale Kompatibilität",
+        "b": "Einstellungen, Kamera, Formate. Laut Apple-Supportartikel nimmt das iPhone mit Maximale Kompatibilität ab dann Videos in H.264 statt HEVC auf. Die Dateien werden größer, aber jedes Android-Handy spielt sie ab. High Efficiency ist einen Tipp entfernt, wenn Sie wieder kleinere Dateien möchten."
+      },
+      "1": {
+        "h": "HDR-Video: aus für Clips, die Sie weitergeben",
+        "b": "Einstellungen, Kamera, Video aufnehmen, dann HDR-Video ausschalten (auf manchen Modellen heißt die Option nur HDR). Neue Clips werden im Standard-Dynamikumfang aufgenommen und sehen auf iPhone, Android und Laptop gleich aus."
+      },
+      "2": {
+        "h": "Auflösung und Bildrate",
+        "b": "Ebenfalls unter Video aufnehmen. 4K mit 60 fps füllt den Speicher am schnellsten und ist für ein altes Handy am schwersten zu dekodieren. Für einen Clip, der vor allem auf dem Handy läuft, reicht 1080p mit 30 fps völlig und macht die Datei um ein Vielfaches kleiner."
+      }
+    }
+  },
+  "special": {
+    "title": "Live Photos, HDR-Clips und andere Sonderfälle",
+    "body": "Manche iPhone-Videos brauchen einen Schritt mehr, damit sie auf der anderen Seite richtig erscheinen.",
+    "items": {
+      "0": {
+        "h": "Live Photos",
+        "b": "Ein Live Photo ist ein Standbild plus ein Drei-Sekunden-Clip, und Android-Handys zeigen meist nur das Bild. Öffnen Sie es in Fotos, tippen Sie auf Teilen und wählen Sie Als Video sichern; senden Sie das neue Video."
+      },
+      "1": {
+        "h": "Bereits in HDR gefilmte Clips",
+        "b": "HDR auszuschalten betrifft nur neue Aufnahmen. Einen vorhandenen Clip senden Sie über einen Weg, der ihn umwandeln kann (laut Apple AirDrop oder Nachrichten), oder die Person spielt ihn in einer HDR-fähigen App ab, etwa Google Fotos auf einem aktuellen Handy."
+      },
+      "2": {
+        "h": "4K-HEVC für ein älteres Handy",
+        "b": "Ist das Android-Handy ein paar Jahre alt oder ein Einsteigermodell, wählen Sie den Clip am einfachsten im Tool dieser Seite aus der Mediathek: Safari gibt dann eine H.264-Kopie weiter, die jedes Android abspielt. Auf der Empfangsseite dekodiert VLC HEVC per Software und spielt oft ab, was der eingebaute Player ablehnt."
+      },
+      "3": {
+        "h": "Viele Clips auf einmal",
+        "b": "Für einen Stapel ist ein Link besser. Wählen Sie alle Clips in Fotos und nutzen Sie „iCloud-Link kopieren“, oder legen Sie sie zusammen ins BIShare-Tool und teilen Sie einen einzigen Link für alles."
+      }
+    }
+  },
+  "fixes": {
+    "title": "Wenn das Video nicht ankommt oder nicht läuft",
+    "items": {
+      "0": {
+        "h": "Ton, aber kein Bild, oder ein stehendes Bild",
+        "b": "Das Android-Handy kann den HEVC-Strom in dieser Größe nicht dekodieren. Versuchen Sie VLC, das per Software dekodiert, oder senden Sie den Clip erneut aus der Mediathek über das Tool dieser Seite, das H.264 liefert."
+      },
+      "1": {
+        "h": "Blasse oder graue Farben",
+        "b": "Das ist HDR, als Standardvideo abgespielt. Nichts ist kaputt; spielen Sie es in einer HDR-fähigen App ab, oder schalten Sie HDR-Video auf dem iPhone für die nächsten Clips aus."
+      },
+      "2": {
+        "h": "Das Android-Handy erscheint nicht in AirDrop",
+        "b": "Prüfen Sie der Reihe nach: Das Modell steht auf Googles Liste, Bluetooth und WLAN sind auf beiden Seiten an, AirDrop auf dem iPhone zeigt „Für alle für 10 Minuten“, und Quick Share auf dem Android-Handy empfängt von allen. Auf einem Samsung muss außerdem das Teilen mit Apple-Geräten an sein."
+      },
+      "3": {
+        "h": "Die Handys sehen sich auf dieser Seite nicht",
+        "b": "Stellen Sie sicher, dass beide im selben Netzwerk sind und keines ein VPN nutzt. Erscheinen sie trotzdem nicht, trennt das Netzwerk wohl die Geräte: Wechseln Sie zu Privater Code, das zwischen zwei beliebigen Netzwerken funktioniert."
+      },
+      "4": {
+        "h": "Das Video ist da, aber nicht in der Galerie",
+        "b": "Downloads landen im Ordner Download. Die meisten Galerie-Apps zeigen ihn als eigenes Album; falls nicht, öffnen Sie Dateien, halten das Video gedrückt und verschieben es nach Movies oder DCIM."
+      }
+    }
+  },
+  "faq": {
+    "title": "Häufige Fragen",
+    "items": {
+      "0": {
+        "q": "Kann man ein Video per AirDrop vom iPhone auf Android senden?",
+        "a": "Ja, wenn das Android-Handy auf Googles Liste für Quick Share mit AirDrop steht: Pixel 8a und neuer, Galaxy S24 bis S26, aktuelle Galaxy-Z-Foldables und einzelne Spitzenmodelle von OnePlus, OPPO, Xiaomi, HONOR und vivo. Auf dem iPhone muss AirDrop auf „Für alle für 10 Minuten“ stehen, und die Handys müssen nah beieinander sein. Andere Android-Handys erscheinen nie in AirDrop."
+      },
+      "1": {
+        "q": "Warum sind Videos vom iPhone auf Android unscharf?",
+        "a": "Meist, weil der Übertragungsweg sie neu kodiert hat. WhatsApp sendet ein Galerievideo mit höchstens 720p, SMS läuft über RCS oder MMS mit engen Grenzen, und Google Fotos im Modus Speicherplatz sparen verkleinert alles über 1080p. Senden Sie den Clip als Dokument oder Datei, per Link oder direkt, dann kommt er so an, wie er gefilmt wurde."
+      },
+      "2": {
+        "q": "Wie sende ich ein Video vom iPhone auf Android ohne Qualitätsverlust?",
+        "a": "Nutzen Sie einen Weg, der die Datei selbst überträgt: AirDrop an ein unterstütztes Android, das BIShare-Tool auf dieser Seite mit dem Clip aus der Dateien-App, einen BIShare- oder iCloud-Link, Google Fotos in Originalqualität oder WhatsApp mit dem Clip als Dokument."
+      },
+      "3": {
+        "q": "Kann ich ein Video per Bluetooth vom iPhone auf Android senden?",
+        "a": "Nein. iOS sendet keine Dateien per Bluetooth an andere Handys, auch nicht an gekoppelte. AirDrop an Quick Share nutzt Bluetooth nur, um das andere Handy zu finden, und überträgt die Datei dann per WLAN."
+      },
+      "4": {
+        "q": "Wie groß darf ein Video vom iPhone auf Android höchstens sein?",
+        "a": "Das hängt vom Weg ab. WhatsApp nimmt 2 GB als Dokument, Telegram 2 GB oder mit Premium 4 GB, Mail Drop 5 GB, Google Fotos 10 GB pro Video und ein BIShare-Link 100 GB. Eine direkte Übertragung im selben WLAN, über diese Seite oder die BIShare-App, ist nur durch den freien Speicher des Android-Handys begrenzt."
+      },
+      "5": {
+        "q": "Warum hat ein iPhone-Video auf Android Ton, aber kein Bild?",
+        "a": "Das Handy kann das HEVC-Video in dieser Auflösung nicht dekodieren. Android garantiert HEVC auf Handys nur bis etwa 960 mal 540, während H.264 immer läuft. Versuchen Sie VLC oder Google Fotos, oder senden Sie einen Clip, der mit Einstellungen, Kamera, Formate auf Maximale Kompatibilität aufgenommen wurde."
+      },
+      "6": {
+        "q": "Muss ich auf einem der Handys eine App installieren?",
+        "a": "Für die meisten Wege nicht. Das Tool auf dieser Seite läuft in Safari und Chrome, Links öffnen sich in jedem Browser, und AirDrop an Quick Share ist auf unterstützten Handys eingebaut. Google Fotos, WhatsApp und Telegram brauchen ihre App."
+      },
+      "7": {
+        "q": "Verliert ein Video per SMS an ein Android-Handy an Qualität?",
+        "a": "Sehr oft ja. Nachrichten sendet an Android per RCS oder, ohne Unterstützung des Anbieters, per MMS, und laut Apple kann der Clip in ein kompatibleres Format umgewandelt werden. Nutzen Sie einen Link oder eine Dateiübertragung, wenn die Qualität zählt."
+      },
+      "8": {
+        "q": "Ist das Senden eines Videos über diese Seite privat?",
+        "a": "Im selben WLAN geht das Video Ende-zu-Ende-verschlüsselt direkt von Browser zu Browser und berührt nie unsere Server. Ein BIShare-Link wird vor dem Upload in Ihrem Browser verschlüsselt: Wir können die gespeicherte Kopie nicht lesen, und sie wird gelöscht, wenn der Link abläuft."
+      },
+      "9": {
+        "q": "Wo landet das Video auf dem Android-Handy?",
+        "a": "Im Ordner Download, bei jedem Browser-Weg. Die meisten Galerie-Apps zeigen diesen Ordner als Album. Falls nicht, verschieben Sie den Clip mit der Dateien-App nach Movies oder DCIM."
+      },
+      "10": {
+        "q": "Wie sende ich ein langes Video vom iPhone auf Android?",
+        "a": "Prüfen Sie zuerst die Größe in der Dateien-App und wählen Sie dann den Weg: bis 2 GB passt in ein WhatsApp-Dokument, bis 5 GB in Mail Drop, bis 10 GB in Google Fotos und bis 100 GB in einen BIShare-Link. Im selben WLAN hat das Tool dieser Seite keine Grenze außer dem freien Speicher."
+      },
+      "11": {
+        "q": "Warum ist das Video nach dem Senden aus Safari kleiner?",
+        "a": "Weil es aus der Fotomediathek gewählt wurde. Safari fordert von Fotos die kompatibelste Version des Clips an, in H.264 und manchmal mit geringerer Auflösung. Sichern Sie den Clip in der Dateien-App und wählen Sie ihn über Datei auswählen, dann geht das Original."
+      }
+    }
+  },
+  "cta": {
+    "title": "Behalten Sie die App für nächstes Mal",
+    "body": "Die Seite hilft im Moment. Mit BIShare auf beiden Handys gehen Videos, Fotos und ganze Ordner jederzeit in beide Richtungen, ohne einen Browser zu öffnen.",
+    "download": "BIShare herunterladen"
+  },
+  "a11y": {
+    "yes": "Ja",
+    "no": "Nein"
+  },
+  "art": {
+    "hero": {
+      "alt": "Ein iPhone sendet ein Video an ein Android-Handy, mit der Überschrift: Video vom iPhone auf Android senden, in voller Qualität.",
+      "title": "Video vom iPhone auf Android senden",
+      "sub": "Die Originaldatei, keine unscharfe Kopie",
+      "left": "iPhone",
+      "right": "Android"
+    },
+    "arrive": {
+      "alt": "Tabelle, was beim Android-Handy je nach Weg ankommt: Ein WhatsApp-Video kommt mit höchstens 720p, eine SMS wird umgewandelt, Google Fotos im Modus Speicherplatz sparen mit höchstens 1080p, während WhatsApp-Dokument, Google Fotos in Originalqualität, AirDrop an Quick Share und BIShare mit dem Clip aus Dateien die Originaldatei liefern.",
+      "title": "Was beim Android-Handy wirklich ankommt",
+      "sub": "Derselbe 4K-Clip, auf sieben Wegen gesendet",
+      "colRoute": "Weg",
+      "colGets": "Was ankommt",
+      "r0": "WhatsApp, als Video",
+      "g0": "Max. 720p, 100 MB",
+      "r1": "SMS (RCS oder MMS)",
+      "g1": "Umgewandelt, oft stark",
+      "r2": "Google Fotos, Speicherplatz sparen",
+      "g2": "Auf 1080p verkleinert",
+      "r3": "WhatsApp, als Dokument",
+      "g3": "Original, bis 2 GB",
+      "r4": "Google Fotos, Originalqualität",
+      "g4": "Original, bis 10 GB",
+      "r5": "AirDrop an Quick Share",
+      "g5": "Original (gelistete Handys)",
+      "r6": "BIShare, diese Seite oder Link",
+      "g6": "Original, aus Dateien gewählt",
+      "foot": "Quellen: Hilfeseiten von WhatsApp, Google Fotos und Apple, Dezember 2026"
+    },
+    "decide": {
+      "alt": "Entscheidungsbaum: Steht das Android-Handy auf Googles Quick-Share-Liste, AirDrop nutzen; sonst, wenn beide Handys im selben WLAN sind, über diese Seite senden; ist die Person weit weg, einen BIShare- oder iCloud-Link senden; am selben Ort in verschiedenen Netzwerken Privater Code nutzen und im Messenger den Clip als Dokument anhängen.",
+      "title": "Welcher Weg für dieses Video",
+      "sub": "Drei Fragen, von oben nach unten",
+      "yes": "Ja",
+      "no": "Nein",
+      "q1": "Steht das Android-Handy auf Googles AirDrop-Liste?",
+      "a1": "AirDrop, iPhone auf „Für alle für 10 Minuten“",
+      "q2": "Sind beide Handys im selben WLAN?",
+      "a2": "Über diese Seite senden, Safari an Chrome",
+      "q3": "Ist die andere Person weit weg?",
+      "a3": "Einen BIShare-Link oder iCloud-Link senden",
+      "a4": "Gleicher Ort, verschiedene Netzwerke? Privater Code auf dieser Seite nutzen. Im Messenger den Clip als Dokument anhängen"
+    }
+  }
+}

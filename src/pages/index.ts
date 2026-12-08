@@ -28,6 +28,7 @@ export const PAGES: Record<string, () => Promise<unknown>> = {
   "/send-anywhere-alternative": () => import("./send-anywhere-alternative"),
   "/send-files-android-to-iphone": () => import("./send-files-android-to-iphone"),
   "/send-files-iphone-to-android": () => import("./send-files-iphone-to-android"),
+  "/send-video-iphone-to-android": () => import("./send-video-iphone-to-android"),
   "/send-files-without-internet": () => import("./send-files-without-internet"),
   "/send-large-files": () => import("./send-large-files"),
   "/share-files-mac-to-windows": () => import("./share-files-mac-to-windows"),

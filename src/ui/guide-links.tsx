@@ -22,6 +22,7 @@ const GUIDES = {
   goSnapdrop: "/snapdrop-alternative",
   goMacWindows: "/share-files-mac-to-windows",
   goIphoneAndroid: "/send-files-iphone-to-android",
+  goVideoIphoneAndroid: "/send-video-iphone-to-android",
   goAndroidIphone: "/send-files-android-to-iphone",
   goPcPhone: "/transfer-files-pc-to-phone",
   goPhonePc: "/transfer-files-phone-to-pc",

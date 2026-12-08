@@ -44,6 +44,7 @@ const COLUMNS: Array<{
       links: [
         { labelKey: "ucWindows", href: "/airdrop-for-windows" },
         { labelKey: "ucIphoneAndroid", href: "/send-files-iphone-to-android" },
+        { labelKey: "ucVideoIphoneAndroid", href: "/send-video-iphone-to-android" },
         { labelKey: "ucAndroidIphone", href: "/send-files-android-to-iphone" },
         { labelKey: "ucPcToPhone", href: "/transfer-files-pc-to-phone" },
         { labelKey: "ucPhoneToPc", href: "/transfer-files-phone-to-pc" },
