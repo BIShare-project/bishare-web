@@ -10,8 +10,16 @@
     "ctaPrimary": "Dapatkan BIShare gratis",
     "ctaSecondary": "Cara kerjanya"
   },
-  "updated": "Diperbarui September 2026 · detail LocalSend dari repositori GitHub-nya, alternatif dicek bulan ini di situs masing-masing",
+  "updated": "Diperbarui Desember 2026 · detail LocalSend 1.19 dari rilis GitHub-nya, alternatif dicek bulan ini di situs masing-masing",
   "disclosure": "BIShare adalah produk kami, dan LocalSend adalah proyek yang kami hormati. Kalau semua transfer Anda terjadi di satu jaringan, LocalSend mungkin sudah cukup, dan halaman ini menyebutkan di mana ia unggul.",
+  "try": {
+    "title": "Kirim ala LocalSend, tanpa memasang apa pun",
+    "body": "Buka halaman ini di kedua perangkat, di browser apa pun yang baru, pada Wi-Fi yang sama. Mulai Terdekat di masing-masing: keduanya saling menemukan lewat nama, seperti perangkat LocalSend, lalu file langsung menyeberang dengan enkripsi end-to-end. Ponsel ke laptop, iPhone ke Linux, Android ke Mac, tanpa aplikasi di sisi mana pun. Kalau keduanya ada di jaringan berbeda, beralih ke Kode privat.",
+    "start": "Mulai Terdekat di sini",
+    "note": "Begitu dimulai, perangkat ini terlihat oleh orang lain di jaringan Anda yang sedang membuka BIShare, sampai tab ditutup.",
+    "full": "Buka halaman kirim lengkap",
+    "off": "Terdekat sedang dimatikan. Halaman kirim lengkap tetap bisa dipakai."
+  },
   "quick": {
     "title": "Jawaban singkat",
     "items": [
@@ -20,7 +28,8 @@
       "<strong>Ponsel sebagai remote untuk desktop Linux atau Windows:</strong> KDE Connect menambahkan clipboard bersama, notifikasi, dan kontrol media di atas transfer file.",
       "<strong><goLargeFiles>File raksasa antarperangkat milik sendiri lewat internet</goLargeFiles>:</strong> Blip mengirim ukuran berapa pun secara langsung dan melanjutkan setelah gangguan, gratis untuk penggunaan nonkomersial dengan akun.",
       "<strong>Komputer Linux Mint di jaringan rumah:</strong> Warpinator sudah terpasang dan tidak perlu disiapkan.",
-      "<strong>Rumah yang serba Apple, atau Android plus Windows:</strong> AirDrop dan <goNearby>Quick Share</goNearby> bawaan paling sedikit repotnya."
+      "<strong>Rumah yang serba Apple, atau Android plus Windows:</strong> AirDrop dan <goNearby>Quick Share</goNearby> bawaan paling sedikit repotnya.",
+      "<strong>LocalSend tanpa memasang apa pun:</strong> mulai Terdekat di halaman ini pada kedua browser. Perangkat di satu Wi-Fi saling menemukan lewat nama, dan kode privat menghubungkannya antarjaringan."
     ]
   },
   "limits": {
@@ -38,6 +47,10 @@
       "2": {
         "h": "Kenapa perangkat menghilang",
         "b": "Pendeteksian memakai multicast di port 53317. Router dengan isolasi AP atau klien, jaringan tamu, jaringan yang disetel Publik di Windows, firewall, dan VPN memblokirnya, itulah sebabnya keluhan paling umum tentang LocalSend adalah perangkat lain tidak pernah muncul."
+      },
+      "3": {
+        "h": "Yang berubah di LocalSend 1.18 dan 1.19",
+        "b": "Versi 1.18 (Agustus 2026) memindahkan urusan jaringan dan berkas ke inti Rust, lalu menambah alat baris perintah, IPv6, dan halaman terima lewat link, tempat browser di jaringan yang sama bisa mengunggah file ke perangkat Anda. Versi 1.19 (November 2026) menampilkan apakah tiap perangkat bisa dijangkau dari arah masuk dan keluar, menghadirkan lagi kode tagar singkat untuk menyambung ke perangkat lewat alamat, dan menambah paket rpm untuk Fedora. Tak satu pun membawa LocalSend keluar dari jaringan lokal."
       }
     }
   },
@@ -63,6 +76,28 @@
       }
     }
   },
+  "head": {
+    "title": "LocalSend vs PairDrop, KDE Connect, Warpinator, dan Blip",
+    "body": "Empat aplikasi ini paling sering disandingkan dengan LocalSend. Tiap pasangan di bawah menjelaskan kesamaannya, bedanya, dan mana yang sebaiknya dipakai.",
+    "items": {
+      "0": {
+        "h": "LocalSend vs PairDrop",
+        "b": "Keduanya open source, tanpa akun, dan langsung di satu jaringan. PairDrop tidak perlu dipasang karena hidup di tab browser, dan perangkat yang sudah dipasangkan tetap terjangkau di jaringan lain lewat relay TURN-nya. LocalSend butuh aplikasinya di sisi pengirim, tetapi jalan tanpa internet sama sekali dan lebih kuat untuk file yang sangat besar, karena tidak bergantung pada memori browser. Kiriman sesekali dari komputer orang lain cocok dengan PairDrop; pemakaian harian di rumah cocok dengan LocalSend."
+      },
+      "1": {
+        "h": "LocalSend vs KDE Connect",
+        "b": "LocalSend mengerjakan satu tugas, memindahkan file dan teks, dengan cara yang sama di semua sistem. KDE Connect memasangkan ponsel dengan komputer lalu menambah sinkron clipboard, notifikasi, kontrol media, dan input jarak jauh, meski aplikasi iOS-nya jauh lebih terbatas dibanding versi Android. Agar ponsel Android dan desktop Linux bekerja sebagai satu kesatuan, ambil KDE Connect; untuk sekadar memindahkan file di antara perangkat campuran, LocalSend lebih sederhana."
+      },
+      "2": {
+        "h": "LocalSend vs Warpinator",
+        "b": "Warpinator sudah terpasang di Linux Mint dan tidak perlu diatur antarmesin Mint. LocalSend punya aplikasi resmi untuk Windows, macOS, Android, dan iPhone selain Linux, sedangkan versi Windows dan Android Warpinator adalah porting komunitas dan tidak ada aplikasi iPhone. Begitu satu rumah memakai sistem campuran, LocalSend pilihan yang lebih aman. Keduanya tetap di jaringan lokal."
+      },
+      "3": {
+        "h": "LocalSend vs Blip",
+        "b": "Blip juga menjangkau perangkat Anda lewat internet, melanjutkan kiriman setelah koneksi putus, dan kini punya aplikasi Linux yang dipasang dari AUR, Nix, atau Snap Store. Blip bukan open source, mengikat setiap kiriman ke akun, dan untuk pekerjaan biayanya $25 per pengguna per bulan, ditagih tahunan. LocalSend open source, tanpa akun, dan hanya lokal. Untuk jaringan rumah, LocalSend; untuk file besar antarmesin milik sendiri di tempat berbeda, Blip."
+      }
+    }
+  },
   "methods": {
     "title": "Tujuh alternatif LocalSend, diurutkan",
     "consLabel": "Perlu diperhatikan:",
@@ -71,7 +106,7 @@
         "name": "BIShare",
         "tag": "Pilihan utama: transfer lokal ala LocalSend, plus link dan room untuk semua orang lain",
         "facts": "Aplikasi untuk iPhone, Android, Windows, macOS, dan Linux, plus akses browser ke link dan room · lisensi Apache 2.0 · antarperangkat di jaringan bersama, ukuran tak terbatas · link terenkripsi memuat 100 GB dan berlaku 6, 12, atau 24 jam · room dengan kode pendek · tanpa daftar",
-        "body": "Pasang BIShare di kedua perangkat dan keduanya saling terlihat di Wi-Fi bersama atau hotspot ponsel, sama seperti perangkat LocalSend; pilih salah satu dan file langsung berpindah, terenkripsi, tanpa batas ukuran. Kalau penerima tidak di dekat Anda, buat link saja: file dienkripsi sebelum keluar dari perangkat Anda, dan orang itu mengunduhnya di browser apa pun dalam 6, 12, atau 24 jam tanpa memasang apa pun. Untuk kelas, tim, atau keluarga, satu room mengumpulkan semua orang lewat satu kode pendek.",
+        "body": "Pasang BIShare di kedua perangkat dan keduanya saling terlihat di Wi-Fi bersama atau hotspot ponsel, sama seperti perangkat LocalSend; pilih salah satu dan file langsung berpindah, terenkripsi, tanpa batas ukuran. Kalau penerima tidak di dekat Anda, buat link saja: file dienkripsi sebelum keluar dari perangkat Anda, dan orang itu mengunduhnya di browser apa pun dalam 6, 12, atau 24 jam tanpa memasang apa pun. Untuk kelas, tim, atau keluarga, satu room mengumpulkan semua orang lewat satu kode pendek. Tanpa memasang apa pun, halaman ini melakukan hal yang sama di browser: mulai Terdekat di kedua perangkat lalu kirim.",
         "cons": "Link dan room mengandalkan server BIShare yang menyimpan data terenkripsi, jadi butuh koneksi internet, tidak seperti transfer LocalSend yang murni lokal. Belum ada aplikasi Fire OS."
       },
       "1": {
@@ -91,9 +126,9 @@
       "3": {
         "name": "Blip",
         "tag": "Terbaik untuk mengirim file raksasa antarperangkat milik sendiri lewat internet",
-        "facts": "Mac, Windows, iPhone, Android, belum ada aplikasi Linux · gratis untuk penggunaan nonkomersial, paket berbayar untuk bisnis · tanpa batas ukuran · melanjutkan setelah gangguan · akun dengan verifikasi email",
+        "facts": "Mac, Windows, iPhone, Android, Linux (AUR, Nix, atau Snap Store) · gratis untuk penggunaan nonkomersial, $25 per pengguna per bulan untuk bisnis, ditagih tahunan · tanpa batas ukuran · melanjutkan setelah gangguan · akun dengan verifikasi email",
         "body": "Blip mengirim file ukuran berapa pun langsung ke perangkat Anda yang lain, atau ke pengguna Blip lain, tanpa mengunggahnya dulu ke layanan penyimpanan. Kalau kedua sisi berada di satu jaringan lokal, jaringan itu yang dipakai, kalau tidak lewat internet, dan transfer dilanjutkan dari titik terakhir setelah koneksi putus atau laptop tertidur. Untuk memindahkan proyek video dari komputer studio ke komputer rumah, rasanya sangat mulus.",
-        "cons": "Bukan open source, butuh akun di kedua sisi, belum ada versi Linux, dan penggunaan bisnis butuh paket berbayar."
+        "cons": "Bukan open source, butuh akun di kedua sisi, dan penggunaan bisnis butuh paket berbayar."
       },
       "4": {
         "name": "Warpinator",
@@ -135,9 +170,10 @@
       "r2": "Penerima cukup memakai browser",
       "r3": "Bekerja tanpa koneksi internet",
       "r4": "Aplikasi iPhone native",
-      "r5": "Tidak perlu akun"
+      "r5": "Tidak perlu akun",
+      "r6": "Tidak perlu memasang apa pun di kedua perangkat"
     },
-    "note": "Per September 2026. BIShare menjangkau jaringan lain lewat link terenkripsi dan room, yang butuh internet, sementara transfer langsungnya bekerja offline di jaringan bersama atau hotspot. Link LocalSend hanya bisa dibuka di browser pada jaringan lokal yang sama. PairDrop menjangkau jaringan lain setelah dipasangkan dan butuh server signaling, jadi dihitung butuh internet; berjalan di Safari tetapi tanpa aplikasi iPhone native. Aplikasi iOS KDE Connect terbatas. Blip butuh akun di tiap perangkat. Versi Windows dan Android dari Warpinator tidak resmi."
+    "note": "Per Desember 2026. BIShare menjangkau jaringan lain lewat link terenkripsi dan room, yang butuh internet, sementara transfer langsungnya bekerja offline di jaringan bersama atau hotspot. Link LocalSend hanya bisa dibuka di browser pada jaringan lokal yang sama. PairDrop menjangkau jaringan lain setelah dipasangkan dan butuh server signaling, jadi dihitung butuh internet; berjalan di Safari tetapi tanpa aplikasi iPhone native. Aplikasi iOS KDE Connect terbatas. Blip butuh akun di tiap perangkat. Versi Windows dan Android dari Warpinator tidak resmi. BIShare tidak perlu dipasang bila memakai Terdekat di halaman ini atau di bishare.app/transfer; halaman terima lewat link milik LocalSend tetap butuh aplikasinya di perangkat penerima. Blip menambah aplikasi Linux sejak September."
   },
   "choose": {
     "title": "Alternatif mana untuk situasi apa",
@@ -153,7 +189,7 @@
       },
       "2": {
         "h": "Komputer tamu atau yang dikunci",
-        "b": "Gunakan jalur yang cukup lewat browser: PairDrop, atau link maupun room BIShare, supaya tidak perlu memasang apa pun di mesin yang bukan milik Anda."
+        "b": "Gunakan jalur yang cukup lewat browser: PairDrop, Terdekat di halaman ini, atau link maupun room BIShare, supaya tidak perlu memasang apa pun di mesin yang bukan milik Anda."
       },
       "3": {
         "h": "Ponsel dan desktop bekerja bersama seharian",
@@ -204,6 +240,10 @@
       "5": {
         "h": "Jaringan sama sekali tidak bisa diubah",
         "b": "Di Wi-Fi hotel, sekolah, atau kantor yang tidak Anda kendalikan, beralih ke cara yang tidak bergantung pada pendeteksian: link BIShare, kode pemasangan PairDrop, atau folder cloud."
+      },
+      "6": {
+        "h": "Baca pemeriksaan jangkauan milik LocalSend",
+        "b": "Sejak versi 1.19, LocalSend menampilkan untuk tiap perangkat apakah ia bisa dijangkau dari arah masuk dan keluar. Bila satu arah gagal, biasanya firewall di perangkat itu penyebabnya: di Windows, izinkan LocalSend untuk jaringan Private; di Mac, halaman pemecahan masalahnya punya tombol yang membuka pengaturan firewall."
       }
     }
   },
@@ -250,7 +290,7 @@
       },
       "5": {
         "q": "Alternatif LocalSend mana yang bisa antara iPhone dan Linux?",
-        "a": "BIShare punya aplikasi untuk keduanya, dan PairDrop berjalan di Safari serta browser Linux mana pun. KDE Connect punya aplikasi iOS dengan fitur lebih sedikit, sementara Warpinator dan Blip tidak menyediakan apa pun untuk pasangan itu."
+        "a": "BIShare punya aplikasi untuk keduanya, dan PairDrop berjalan di Safari serta browser Linux mana pun. KDE Connect punya aplikasi iOS dengan fitur lebih sedikit; Blip kini punya aplikasi untuk keduanya tetapi butuh akun, sementara Warpinator tidak punya aplikasi iPhone."
       },
       "6": {
         "q": "Bisakah mengirim file ke orang di kota lain seperti LocalSend tapi jarak jauh?",
@@ -270,7 +310,23 @@
       },
       "10": {
         "q": "LocalSend atau Blip: mana yang sebaiknya dipakai?",
-        "a": "Keduanya menyelesaikan masalah berbeda. LocalSend open source, tanpa akun, dan hanya bekerja di jaringan lokal, dengan aplikasi untuk semua sistem termasuk Linux. Blip tertutup kodenya dan butuh akun di kedua sisi, tetapi juga mengirim lewat internet dan melanjutkan setelah koneksi putus; tidak ada aplikasi Linux, dan penggunaan bisnis berbayar. BIShare ada di antaranya: open source, tanpa akun, langsung di jaringan lokal, ditambah tautan hingga 100 GB untuk siapa pun di tempat lain."
+        "a": "Keduanya menyelesaikan masalah berbeda. LocalSend open source, tanpa akun, dan hanya bekerja di jaringan lokal, dengan aplikasi untuk semua sistem termasuk Linux. Blip tertutup kodenya dan butuh akun di kedua sisi, tetapi juga mengirim lewat internet dan melanjutkan setelah koneksi putus; kini ada aplikasi Linux juga, dan penggunaan bisnis berbayar. BIShare ada di antaranya: open source, tanpa akun, langsung di jaringan lokal, ditambah tautan hingga 100 GB untuk siapa pun di tempat lain."
+      },
+      "11": {
+        "q": "LocalSend vs PairDrop: mana yang lebih baik?",
+        "a": "Untuk pemakaian rutin antarperangkat sendiri, LocalSend, karena jalan tanpa internet dan menangani file sangat besar tanpa bergantung pada browser. Untuk kiriman cepat dari komputer yang tidak boleh dipasangi apa pun, PairDrop, yang berjalan di browser dan bisa menjangkau perangkat berpasangan di jaringan lain."
+      },
+      "12": {
+        "q": "Apa beda LocalSend dan KDE Connect?",
+        "a": "LocalSend hanya memindahkan file dan teks, di sistem apa saja. KDE Connect menjadikan ponsel dan komputer satu pasangan dengan clipboard bersama, notifikasi, dan kendali jarak jauh, dan paling kuat antara Android dan Linux."
+      },
+      "13": {
+        "q": "LocalSend atau Warpinator untuk Linux?",
+        "a": "Antarmesin Linux Mint, Warpinator sudah terpasang dan cukup. Begitu PC Windows, Mac, atau iPhone ikut, LocalSend pilihan yang lebih baik, karena Warpinator tidak punya aplikasi iPhone dan versi Windows serta Android-nya tidak resmi."
+      },
+      "14": {
+        "q": "Apakah ada versi web LocalSend?",
+        "a": "Tidak ada yang bisa mengirim sendiri. LocalSend bisa membagikan file sebagai link yang dibuka browser di jaringan yang sama, dan sejak 1.18 browser bisa mengunggah ke perangkatnya, tetapi satu perangkat selalu menjalankan aplikasinya. Tanpa memasang apa pun di kedua sisi, pakai PairDrop atau mulai Terdekat di halaman ini pada kedua browser."
       }
     }
   },

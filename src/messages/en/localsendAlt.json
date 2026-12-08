@@ -10,8 +10,16 @@
     "ctaPrimary": "Get BIShare free",
     "ctaSecondary": "How it works"
   },
-  "updated": "Updated September 2026 · LocalSend details from its GitHub repository, alternatives checked on their own sites this month",
+  "updated": "Updated December 2026 · LocalSend 1.19 details from its GitHub releases, alternatives checked on their own sites this month",
   "disclosure": "BIShare is ours, and LocalSend is a project we respect. If every transfer happens on one network, LocalSend may be all you need, and this page says where it wins.",
+  "try": {
+    "title": "Send the LocalSend way, with nothing installed",
+    "body": "Open this page on both devices, in any current browser, on the same Wi-Fi. Start Nearby on each one: they find each other by name, as LocalSend devices do, and the files go straight across, encrypted end to end. Phone to laptop, iPhone to Linux, Android to Mac, with no app on either side. If the two are on different networks, switch to Private code.",
+    "start": "Start Nearby here",
+    "note": "Starting it makes this device visible to others on your network who have BIShare open, until you close the tab.",
+    "full": "Open the full sender",
+    "off": "Nearby is switched off at the moment. The full sender still works."
+  },
   "quick": {
     "title": "Quick answer",
     "items": [
@@ -20,7 +28,8 @@
       "<strong>Your phone as a remote for a Linux or Windows desktop:</strong> KDE Connect adds clipboard sync, notifications and media controls on top of file transfer.",
       "<strong><goLargeFiles>Huge files between your own devices across the internet</goLargeFiles>:</strong> Blip sends any size directly and resumes after interruptions, free for non-commercial use with an account.",
       "<strong>Linux Mint machines on a home network:</strong> Warpinator is already installed and needs no setup.",
-      "<strong>Apple-only or Android-and-Windows households:</strong> the built-in AirDrop and <goNearby>Quick Share</goNearby> are the least effort."
+      "<strong>Apple-only or Android-and-Windows households:</strong> the built-in AirDrop and <goNearby>Quick Share</goNearby> are the least effort.",
+      "<strong>LocalSend without installing anything:</strong> start Nearby on this page in both browsers. Devices on one Wi-Fi find each other by name, and a private code links them across networks."
     ]
   },
   "limits": {
@@ -38,6 +47,10 @@
       "2": {
         "h": "Why devices go missing",
         "b": "Discovery relies on multicast on port 53317. Routers with AP or client isolation, guest networks, Windows networks set to Public, firewalls and VPNs all block it, which is why the most common LocalSend complaint is simply that the other device never appears."
+      },
+      "3": {
+        "h": "What changed in LocalSend 1.18 and 1.19",
+        "b": "Version 1.18 (August 2026) moved networking and file handling to a Rust core and added a command-line tool, IPv6 and a receive via link page, where a browser on the same network can upload files to your device. Version 1.19 (November 2026) shows whether each device can be reached inbound and outbound, brings back short hashtag codes for connecting to a device by address, and adds an rpm package for Fedora. None of it takes LocalSend beyond the local network."
       }
     }
   },
@@ -63,6 +76,28 @@
       }
     }
   },
+  "head": {
+    "title": "LocalSend vs PairDrop, KDE Connect, Warpinator and Blip",
+    "body": "These four come up most often next to LocalSend. Each pair below says what the two share, where they part, and which one to keep.",
+    "items": {
+      "0": {
+        "h": "LocalSend vs PairDrop",
+        "b": "Both are open source, account-free and direct on one network. PairDrop installs nothing because it lives in a browser tab, and a paired device stays reachable on another network through its TURN relay. LocalSend needs its app on the sending side but runs with no internet at all and copes better with very large files, since nothing depends on a browser's memory. Occasional sends from machines you do not own suit PairDrop; daily use at home suits LocalSend."
+      },
+      "1": {
+        "h": "LocalSend vs KDE Connect",
+        "b": "LocalSend does one job, moving files and text, and does it the same way on every system. KDE Connect pairs a phone with a computer and adds clipboard sync, notifications, media controls and remote input, though its iOS app does far less than the Android one. To make an Android phone and a Linux desktop work as one, take KDE Connect; to get files across a mix of devices, LocalSend is simpler."
+      },
+      "2": {
+        "h": "LocalSend vs Warpinator",
+        "b": "Warpinator ships with Linux Mint and needs no setup between Mint machines. LocalSend has official apps for Windows, macOS, Android and iPhone as well as Linux, while Warpinator's Windows and Android versions are community ports and it has no iPhone app. Once a household mixes systems, LocalSend is the safer pick. Both stay on the local network."
+      },
+      "3": {
+        "h": "LocalSend vs Blip",
+        "b": "Blip also reaches your devices over the internet, resumes after a dropped connection and now offers a Linux app, installed from the AUR, Nix or the Snap Store. It is closed source, ties every transfer to an account and costs $25 per user a month, billed yearly, for work. LocalSend is open source, account-free and local only. For a home network, LocalSend; for big files between your own machines in different places, Blip."
+      }
+    }
+  },
   "methods": {
     "title": "Seven LocalSend alternatives, ranked",
     "consLabel": "Watch out for:",
@@ -71,7 +106,7 @@
         "name": "BIShare",
         "tag": "Top pick: LocalSend-style local transfers, plus a link and rooms for everyone else",
         "facts": "Apps for iPhone, Android, Windows, macOS and Linux, plus browser access to links and rooms · Apache 2.0 licence · device to device on a shared network, unlimited size · encrypted links hold 100 GB and last 6, 12 or 24 hours · rooms joined with a short code · no sign-up",
-        "body": "Install BIShare on both devices and they appear to each other on a shared Wi-Fi or a phone's hotspot, just as LocalSend devices do; pick one and the files go across directly, encrypted, with no size limit. When the recipient is not nearby, make a link instead: the files are encrypted before they leave your device, and the other person downloads in any browser within 6, 12 or 24 hours, without installing anything. For a class, a team or a family, a room collects everyone behind one short code.",
+        "body": "Install BIShare on both devices and they appear to each other on a shared Wi-Fi or a phone's hotspot, just as LocalSend devices do; pick one and the files go across directly, encrypted, with no size limit. When the recipient is not nearby, make a link instead: the files are encrypted before they leave your device, and the other person downloads in any browser within 6, 12 or 24 hours, without installing anything. For a class, a team or a family, a room collects everyone behind one short code. With nothing installed at all, this page does the same job in a browser: start Nearby on both devices and send.",
         "cons": "Links and rooms rely on BIShare's server to hold the encrypted data, so they need an internet connection, unlike a purely local LocalSend transfer. There is no Fire OS app."
       },
       "1": {
@@ -91,9 +126,9 @@
       "3": {
         "name": "Blip",
         "tag": "Best for sending huge files between your own devices across the internet",
-        "facts": "Mac, Windows, iPhone, Android, no Linux app yet · free for non-commercial use, paid plans for business · no size limit · resumes after interruptions · account with email verification",
+        "facts": "Mac, Windows, iPhone, Android, Linux (AUR, Nix or Snap Store) · free for non-commercial use, $25 per user a month for business, billed yearly · no size limit · resumes after interruptions · account with email verification",
         "body": "Blip sends files of any size straight to your other devices, or to other Blip users, without uploading them to a storage service first. It routes over the local network when both ends share one, falls back to the internet when they do not, and picks up where it left off after a dropped connection or a sleeping laptop. For moving a video project from a studio machine to a home one, it is remarkably smooth.",
-        "cons": "It is closed source, needs an account on both ends, has no Linux version, and business use requires a paid plan."
+        "cons": "It is closed source, needs an account on both ends, and business use requires a paid plan."
       },
       "4": {
         "name": "Warpinator",
@@ -135,9 +170,10 @@
       "r2": "Recipient can use just a browser",
       "r3": "Works with no internet connection",
       "r4": "Native iPhone app",
-      "r5": "No account needed"
+      "r5": "No account needed",
+      "r6": "Nothing to install on either device"
     },
-    "note": "As of September 2026. BIShare reaches other networks through encrypted links and rooms, which need internet, while its direct transfers work offline on a shared network or hotspot. LocalSend's share via link opens in a browser on the same local network only. PairDrop reaches other networks after pairing and needs its signalling server, so it counts as needing internet; it runs in Safari but has no native iPhone app. KDE Connect's iOS app is limited. Blip needs an account on each device. Warpinator's Windows and Android versions are unofficial."
+    "note": "As of December 2026. BIShare reaches other networks through encrypted links and rooms, which need internet, while its direct transfers work offline on a shared network or hotspot. LocalSend's share via link opens in a browser on the same local network only. PairDrop reaches other networks after pairing and needs its signalling server, so it counts as needing internet; it runs in Safari but has no native iPhone app. KDE Connect's iOS app is limited. Blip needs an account on each device. Warpinator's Windows and Android versions are unofficial. BIShare needs no install through Nearby on this page or on bishare.app/transfer; LocalSend's receive via link page still needs the app on the device that receives. Blip has added a Linux app since September."
   },
   "choose": {
     "title": "Which alternative for which situation",
@@ -153,7 +189,7 @@
       },
       "2": {
         "h": "A guest or locked-down computer",
-        "b": "Use a browser-only route: PairDrop, or a BIShare link or room, so nothing has to be installed on a machine you do not control."
+        "b": "Use a browser-only route: PairDrop, Nearby on this page, or a BIShare link or room, so nothing has to be installed on a machine you do not control."
       },
       "3": {
         "h": "Phone and desktop working together all day",
@@ -204,6 +240,10 @@
       "5": {
         "h": "You cannot change the network at all",
         "b": "On hotel, school or office Wi-Fi you do not control, switch to a route that does not depend on discovery: a BIShare link, a PairDrop pairing code or a cloud folder."
+      },
+      "6": {
+        "h": "Read LocalSend's own reachability check",
+        "b": "Since version 1.19, LocalSend shows for each device whether it can be reached inbound and outbound. When one direction fails, the firewall on that device is the usual cause: on Windows, allow LocalSend for Private networks; on a Mac, the troubleshooting page has a button that opens the firewall settings."
       }
     }
   },
@@ -250,7 +290,7 @@
       },
       "5": {
         "q": "Which LocalSend alternative works between iPhone and Linux?",
-        "a": "BIShare has apps for both, and PairDrop works in Safari and any Linux browser. KDE Connect has an iOS app with fewer features, and Warpinator and Blip have no option for that pair."
+        "a": "BIShare has apps for both, and PairDrop works in Safari and any Linux browser. KDE Connect has an iOS app with fewer features, and Blip now has apps for both but needs an account, and Warpinator has no iPhone app."
       },
       "6": {
         "q": "Can I send files to someone in another city like LocalSend but remote?",
@@ -270,7 +310,23 @@
       },
       "10": {
         "q": "LocalSend vs Blip: which one should I use?",
-        "a": "They solve different problems. LocalSend is open source, needs no account and works only on the local network, with apps for every system including Linux. Blip is closed source and needs an account on both ends, but it also sends over the internet and resumes after a dropped connection; it has no Linux app, and business use is paid. BIShare sits between them: open source, no account, direct on the local network, plus a link of up to 100 GB for anyone elsewhere."
+        "a": "They solve different problems. LocalSend is open source, needs no account and works only on the local network, with apps for every system including Linux. Blip is closed source and needs an account on both ends, but it also sends over the internet and resumes after a dropped connection; it now has a Linux app too, and business use is paid. BIShare sits between them: open source, no account, direct on the local network, plus a link of up to 100 GB for anyone elsewhere."
+      },
+      "11": {
+        "q": "LocalSend vs PairDrop: which is better?",
+        "a": "For regular use between your own devices, LocalSend, because it works offline and handles very large files without leaning on a browser. For a quick send from a computer where you cannot install anything, PairDrop, which runs in the browser and can reach a paired device on another network."
+      },
+      "12": {
+        "q": "What is the difference between LocalSend and KDE Connect?",
+        "a": "LocalSend only transfers files and text, on any system. KDE Connect turns a phone and a computer into a pair with shared clipboard, notifications and remote control, and is strongest between Android and Linux."
+      },
+      "13": {
+        "q": "LocalSend or Warpinator for Linux?",
+        "a": "Between Linux Mint machines, Warpinator is already installed and fine. As soon as a Windows PC, a Mac or an iPhone joins in, LocalSend is the better choice, since Warpinator has no iPhone app and its Windows and Android versions are unofficial."
+      },
+      "14": {
+        "q": "Is there a web version of LocalSend?",
+        "a": "Not one that sends on its own. LocalSend can share files as a link that a browser on the same network opens, and since 1.18 a browser can upload to it, but one device always runs the app. With nothing installed on either side, use PairDrop or start Nearby on this page in both browsers."
       }
     }
   },

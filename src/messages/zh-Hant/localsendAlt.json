@@ -10,8 +10,16 @@
     "ctaPrimary": "免費取得BIShare",
     "ctaSecondary": "運作方式"
   },
-  "updated": "2026年9月更新 · LocalSend資訊取自其GitHub儲存庫，各替代工具已於本月在官網確認",
+  "updated": "2026年12月更新 · LocalSend 1.19資訊取自其GitHub發行頁，各替代工具已於本月在官網確認",
   "disclosure": "BIShare是我們開發的，LocalSend是我們尊敬的專案。如果所有傳輸都在同一個網路裡完成，LocalSend可能就完全夠用，本頁也會清楚寫出它的優勢。",
+  "try": {
+    "title": "像LocalSend一樣傳送，什麼都不用裝",
+    "body": "在兩台裝置上用任何新版瀏覽器打開本頁，連同一個Wi-Fi。兩邊都啟動「附近裝置」：它們會像LocalSend裝置一樣依名稱找到對方，檔案以端對端加密直接傳過去。手機到筆電、iPhone到Linux、Android到Mac，兩邊都不必裝App。如果兩台裝置不在同一個網路，切換到「私密代碼」。",
+    "start": "在這裡啟動「附近裝置」",
+    "note": "啟動後，在你關閉分頁之前，同一網路中開著 BIShare 的人可以看到這台裝置。",
+    "full": "開啟完整的傳送頁面",
+    "off": "「附近裝置」目前已關閉。完整的傳送頁面仍可使用。"
+  },
   "quick": {
     "title": "快速回答",
     "items": [
@@ -20,7 +28,8 @@
       "<strong>把手機當成Linux或Windows電腦的遙控器：</strong>KDE Connect在檔案傳輸之外，還提供剪貼簿同步、通知和媒體控制。",
       "<strong><goLargeFiles>透過網際網路在自己的裝置之間傳超大檔案</goLargeFiles>：</strong>Blip不限大小直接傳送，中斷後可接續，非商業用途免費，但需要帳號。",
       "<strong>家用網路裡的Linux Mint電腦：</strong>Warpinator系統內建，不必設定。",
-      "<strong>全是Apple裝置，或Android加Windows的家庭：</strong>系統內建的AirDrop和<goNearby>Quick Share</goNearby>最省事。"
+      "<strong>全是Apple裝置，或Android加Windows的家庭：</strong>系統內建的AirDrop和<goNearby>Quick Share</goNearby>最省事。",
+      "<strong>不用安裝的LocalSend：</strong>在兩邊瀏覽器啟動本頁的「附近裝置」。同一個Wi-Fi下的裝置會依名稱互相找到，私密代碼還能跨網路連線。"
     ]
   },
   "limits": {
@@ -38,6 +47,10 @@
       "2": {
         "h": "裝置為什麼找不到",
         "b": "裝置搜尋仰賴連接埠53317上的多點傳送。開啟AP隔離或用戶端隔離的路由器、訪客網路、設為「公用」的Windows網路、防火牆和VPN都會擋住它，這也是為什麼LocalSend最常見的抱怨就是：對方裝置一直沒有出現。"
+      },
+      "3": {
+        "h": "LocalSend 1.18和1.19改了什麼",
+        "b": "1.18（2026年8月）把網路和檔案處理移到Rust核心，並新增命令列工具、IPv6和「透過連結接收」頁面：同一個網路中的瀏覽器可以透過這個頁面把檔案上傳到你的裝置。1.19（2026年11月）會顯示每台裝置在傳入和傳出方向是否可連線，恢復了依位址連線用的簡短井字號代碼，也新增了給Fedora用的rpm套件。這些都沒有讓LocalSend走出區域網路。"
       }
     }
   },
@@ -63,6 +76,28 @@
       }
     }
   },
+  "head": {
+    "title": "LocalSend對比PairDrop、KDE Connect、Warpinator和Blip",
+    "body": "這四款最常被拿來和LocalSend比較。每組對比都說明兩者的共同點、差異，以及該留下哪一個。",
+    "items": {
+      "0": {
+        "h": "LocalSend對比PairDrop",
+        "b": "兩者都開源、不需帳號，在同一個網路內直接傳輸。PairDrop在瀏覽器分頁裡執行，不必安裝，配對過的裝置還能透過它的TURN中繼在其他網路找到。LocalSend需要在傳送端安裝App，但完全不連網也能用，而且不靠瀏覽器記憶體，處理超大檔案更穩。偶爾在別人的電腦上傳送，選PairDrop；在家天天用，選LocalSend。"
+      },
+      "1": {
+        "h": "LocalSend對比KDE Connect",
+        "b": "LocalSend只做一件事：傳檔案和文字，而且在所有系統上都一樣。KDE Connect把手機和電腦配成一對，再加上剪貼簿同步、通知、媒體控制和遠端輸入，不過它的iOS App功能比Android版少很多。想讓Android手機和Linux桌機像一台裝置般配合，選KDE Connect；只想在各種裝置之間傳檔案，LocalSend比較簡單。"
+      },
+      "2": {
+        "h": "LocalSend對比Warpinator",
+        "b": "Warpinator隨Linux Mint預先安裝，Mint電腦之間不必設定。LocalSend除了Linux，還有Windows、macOS、Android和iPhone的官方App；而Warpinator的Windows版和Android版是社群移植，也沒有iPhone App。家裡系統一旦混用，LocalSend比較穩妥。兩者都只在區域網路內運作。"
+      },
+      "3": {
+        "h": "LocalSend對比Blip",
+        "b": "Blip也能透過網際網路連到你的裝置，斷線後可以接續，現在也推出了Linux版，可從AUR、Nix或Snap Store安裝。但它是閉源軟體，每次傳輸都綁定帳號，工作用途按年付費每位使用者每月25美元。LocalSend開源、不需帳號、只在本地。家用網路用LocalSend；在不同地點的自家電腦之間傳大檔案，用Blip。"
+      }
+    }
+  },
   "methods": {
     "title": "七款LocalSend替代工具排名",
     "consLabel": "注意：",
@@ -71,7 +106,7 @@
         "name": "BIShare",
         "tag": "首選：LocalSend式的本機傳輸，再加上給其他人的連結和房間",
         "facts": "提供iPhone、Android、Windows、macOS和Linux App，連結和房間也能用瀏覽器開啟 · Apache 2.0授權 · 同一個網路內裝置直傳，不限大小 · 加密連結容量100 GB，效期6、12或24小時 · 輸入短代碼就能進入房間 · 不必註冊",
-        "body": "在兩台裝置上安裝BIShare，它們就會在同一個Wi-Fi或手機熱點中互相出現，和LocalSend裝置一樣；選好一台，檔案就會加密後直接傳過去，沒有大小限制。接收者不在附近時，就改成建立連結：檔案在離開你的裝置之前就已加密，對方在6、12或24小時之內用任何瀏覽器就能下載，什麼都不必安裝。對一個班級、團隊或家庭來說，一個房間用一組短代碼就能把所有人聚在一起。",
+        "body": "在兩台裝置上安裝BIShare，它們就會在同一個Wi-Fi或手機熱點中互相出現，和LocalSend裝置一樣；選好一台，檔案就會加密後直接傳過去，沒有大小限制。接收者不在附近時，就改成建立連結：檔案在離開你的裝置之前就已加密，對方在6、12或24小時之內用任何瀏覽器就能下載，什麼都不必安裝。對一個班級、團隊或家庭來說，一個房間用一組短代碼就能把所有人聚在一起。如果什麼都不想裝，本頁就能在瀏覽器裡做到同樣的事：在兩台裝置上啟動「附近裝置」再傳送就好。",
         "cons": "連結和房間需要BIShare的伺服器保存加密資料，因此要連上網際網路，這點不同於純本機的LocalSend傳輸。沒有Fire OS App。"
       },
       "1": {
@@ -91,9 +126,9 @@
       "3": {
         "name": "Blip",
         "tag": "最適合透過網際網路在自己的裝置之間傳送超大檔案",
-        "facts": "Mac、Windows、iPhone、Android，尚無Linux App · 非商業用途免費，商業用途需付費方案 · 不限大小 · 中斷後可接續 · 需驗證電子郵件的帳號",
+        "facts": "Mac、Windows、iPhone、Android、Linux（AUR、Nix或Snap Store）· 非商業用途免費，商業用途按年付費每位使用者每月25美元 · 不限大小 · 中斷後可接續 · 需驗證電子郵件的帳號",
         "body": "Blip能把任何大小的檔案直接傳到你的其他裝置或其他Blip使用者，不必先上傳到儲存服務。兩端在同一個區域網路時走區域網路，不在時改走網際網路，斷線或筆電進入睡眠後還能從中斷處接著傳。把影片專案從工作室的電腦搬到家裡的電腦，它順暢得令人意外。",
-        "cons": "它是閉源軟體，兩端都要帳號，沒有Linux版本，商業使用必須購買付費方案。"
+        "cons": "它是閉源軟體，兩端都要帳號，商業使用必須購買付費方案。"
       },
       "4": {
         "name": "Warpinator",
@@ -135,9 +170,10 @@
       "r2": "接收者只用瀏覽器即可",
       "r3": "不連網也能用",
       "r4": "原生iPhone App",
-      "r5": "不需帳號"
+      "r5": "不需帳號",
+      "r6": "兩台裝置都不必安裝"
     },
-    "note": "截至2026年9月。BIShare透過需要連網的加密連結和房間傳到其他網路，而它的直傳在同一個網路或熱點下可離線使用。LocalSend的分享連結只能在同一個區域網路內的瀏覽器開啟。PairDrop配對後能傳到其他網路，但仰賴其信令伺服器，因此算作需要連網；它能在Safari中執行，但沒有原生iPhone App。KDE Connect的iOS App功能有限。Blip每台裝置都需要帳號。Warpinator的Windows和Android版本是非官方的。"
+    "note": "截至2026年12月。BIShare透過需要連網的加密連結和房間傳到其他網路，而它的直傳在同一個網路或熱點下可離線使用。LocalSend的分享連結只能在同一個區域網路內的瀏覽器開啟。PairDrop配對後能傳到其他網路，但仰賴其信令伺服器，因此算作需要連網；它能在Safari中執行，但沒有原生iPhone App。KDE Connect的iOS App功能有限。Blip每台裝置都需要帳號。Warpinator的Windows和Android版本是非官方的。BIShare透過本頁或bishare.app/transfer上的「附近裝置」可免安裝使用；LocalSend的「透過連結接收」頁面仍需要接收端裝有App。Blip在9月之後推出了Linux版。"
   },
   "choose": {
     "title": "不同情境該選哪一款",
@@ -153,7 +189,7 @@
       },
       "2": {
         "h": "訪客電腦或受管制的電腦",
-        "b": "選只需瀏覽器的方式：PairDrop，或是BIShare連結或房間，這樣就不必在你無法管理的電腦上安裝任何東西。"
+        "b": "選只需瀏覽器的方式：PairDrop、本頁的「附近裝置」，或是BIShare連結或房間，這樣就不必在你無法管理的電腦上安裝任何東西。"
       },
       "3": {
         "h": "手機和電腦整天搭配使用",
@@ -204,6 +240,10 @@
       "5": {
         "h": "完全無法變更網路",
         "b": "在你無法管理的飯店、學校或公司Wi-Fi上，改用不仰賴裝置搜尋的方式：BIShare連結、PairDrop配對碼，或雲端資料夾。"
+      },
+      "6": {
+        "h": "看看LocalSend內建的連線檢查",
+        "b": "從1.19開始，LocalSend會為每台裝置顯示傳入和傳出方向是否可連線。如果某個方向不通，通常是那台裝置的防火牆造成：在Windows上允許LocalSend用於私人網路；在Mac上，疑難排解頁面有一個按鈕可以直接打開防火牆設定。"
       }
     }
   },
@@ -250,7 +290,7 @@
       },
       "5": {
         "q": "哪款LocalSend替代工具能在iPhone和Linux之間使用？",
-        "a": "BIShare兩邊都有App，PairDrop在Safari和任何Linux瀏覽器中都能用。KDE Connect有功能較少的iOS App，而Warpinator和Blip都不支援這個組合。"
+        "a": "BIShare兩邊都有App，PairDrop在Safari和任何Linux瀏覽器中都能用。KDE Connect有功能較少的iOS App，Blip現在兩邊都有App，但需要帳號；Warpinator則沒有iPhone App。"
       },
       "6": {
         "q": "能不能像LocalSend那樣，但遠端傳檔案給其他城市的人？",
@@ -270,7 +310,23 @@
       },
       "10": {
         "q": "LocalSend和Blip該用哪個？",
-        "a": "它們解決的問題不同。LocalSend開源、不需帳號、只在區域網路內運作，所有系統都有App，包括Linux。Blip閉源，兩端都要帳號，但也能透過網際網路傳送，斷線後能接著傳；它沒有Linux版，商業使用需要付費。BIShare介於兩者之間：開源、不需帳號，區域網路內直傳，遠方的人用最多100 GB的連結。"
+        "a": "它們解決的問題不同。LocalSend開源、不需帳號、只在區域網路內運作，所有系統都有App，包括Linux。Blip閉源，兩端都要帳號，但也能透過網際網路傳送，斷線後能接著傳；它現在也有Linux版，商業使用需要付費。BIShare介於兩者之間：開源、不需帳號，區域網路內直傳，遠方的人用最多100 GB的連結。"
+      },
+      "11": {
+        "q": "LocalSend和PairDrop哪個比較好？",
+        "a": "在自己的裝置之間經常傳，選LocalSend：它不連網也能用，處理超大檔案不靠瀏覽器。在不能安裝任何東西的電腦上快速傳一下，選PairDrop：它在瀏覽器裡執行，還能連到另一個網路中已配對的裝置。"
+      },
+      "12": {
+        "q": "LocalSend和KDE Connect有什麼不同？",
+        "a": "LocalSend只負責傳檔案和文字，任何系統都能用。KDE Connect把手機和電腦變成一對，提供共用剪貼簿、通知和遠端控制，在Android和Linux之間最強。"
+      },
+      "13": {
+        "q": "Linux上用LocalSend還是Warpinator？",
+        "a": "Linux Mint電腦之間，Warpinator已經預先安裝，夠用了。一旦加入Windows電腦、Mac或iPhone，LocalSend比較合適，因為Warpinator沒有iPhone App，Windows版和Android版也都不是官方的。"
+      },
+      "14": {
+        "q": "LocalSend有網頁版嗎？",
+        "a": "沒有能獨立傳送的網頁版。LocalSend可以用連結分享檔案，讓同一個網路中的瀏覽器開啟；從1.18起，瀏覽器也能向它上傳檔案，但總有一台裝置在執行App。兩邊都不裝任何東西的話，用PairDrop，或在兩邊瀏覽器啟動本頁的「附近裝置」。"
       }
     }
   },
