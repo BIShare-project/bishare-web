@@ -107,10 +107,8 @@ export default async function AirdropOnlinePage({ locale }: { locale: string }) 
       <Lead a={a} />
       <Disclosure a={a} />
 
-      {/* Quick answer */}
-      <QuickAnswer a={a} items={QUICK_ITEMS} />
-
-      {/* The tool itself — started on a click, see NearbyEmbed. */}
+      {/* The tool itself, above the quick answer: the results above us for
+          this query are working tools. Started on a click, see NearbyEmbed. */}
       <section className="mt-8 rounded-xl border border-accent-blue/40 bg-card p-5 sm:p-6" aria-labelledby="try">
         <H2 id="try">{t("try.title")}</H2>
         <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground">{t("try.body")}</p>
@@ -123,6 +121,9 @@ export default async function AirdropOnlinePage({ locale }: { locale: string }) 
           }}
         />
       </section>
+
+      {/* Quick answer */}
+      <QuickAnswer a={a} items={QUICK_ITEMS} />
       <HeroButtons a={a} />
       <Art a={a} name="hero" height={630} className="mt-8" />
       {/* Is there a real AirDrop online? */}

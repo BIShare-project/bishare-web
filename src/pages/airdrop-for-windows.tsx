@@ -1,4 +1,5 @@
-import { JsonLd, type Article, faqPageLd, ArticleHead, HeroButtons, Art, Section, Cell, Cta, strong, highlight } from "@/ui/article";
+import { JsonLd, type Article, faqPageLd, ArticleHead, HeroButtons, Art, Section, Cell, Cta, H2, strong, highlight } from "@/ui/article";
+import { NearbyEmbed } from "@/ui/nearby-embed";
 import type { Metadata } from "@/site/metadata";
 import { getTranslations } from "@/i18n/translate";
 import { Button } from "@/ui/button";
@@ -33,7 +34,7 @@ const SPEED_POST = "airdrop-for-windows-speeds";
  * update `LAST_UPDATED` whenever those facts are re-checked.
  */
 
-const LAST_UPDATED = "2026-10-29";
+const LAST_UPDATED = "2026-12-08";
 const FIRST_PUBLISHED = "2026-08-10";
 const SITE = "https://bishare.app";
 
@@ -120,6 +121,22 @@ export default async function AirdropForWindowsPage({ locale }: { locale: string
           })}
         </p>
 
+        {/* The tool itself, first: the results above us for this query are
+            pages you can send from, so this one is too. Started on a click,
+            see NearbyEmbed. */}
+        <section className="mt-8 rounded-xl border border-accent-blue/40 bg-card p-5 sm:p-6" aria-labelledby="try">
+          <H2 id="try">{t("try.title")}</H2>
+          <p className="mt-2 text-[15px] leading-relaxed text-muted-foreground">{t("try.body")}</p>
+          <NearbyEmbed
+            labels={{
+              start: t("try.start"),
+              note: t("try.note"),
+              full: t("try.full"),
+              off: t("try.off"),
+            }}
+          />
+        </section>
+
         {/* Quick answer — the four sentences a reader (or a search engine
             assembling a summary) needs before anything else. */}
         <section className="mt-8 rounded-xl border border-border bg-card p-5 sm:p-6" aria-labelledby="quick-answer">
@@ -155,12 +172,14 @@ export default async function AirdropForWindowsPage({ locale }: { locale: string
         {/* The download — the intent behind most of these searches */}
         <Section a={a} id="download" lead>
           <div className="mt-6 rounded-xl border border-border bg-card p-5 sm:p-6">
+            {/* Long labels (ja: "GitHubのポータブル.zip — インストーラー不要") wrap
+                on a phone instead of pushing the page sideways. */}
             <div className="flex flex-wrap items-center gap-4">
-              <Button href={MICROSOFT_STORE_URL} size="lg">
+              <Button href={MICROSOFT_STORE_URL} size="lg" class="h-auto min-h-11 max-w-full whitespace-normal py-2.5 text-center">
                 <MicrosoftGlyph className="h-[18px] w-[18px]" />
                 {t("download.store")}
               </Button>
-              <Button href={RELEASES_URL} size="lg" variant="secondary">
+              <Button href={RELEASES_URL} size="lg" variant="secondary" class="h-auto min-h-11 max-w-full whitespace-normal py-2.5 text-center">
                 <Download className="h-4 w-4" />
                 {t("download.zip")}
               </Button>
