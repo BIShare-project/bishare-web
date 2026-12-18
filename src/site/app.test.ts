@@ -45,6 +45,12 @@ describe("static pages", () => {
     expect((await go("/features", {}, { method: "POST" })).status).toBe(405);
   });
 
+  it("name only indexed locales in hreflang", async () => {
+    const link = (await go("/features")).headers.get("link") ?? "";
+    expect(link).toContain('hreflang="ja"');
+    for (const l of ["ar", "hi", "ko"]) expect(link).not.toContain(`hreflang="${l}"`);
+  });
+
   it("remember the language a person opens", async () => {
     expect((await go("/id/features", { "sec-fetch-dest": "document" })).headers.get("set-cookie")).toBe("NEXT_LOCALE=id; Path=/; SameSite=lax");
   });

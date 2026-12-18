@@ -1,5 +1,5 @@
 import type { Metadata } from "@/site/metadata";
-import { routing } from "./routing";
+import { INDEXED_LOCALES, routing } from "./routing";
 
 /**
  * Build the localized URL path for a marketing route under the "as-needed"
@@ -37,7 +37,7 @@ export function buildAlternates(
   path: string
 ): NonNullable<Metadata["alternates"]> {
   const languages: Record<string, string> = {};
-  for (const loc of routing.locales) {
+  for (const loc of INDEXED_LOCALES) {
     languages[loc] = localizedPath(loc, path);
   }
   // x-default points at the unprefixed (default-locale) URL.

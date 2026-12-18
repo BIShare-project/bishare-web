@@ -1,6 +1,6 @@
 import type { Sitemap } from "./metadata";
 import { SITE_URL } from "@/lib/og";
-import { routing } from "@/i18n/routing";
+import { INDEXED_LOCALES, routing } from "@/i18n/routing";
 import { localizedPath } from "@/i18n/metadata";
 import { publishedPosts } from "@/content/blog/registry";
 
@@ -94,16 +94,16 @@ export default function sitemap(): Sitemap {
   ];
 
   return blogEntries.concat(ROUTES.flatMap(({ path, priority, changeFrequency }) => {
-    // hreflang alternates: every locale variant of this route.
+    // hreflang alternates: every indexed locale variant of this route (NOINDEX_LOCALES stay out).
     const languages: Record<string, string> = {};
-    for (const locale of routing.locales) {
+    for (const locale of INDEXED_LOCALES) {
       languages[locale] = absolute(locale, path);
     }
     // Match the <head> hreflang set — x-default → the unprefixed default locale.
     languages["x-default"] = absolute(routing.defaultLocale, path);
 
-    // One <url> per locale, each carrying the full language alternate map.
-    return routing.locales.map((locale) => ({
+    // One <url> per indexed locale, each carrying the full language alternate map.
+    return INDEXED_LOCALES.map((locale) => ({
       url: absolute(locale, path),
       lastModified,
       changeFrequency,

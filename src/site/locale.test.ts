@@ -16,14 +16,16 @@ function ours(path: string, headers: Record<string, string>): Answer {
 
 // What the site answered before it was written in Hono, for every combination below (recorded 2026-11-23): a digest of
 // the answers per path.
+// Re-recorded 2026-12-19 when ar, hi and ko left the hreflang Link header (NOINDEX_LOCALES in routing.ts): status,
+// redirect and cookie stayed identical for every path and combination; only the Link header changed.
 const RECORDED: Record<string, string> = {
-  "/": "d4edcee2e283f7b2",
-  "/airdrop-for-windows": "528d76615f28dc4e",
-  "/airdrop-for-windows?a=1&b=%20x": "734803d705cc58d2",
-  "/id": "bb0eb290bbc5c6a0",
-  "/id/airdrop-for-windows": "e594f65a77af87ba",
-  "/zh-Hant/airdrop-for-windows?x=1": "de27c36fe409f090",
-  "/pt-BR": "9645bbd5ce7fee11",
+  "/": "c8140659980c4270",
+  "/airdrop-for-windows": "0a19e203af724c38",
+  "/airdrop-for-windows?a=1&b=%20x": "a4272f78845d5b10",
+  "/id": "b167487d2954cd6b",
+  "/id/airdrop-for-windows": "6f11e8c551bedffd",
+  "/zh-Hant/airdrop-for-windows?x=1": "c7f88003cfaff665",
+  "/pt-BR": "0a297f2a42c6821a",
   "/en": "29021a2f916e49be",
   "/en/features?x=1": "9a25da8c6f1eb496",
   "/EN/features": "a6ce829d4a375a87",
@@ -31,20 +33,20 @@ const RECORDED: Record<string, string> = {
   "/Id": "fd3aa3c3d6e77faf",
   "/pt-br/features": "494fc78f7d7f9bc9",
   "/zh-hans": "5892a0f7d45095e9",
-  "/zh-Hans-x": "a0f7991dc1c25bc0",
-  "/idx/features": "4151d44196688acc",
-  "/does-not-exist": "756b889910b676a7",
-  "/id/does-not-exist": "36f3f90794d878d3",
-  "/%5Cevil.com": "ce5a25eb59f708e9",
+  "/zh-Hans-x": "7b5a3bf4fabebbba",
+  "/idx/features": "94f284a336f025ce",
+  "/does-not-exist": "26f63e374b89f106",
+  "/id/does-not-exist": "2c95608ec32c0fd7",
+  "/%5Cevil.com": "d4d1883614b726a2",
   "/en/%5Cevil.com": "2853115cae412ce3",
   "/en/%09/evil.com": "22a174871bee08fb",
-  "/%69d/features": "71dcbd4eb75d6142",
-  "/id%2Ffeatures": "5d0d07bf218cab6c",
+  "/%69d/features": "0f500be73fcdd432",
+  "/id%2Ffeatures": "4b700aa6d88767f3",
   "/%E0%A4%A": "e24bc33ab3f85158",
-  "/features%2F": "325ae04e394ae43b",
-  "/a%20b": "5a5a96e94a0ddd55",
-  "/ja/%E7%B4%84": "9b874e2a8a5f03ac",
-  "/constructor": "b3cce3e63f762a2c"
+  "/features%2F": "f7f4c9ffc208115d",
+  "/a%20b": "147a2c409f5f6b24",
+  "/ja/%E7%B4%84": "b06daeb7ab43da75",
+  "/constructor": "32eb8bfe9e4bd0ab"
 };
 
 const LANGS = [null, "", "*", "en", "en-US,en;q=0.9", "id", "id-ID,id;q=0.9,en;q=0.8", "pt", "pt-PT", "pt-BR,pt", "zh", "zh-CN", "zh-TW,zh;q=0.9", "zh-HK", "zh-Hant-TW", "xx", "xx,fr;q=0.5", "ar-EG", "ms", "nb-NO", "de-CH;q=0", "en;q=0.1,ja;q=0.9", "garbage;;q=", "ja,ko,*;q=0.1"];

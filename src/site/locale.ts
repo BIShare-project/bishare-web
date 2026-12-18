@@ -1,6 +1,6 @@
 import { match } from "@formatjs/intl-localematcher";
 import Negotiator from "negotiator";
-import { routing } from "@/i18n/routing";
+import { INDEXED_LOCALES, routing } from "@/i18n/routing";
 
 // The site's language routing: English has no prefix, the other languages do; a path without one goes to the language of
 // the cookie, then of the browser. locale.test.ts holds the recorded answers for every header it can meet.
@@ -65,7 +65,8 @@ const sanitize = (path: string) => path.replace(/\\/g, "%5C").replace(/[\t\n\r]/
 
 function alternates(origin: string, path: string): string {
   const entry = (p: string, lang: string) => `<${new URL(p, origin)}>; rel="alternate"; hreflang="${lang}"`;
-  const links = locales.map((l) => entry(l === defaultLocale ? path : `/${l}${path === "/" ? "" : path}`, l));
+  // NOINDEX_LOCALES are left out: hreflang must only name pages that may be indexed.
+  const links = INDEXED_LOCALES.map((l) => entry(l === defaultLocale ? path : `/${l}${path === "/" ? "" : path}`, l));
   return [...links, entry(path, "x-default")].join(", ");
 }
 

@@ -1,5 +1,6 @@
 import type { Metadata } from "@/site/metadata";
 import { siteMetadata, THEME_COLORS } from "@/lib/site-shell";
+import { NOINDEX_LOCALES } from "@/i18n/routing";
 import { ASSETS } from "../assets.gen";
 
 // The <head> of a page, from its metadata. A field this file does not know stops the build: it must be written
@@ -17,6 +18,11 @@ type Loose = any;
 export function renderHead(page: Metadata, locale: string): string {
   const site: Loose = siteMetadata(locale);
   const m: Loose = { ...site, ...page };
+  // A page in one of the NOINDEX_LOCALES stays readable but asks not to be indexed (see routing.ts); a page that is
+  // already noindex keeps its own value.
+  if (NOINDEX_LOCALES.has(locale) && !(typeof m.robots === "string" ? m.robots.includes("noindex") : m.robots?.index === false)) {
+    m.robots = { follow: true, ...(m.robots && typeof m.robots === "object" ? m.robots : {}), index: false };
+  }
   known("metadata", m, ["metadataBase", "title", "description", "manifest", "appleWebApp", "alternates", "icons", "openGraph", "twitter", "verification", "other", "robots", "keywords", "authors"]);
   const abs = (u: string) => new URL(u, m.metadataBase).href.replace(/^(https:\/\/[^/]+)\/$/, "$1");
   const out: string[] = [];
