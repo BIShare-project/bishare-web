@@ -78,7 +78,7 @@
     "items": {
       "0": {
         "name": "BIShare",
-        "tag": "Best all-round: encrypted links in a browser and direct transfers between devices",
+        "tag": "Our app: encrypted links in a browser and direct transfers between devices",
         "facts": "Browser at bishare.app, apps for Android, iPhone, Windows, macOS, Linux · Apache 2.0 · links: AES-256-GCM in the browser, key after #k= in the URL, up to 100 GB for 6, 12 or 24 hours · direct: X25519 key agreement, HKDF-SHA256, AES-256-GCM · no account",
         "body": "BIShare covers both ways people send files. For a link, the browser or app generates a random 256-bit key, encrypts the file in 1 MiB records with AES-GCM, uploads only ciphertext and places the key in the link fragment, which never reaches the server. For devices near each other, the apps agree on a key with X25519, derive it with HKDF-SHA256 and encrypt each chunk with AES-256-GCM, and each device shows a short fingerprint you can compare. The cryptography lives in a public Rust crate.",
         "cons": "File names and sizes of link uploads are visible to the server, the protocol code has not had a formal external audit, and links expire after 6, 12 or 24 hours."

@@ -78,7 +78,7 @@
     "items": {
       "0": {
         "name": "BIShare",
-        "tag": "Meilleur choix polyvalent : liens chiffrés dans le navigateur et transferts directs entre appareils",
+        "tag": "Notre app : liens chiffrés dans le navigateur et transferts directs entre appareils",
         "facts": "Navigateur sur bishare.app, applications Android, iPhone, Windows, macOS, Linux · Apache 2.0 · liens : AES-256-GCM dans le navigateur, clé après #k= dans l'URL, jusqu'à 100 Go pendant 6, 12 ou 24 heures · direct : accord de clés X25519, HKDF-SHA256, AES-256-GCM · sans compte",
         "body": "BIShare couvre les deux manières d'envoyer des fichiers. Pour un lien, le navigateur ou l'application génère une clé aléatoire de 256 bits, chiffre le fichier par blocs de 1 Mio en AES-GCM, n'envoie que du texte chiffré et place la clé dans le fragment du lien, qui n'atteint jamais le serveur. Pour des appareils proches, les applications s'accordent sur une clé via X25519, la dérivent avec HKDF-SHA256 et chiffrent chaque bloc en AES-256-GCM, et chaque appareil affiche une courte empreinte à comparer. La cryptographie se trouve dans une bibliothèque Rust publique.",
         "cons": "Le serveur voit les noms et tailles des fichiers envoyés par lien, le code du protocole n'a pas encore fait l'objet d'un audit externe formel, et les liens expirent après 6, 12 ou 24 heures."

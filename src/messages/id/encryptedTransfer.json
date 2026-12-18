@@ -78,7 +78,7 @@
     "items": {
       "0": {
         "name": "BIShare",
-        "tag": "Terbaik secara keseluruhan: tautan terenkripsi di browser dan transfer langsung antarperangkat",
+        "tag": "Aplikasi kami: tautan terenkripsi di browser dan transfer langsung antarperangkat",
         "facts": "Browser di bishare.app, aplikasi Android, iPhone, Windows, macOS, Linux · Apache 2.0 · tautan: AES-256-GCM di browser, kunci setelah #k= di URL, hingga 100 GB selama 6, 12, atau 24 jam · langsung: kesepakatan kunci X25519, HKDF-SHA256, AES-256-GCM · tanpa akun",
         "body": "BIShare mencakup dua cara orang mengirim file. Untuk tautan, browser atau aplikasi membuat kunci acak 256-bit, mengenkripsi file dalam blok 1 MiB dengan AES-GCM, hanya mengunggah ciphertext, dan menaruh kunci di fragmen tautan yang tak pernah sampai ke server. Untuk perangkat berdekatan, aplikasi menyepakati kunci lewat X25519, menurunkannya dengan HKDF-SHA256, dan mengenkripsi tiap blok dengan AES-256-GCM, dan tiap perangkat menampilkan sidik jari singkat untuk dicocokkan. Kriptografinya ada di pustaka Rust yang publik.",
         "cons": "Nama dan ukuran file yang diunggah lewat tautan terlihat oleh server, kode protokolnya belum menjalani audit eksternal formal, dan tautan kedaluwarsa setelah 6, 12, atau 24 jam."
