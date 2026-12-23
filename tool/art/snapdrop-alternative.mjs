@@ -21,7 +21,7 @@ export const images = {
     w: 1200, h: 620,
     draw: (L) => {
       const rows = ["owner", "site", "code", "selfhost"];
-      const tone = { owner: [C.dim, C.amber], site: [C.green, C.green], code: [C.green, C.red], selfhost: [C.green, C.green] };
+      const tone = { owner: [C.dim, C.amber], site: [C.green, C.green], code: [C.green, C.amber], selfhost: [C.green, C.green] };
       return frame(1200, 620, `
         ${text(600, 66, L.title, { size: 34, weight: 660, fit: 1080 })}
         ${text(600, 104, L.sub, { size: 19, fill: C.sub, fit: 1080 })}

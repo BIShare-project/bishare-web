@@ -1,16 +1,16 @@
 {
   "meta": {
     "title": "Alternative à ShareDrop : le site tourne encore, chez LimeWire",
-    "description": "sharedrop.io est toujours en ligne, mais LimeWire le possède depuis février 2025 et la page charge ses pubs. Comment il marchait, ses limites, et quoi ouvrir à la place."
+    "description": "sharedrop.io reste en ligne sous LimeWire et, depuis novembre 2026, envoie de nouveau les fichiers directement entre navigateurs. Fonctionnement, limites et alternatives."
   },
   "hero": {
     "eyebrow": "Alternative à ShareDrop",
     "title": "Les meilleures alternatives à ShareDrop",
-    "body": "ShareDrop a été l'une des premières pages web à copier <goAirdropAlt>AirDrop</goAirdropAlt> dans un navigateur : on ouvre sharedrop.io sur deux appareils, on voit l'avatar de l'autre, on dépose un fichier et il passe directement par WebRTC. La page est toujours en ligne en 2026, mais n'appartient plus à son créateur. LimeWire l'a rachetée début 2025, et aujourd'hui elle charge des scripts LimeWire pour cinq emplacements publicitaires et un bouton Upload Files qui envoie les fichiers sur les serveurs de LimeWire au lieu de l'appareil posé à côté de vous. Beaucoup veulent désormais le fonctionnement d'avant sans le nouveau propriétaire, et certains ont toujours voulu plus que ce qu'un seul onglet permet. Ce guide explique ce qui a changé, comment ShareDrop choisissait réellement les appareils visibles, où il atteint ses limites, classe sept alternatives dont ShareDrop Classic auto-hébergé, et montre comment envoyer à quelqu'un sur un autre réseau. Notre <strong>BIShare</strong> figure dans la liste : <strong>gratuit et sous licence Apache 2.0, il fonctionne dans un navigateur sur bishare.app et en application pour Android, iPhone, Windows, macOS et Linux</strong>. <highlight><goNoAccount>Aucun compte, d'un côté comme de l'autre</goNoAccount>.</highlight>",
+    "body": "ShareDrop a été l'une des premières pages web à copier <goAirdropAlt>AirDrop</goAirdropAlt> dans un navigateur : on ouvre sharedrop.io sur deux appareils, on voit l'avatar de l'autre, on dépose un fichier et il passe directement par WebRTC. La page est toujours en ligne en 2026, mais n'appartient plus à son créateur. LimeWire l'a rachetée début 2025, et pendant un temps le bouton principal envoyait les fichiers sur les serveurs de LimeWire au lieu de l'appareil posé à côté de vous. En novembre 2026, LimeWire a rétabli le transfert direct et ajouté un code à 6 chiffres et un QR code pour les appareils sur d'autres réseaux ; l'envoi vers un lien est maintenant un bouton à part. Beaucoup veulent toujours le fonctionnement d'avant sans le nouveau propriétaire, et certains ont toujours voulu plus que ce qu'un seul onglet permet. Ce guide explique ce qui a changé, comment ShareDrop choisissait réellement les appareils visibles, où il atteint ses limites, classe sept alternatives dont ShareDrop Classic auto-hébergé, et montre comment envoyer à quelqu'un sur un autre réseau. Notre <strong>BIShare</strong> figure dans la liste : <strong>gratuit et sous licence Apache 2.0, il fonctionne dans un navigateur sur bishare.app et en application pour Android, iPhone, Windows, macOS et Linux</strong>. <highlight><goNoAccount>Aucun compte, d'un côté comme de l'autre</goNoAccount>.</highlight>",
     "ctaPrimary": "Obtenir BIShare gratuitement",
     "ctaSecondary": "Comment ça marche"
   },
-  "updated": "Mis à jour en septembre 2026 · Code et scripts de sharedrop.io inspectés le 14 septembre 2026, informations tirées des dépôts GitHub de ShareDrop, PairDrop et FilePizza",
+  "updated": "Mis à jour en décembre 2026 · sharedrop.io, ses scripts et son dépôt public revérifiés le 23 décembre 2026, informations sur les projets tirées des dépôts GitHub de ShareDrop, PairDrop et FilePizza",
   "disclosure": "Nous développons BIShare : lisez notre classement en le sachant. Quand un outil purement navigateur comme PairDrop convient mieux, cette page le dit.",
   "quick": {
     "title": "Réponse rapide",
@@ -20,12 +20,12 @@
       "<strong>Un fichier, un destinataire, rien de stocké nulle part :</strong> FilePizza ou ToffeeShare, à condition de garder votre onglet ouvert jusqu'à la fin du téléchargement.",
       "<strong><goLargeFiles>Gros dossiers</goLargeFiles> entre vos propres ordinateurs et téléphones :</strong> une application bat un onglet. BIShare ou LocalSend sur la même box, ou Taildrop si vous utilisez déjà Tailscale.",
       "<strong>Vous aimiez ShareDrop tel quel :</strong> le code original sous licence MIT reste intact sur GitHub, prêt à héberger, mais il exige une base de données Firebase.",
-      "<strong>Vous utilisez quand même sharedrop.io :</strong> déposez les fichiers sur l'avatar d'une personne pour un transfert direct. La zone Upload Files les envoie à LimeWire."
+      "<strong>Utiliser sharedrop.io lui-même :</strong> il fonctionne, et de nouveau en direct. Touchez un appareil du même Wi-Fi, ou appuyez sur « Se connecter avec un code » pour un appareil sur un autre réseau. « Partager un lien » est le bouton qui envoie le fichier chez LimeWire."
     ]
   },
   "what": {
     "title": "Ce qu'est devenu ShareDrop",
-    "body": "ShareDrop n'a jamais fermé, c'est pourquoi tant de guides le recommandent encore comme si rien n'avait changé. La page a la même allure ; qui la gère et ce qu'elle charge en plus, non.",
+    "body": "ShareDrop n'a jamais fermé, c'est pourquoi tant de guides le recommandent encore comme si rien n'avait changé. Voici ce qui a changé, dans l'ordre, jusqu'à notre dernière vérification du 23 décembre 2026.",
     "items": {
       "0": {
         "h": "2014 : un clone d'AirDrop dans le navigateur",
@@ -37,7 +37,7 @@
       },
       "2": {
         "h": "Le code classique est figé",
-        "b": "Le README indique que le dépôt restera tel quel et que la version classique peut toujours tourner sur votre propre infrastructure. Sa dernière modification hors documentation est une petite correction de lien de janvier 2024. Ce qui tourne aujourd'hui sur sharedrop.io n'est pas le code de ce dépôt : personne en dehors de LimeWire ne peut l'auditer."
+        "b": "Le README indique que le dépôt restera tel quel et que la version classique peut toujours tourner sur votre propre infrastructure. Sa dernière modification hors documentation est une petite correction de lien de janvier 2024. Ce qui tourne aujourd'hui sur sharedrop.io n'est pas le code de ce dépôt. Le site en a un autre, plus récent, décrit plus bas."
       },
       "3": {
         "h": "Septembre 2026 : publicités et envoi vers LimeWire",
@@ -48,8 +48,12 @@
         "b": "Le 14 septembre 2026, le projet de memecoin BabyDoge a annoncé l'acquisition de LimeWire, montant non divulgué, avec Abel Czupor à sa tête et une direction affichée : propriété des créateurs, stockage décentralisé et outils d'IA payés en jeton LMWR. ShareDrop n'est pas mentionné. Ce que sharedrop.io deviendra se décide désormais deux propriétaires au-dessus du développeur qui l'a écrit."
       },
       "5": {
-        "h": "La partie pair à pair est toujours là",
-        "b": "Les avatars, le bouton + pour les salons et le texte expliquant que les fichiers vont directement de l'expéditeur au destinataire sont toujours présents. ShareDrop fonctionne donc encore comme page de dépôt, tant que vous utilisez l'avatar et non la zone d'envoi. La raison de partir, c'est la confiance et la clarté, pas un site mort."
+        "h": "Novembre 2026 : le transfert direct est de retour",
+        "b": "LimeWire a refait la page de zéro. Les appareils d'un même Wi-Fi apparaissent sur l'écran les uns des autres. Pour un appareil sur un autre réseau, vous appuyez sur « Se connecter avec un code », scannez le QR code ou tapez 6 chiffres, puis confirmez ; les deux se retrouvent ensuite pendant 30 jours. Les fichiers passent par WebRTC, chiffrés avec DTLS, et rien n'est relayé : le 23 décembre 2026, le serveur d'appairage nous a donné des adresses STUN et aucun serveur TURN. « Partager un lien » est un bouton à part qui envoie chez LimeWire, jusqu'à 4 Go et 3 jours sans compte. Le bouton + pour créer un salon n'est plus sur la page."
+      },
+      "6": {
+        "h": "Novembre 2026 : le code de la page est public",
+        "b": "Depuis le 25 novembre 2026, le code client de sharedrop.io se trouve dans un dépôt GitHub géré par LimeWire, sous licence MIT, et il est mis à jour à chaque déploiement. Son README cite le projet d'origine de Szymon Nowak et précise que le serveur d'appairage, absent du dépôt, refuse toute connexion qui ne vient pas de sharedrop.io. La publicité est restée : lors de notre dernière visite, la page affichait une bannière pour un jeu de navigateur et chargeait des scripts publicitaires tiers. Les raisons de chercher ailleurs sont donc le propriétaire, la publicité ou un besoin que la page ne couvre pas, pas un site mort."
       }
     }
   },
@@ -63,15 +67,15 @@
       },
       "1": {
         "h": "Pourquoi des inconnus apparaissaient parfois",
-        "b": "Les grands réseaux placent souvent des centaines de personnes derrière une seule adresse publique : une université, un bureau, un hôtel ou un opérateur mobile en CGNAT. Là, ShareDrop pouvait afficher des avatars de gens que vous n'avez jamais croisés, et ils voyaient le vôtre. Le destinataire doit toujours accepter, mais ce n'est pas le cercle privé que beaucoup imaginaient."
+        "b": "Les grands réseaux placent souvent des centaines de personnes derrière une seule adresse publique : une université, un bureau, un hôtel ou un opérateur mobile en CGNAT. Là, ShareDrop pouvait afficher des avatars de gens que vous n'avez jamais croisés, et ils voyaient le vôtre. Le destinataire doit toujours accepter, mais ce n'est pas le cercle privé que beaucoup imaginaient. La page refaite n'affiche plus les appareils quand ils sont trop nombreux sur un même réseau et vous demande d'associer le vôtre avec un code."
       },
       "2": {
         "h": "Pourquoi votre propre portable disparaissait parfois",
-        "b": "L'inverse arrive aussi. Un portable sous VPN, un téléphone en données mobiles ou un PC dont le trafic sort par une autre passerelle présente une autre adresse publique et atterrit dans un autre salon, même posé sur le même bureau. La page prévient désormais que ShareDrop ne fonctionne pas avec les VPN."
+        "b": "L'inverse arrive aussi. Un portable sous VPN, un téléphone en données mobiles ou un PC dont le trafic sort par une autre passerelle présente une autre adresse publique et atterrit dans un autre salon, même posé sur le même bureau. La page indique désormais qu'un VPN bloque en général les transferts directs et conseille de le couper pendant l'envoi."
       },
       "3": {
-        "h": "Des salons pour tout le reste",
-        "b": "Pour des appareils sur des réseaux différents, le bouton + crée un salon avec sa propre URL. Tous ceux qui ouvrent cette URL rejoignent le salon et se voient, puis le transfert passe en pair à pair via WebRTC. La découverte et la signalisation ont toujours exigé une connexion internet, même avec les deux appareils sur la même box."
+        "h": "Des salons hier, un code à 6 chiffres aujourd'hui",
+        "b": "Pour des appareils sur des réseaux différents, le bouton + créait autrefois un salon avec sa propre URL, et tous ceux qui l'ouvraient se voyaient. Depuis novembre 2026, un code à 6 chiffres ou un QR code s'en charge. Le code change sans cesse, l'autre écran doit confirmer l'association, et les appareils associés se voient ensuite depuis n'importe quel réseau pendant 30 jours. La découverte et la signalisation ont toujours exigé une connexion internet, même avec les deux appareils sur la même box, et cela n'a pas changé."
       }
     }
   },
@@ -81,11 +85,11 @@
     "items": {
       "0": {
         "h": "Les deux onglets doivent rester ouverts",
-        "b": "Un transfert WebRTC vit dans deux onglets. Si l'expéditeur ferme la page, si un téléphone verrouille son écran et suspend l'onglet ou si un portable se met en veille, le transfert s'arrête et doit reprendre du début."
+        "b": "Un transfert WebRTC vit dans deux onglets. Si l'expéditeur ferme la page, si un téléphone verrouille son écran et suspend l'onglet ou si un portable se met en veille, le transfert s'arrête. Depuis la refonte, sharedrop.io attend l'autre appareil et reprend là où il s'était arrêté dès que la page est rouverte, mais rien n'avance entre-temps."
       },
       "1": {
         "h": "Rien à récupérer plus tard",
-        "b": "ShareDrop ne transfère un fichier que pendant que les deux personnes sont connectées au même moment. Aucun lien n'attend un collègue sur un autre fuseau horaire, et impossible d'envoyer maintenant pour un téléchargement demain."
+        "b": "Un transfert direct ne marche que si les deux personnes sont en ligne au même moment. Pour un collègue dans un autre fuseau horaire, il y a « Partager un lien », mais c'est un envoi chez LimeWire : jusqu'à 4 Go sans compte, supprimé après 3 jours, et ouvert à quiconque a le lien."
       },
       "2": {
         "h": "La découverte dépend d'un serveur et d'internet",
@@ -97,7 +101,11 @@
       },
       "4": {
         "h": "Deux boutons aux effets très différents",
-        "b": "Sur la page actuelle, déposer un fichier sur un avatar est du pair à pair, tandis que la zone Upload Files le stocke chez LimeWire. Les deux sont sur le même écran, et un utilisateur pressé peut choisir le mauvais sans s'en rendre compte."
+        "b": "Toucher un appareil envoie le fichier en pair à pair, « Partager un lien » l'envoie chez LimeWire. Depuis la refonte, la page le dit clairement à côté du bouton. Les deux restent sur le même écran, regardez donc sur lequel vous appuyez."
+      },
+      "5": {
+        "h": "La mémoire limite le transfert direct",
+        "b": "La FAQ de LimeWire situe un transfert direct à environ 500 Mo à la fois vers un téléphone et quelques gigaoctets vers un ordinateur, car le navigateur qui reçoit doit garder le fichier en mémoire. Les dossiers ne peuvent pas être envoyés directement, seulement sous forme de lien."
       }
     }
   },
@@ -110,14 +118,14 @@
         "name": "BIShare",
         "tag": "Idéal quand le destinataire n'a pas à être connecté en même temps",
         "facts": "bishare.app dans n'importe quel navigateur, plus des applications Android, iPhone, Windows, macOS et Linux · Apache 2.0 · liens jusqu'à 100 Go, chiffrés, expirent au bout de 6, 12 ou 24 heures · salons en mode cloud ou pair à pair local · sans compte",
-        "body": "BIShare couvre les deux moitiés de ce que faisait ShareDrop et la partie qu'il n'a jamais su faire. Dans le navigateur, vous envoyez, obtenez un lien et un code de six caractères, refermez le portable, et le destinataire télécharge plus tard dans n'importe quel navigateur. Pour un groupe, un salon rejoint avec un code court peut tourner en mode local, où les fichiers passent directement entre navigateurs sur le même Wi-Fi, ou en mode cloud pour des personnes à des endroits différents. Installez l'application sur vos appareils et ils se découvrent via le Wi-Fi partagé ou le partage de connexion d'un téléphone, sans limite de taille.",
+        "body": "BIShare couvre les deux moitiés de ce que faisait ShareDrop, et ses liens vont jusqu'à 100 Go, quand ceux de ShareDrop s'arrêtent à 4 Go sans compte. Dans le navigateur, vous envoyez, obtenez un lien et un code de six caractères, refermez le portable, et le destinataire télécharge plus tard dans n'importe quel navigateur. Pour un groupe, un salon rejoint avec un code court peut tourner en mode local, où les fichiers passent directement entre navigateurs sur le même Wi-Fi, ou en mode cloud pour des personnes à des endroits différents. Installez l'application sur vos appareils et ils se découvrent via le Wi-Fi partagé ou le partage de connexion d'un téléphone, sans limite de taille.",
         "cons": "Les liens depuis le navigateur refusent les types exécutables comme .exe, .msi et .sh, et les transferts directs les plus rapides exigent l'application des deux côtés."
       },
       "1": {
         "name": "PairDrop",
         "tag": "Meilleur remplaçant équivalent dans le navigateur",
         "facts": "Tout navigateur récent, installable en PWA · GPL-3.0 · découverte sur le même réseau · association permanente par code à 6 chiffres ou QR · salons publics temporaires · relais TURN derrière un NAT · images Docker pour l'auto-hébergement",
-        "body": "PairDrop est issu de <goSnapdrop>Snapdrop</goSnapdrop> et se comporte comme on se souvient de ShareDrop, avec des extras. Les appareils d'un même réseau apparaissent automatiquement ; les appareils associés se retrouvent où qu'ils soient ; et un salon public temporaire fait office de bouton + de ShareDrop. Sa FAQ est claire sur le routage : sur le même réseau, les fichiers n'atteignent jamais un serveur, et les appareils associés derrière un NAT passent par le serveur TURN de PairDrop.",
+        "body": "PairDrop est issu de <goSnapdrop>Snapdrop</goSnapdrop> et se comporte comme on se souvient de ShareDrop, avec des extras. Les appareils d'un même réseau apparaissent automatiquement ; les appareils associés se retrouvent où qu'ils soient ; et un salon public temporaire joue le rôle du bouton + qu'avait ShareDrop. Sa FAQ est claire sur le routage : sur le même réseau, les fichiers n'atteignent jamais un serveur, et les appareils associés derrière un NAT passent par le serveur TURN de PairDrop.",
         "cons": "Comme ShareDrop, les deux appareils doivent être connectés ensemble avec l'onglet ouvert, et un transfert relayé par TURN est plus lent qu'un transfert direct."
       },
       "2": {
@@ -184,7 +192,7 @@
     "items": {
       "0": {
         "h": "Salons en direct : tout le monde connecté ensemble",
-        "b": "Les salons ShareDrop, les salons publics PairDrop et les salons locaux BIShare supposent que chacun rejoigne au même moment. Parfaits pendant un appel ou en classe, où l'on peut dire « ouvre ça maintenant », inutiles pour quelqu'un qui ne verra le message que plus tard."
+        "b": "Les anciens salons ShareDrop, les salons publics PairDrop et les salons locaux BIShare supposent que chacun rejoigne au même moment. Parfaits pendant un appel ou en classe, où l'on peut dire « ouvre ça maintenant », inutiles pour quelqu'un qui ne verra le message que plus tard."
       },
       "1": {
         "h": "Liens en direct : seul l'expéditeur attend",
@@ -196,7 +204,7 @@
       },
       "3": {
         "h": "Appareils associés : votre matériel partout",
-        "b": "L'association PairDrop et Taildrop mémorisent les appareils, si bien que votre téléphone et votre portable se retrouvent sur n'importe quel réseau sans nouveau salon à chaque fois. L'association convient à deux appareils du quotidien ; Taildrop à tout un parc déjà sur Tailscale."
+        "b": "L'association PairDrop et Taildrop mémorisent les appareils, si bien que votre téléphone et votre portable se retrouvent sur n'importe quel réseau sans nouveau salon à chaque fois. L'association convient à deux appareils du quotidien ; Taildrop à tout un parc déjà sur Tailscale. sharedrop.io associe désormais aussi les appareils, jusqu'à ce qu'ils passent 30 jours sans se croiser."
       }
     }
   },
@@ -206,7 +214,7 @@
     "items": {
       "0": {
         "h": "ShareDrop Classic",
-        "b": "Il faut une Firebase Realtime Database avec les règles du dépôt, Node avec Yarn et Ember CLI, un SECRET pour les cookies et les noms de salon, et un endroit où l'exécuter ; le README détaille Heroku. Firebase est un service Google, donc un ShareDrop auto-hébergé dépend toujours d'un tiers pour la signalisation."
+        "b": "Il faut une Firebase Realtime Database avec les règles du dépôt, Node avec Yarn et Ember CLI, un SECRET pour les cookies et les noms de salon, et un endroit où l'exécuter ; le README détaille Heroku. Firebase est un service Google, donc un ShareDrop auto-hébergé dépend toujours d'un tiers pour la signalisation. La page du sharedrop.io actuel est publique elle aussi, mais sans son serveur d'appairage : une copie a besoin de votre propre serveur de signalisation."
       },
       "1": {
         "h": "PairDrop",
@@ -254,15 +262,15 @@
     "items": {
       "0": {
         "h": "WebRTC chiffre le fichier en transit",
-        "b": "ShareDrop, PairDrop, FilePizza et ToffeeShare envoient les données via WebRTC, qui les chiffre en DTLS entre les deux navigateurs. Quelqu'un sur le Wi-Fi du café ne peut pas lire le fichier, et un relais TURN transmet des paquets chiffrés qu'il ne peut pas ouvrir."
+        "b": "ShareDrop, PairDrop, FilePizza et ToffeeShare envoient les données via WebRTC, qui les chiffre en DTLS entre les deux navigateurs. Quelqu'un sur le Wi-Fi du café ne peut pas lire le fichier, et un relais TURN transmet des paquets chiffrés qu'il ne peut pas ouvrir. sharedrop.io n'utilise aucun relais."
       },
       "1": {
         "h": "Le serveur de signalisation voit les métadonnées",
-        "b": "Pour mettre deux navigateurs en relation, un serveur apprend leurs adresses IP et l'heure de connexion, et sur ShareDrop votre adresse publique décide de votre salon. La FAQ de PairDrop ajoute qu'il faut toujours faire confiance à son serveur et que le chiffrement de la signalisation est prévu. L'auto-hébergement vous transfère cette confiance."
+        "b": "Pour mettre deux navigateurs en relation, un serveur apprend leurs adresses IP et l'heure de connexion, et sur le ShareDrop classique votre adresse publique décidait de votre salon. LimeWire indique que son serveur voit des noms d'appareils comme Lime Fox et la mise en relation, pas les fichiers. La FAQ de PairDrop ajoute qu'il faut toujours faire confiance à son serveur et que le chiffrement de la signalisation est prévu. L'auto-hébergement vous transfère cette confiance."
       },
       "2": {
         "h": "Les boutons d'envoi relèvent d'un autre modèle",
-        "b": "La zone Upload Files de sharedrop.io stocke les fichiers chez LimeWire, et un lien BIShare stocke une copie chiffrée pendant 6, 12 ou 24 heures. Les liens stockés sont pratiques, mais vérifiez ce que chaque service conserve et combien de temps, et préférez celui qui chiffre sur votre appareil avant l'envoi. Au-delà du navigateur, <goBestApps>notre guide des meilleures applications de partage de fichiers</goBestApps> montre quels services chiffrent sur votre appareil et lesquels gardent une copie lisible."
+        "b": "« Partager un lien » sur sharedrop.io stocke le fichier chez LimeWire pendant 3 jours si vous n'avez pas de compte, et un lien BIShare stocke une copie chiffrée pendant 6, 12 ou 24 heures. Les liens stockés sont pratiques, mais vérifiez ce que chaque service conserve et combien de temps, et préférez celui qui chiffre sur votre appareil avant l'envoi. Au-delà du navigateur, <goBestApps>notre guide des meilleures applications de partage de fichiers</goBestApps> montre quels services chiffrent sur votre appareil et lesquels gardent une copie lisible."
       }
     }
   },
@@ -271,7 +279,7 @@
     "items": {
       "0": {
         "q": "ShareDrop fonctionne-t-il encore ?",
-        "a": "Oui. sharedrop.io est en ligne et déposer un fichier sur l'avatar d'un autre appareil l'envoie toujours en pair à pair. Depuis le rachat par LimeWire en 2025, la page charge aussi des emplacements publicitaires et une zone Upload Files qui stocke les fichiers chez LimeWire."
+        "a": "Oui. LimeWire exploite sharedrop.io, et la voie directe est revenue en novembre 2026 : touchez un appareil de votre Wi-Fi, ou associez-en un ailleurs par QR code ou 6 chiffres. Seul ce que vous envoyez avec « Partager un lien » part vers le stockage de LimeWire."
       },
       "1": {
         "q": "À qui appartient ShareDrop aujourd'hui ?",
@@ -283,15 +291,15 @@
       },
       "3": {
         "q": "Pourquoi ShareDrop ne voit-il pas mon autre appareil ?",
-        "a": "ShareDrop regroupe les appareils par adresse IP publique, pas par Wi-Fi. Un VPN, les données mobiles ou une autre passerelle donnent une autre adresse, et l'appareil tombe dans un autre salon. Coupez le VPN ou créez un salon avec le bouton +."
+        "a": "ShareDrop regroupe les appareils par adresse IP publique, pas par Wi-Fi. Un VPN, les données mobiles ou une autre passerelle donnent une autre adresse, et l'appareil tombe dans un autre salon. Coupez le VPN, ou appuyez sur « Se connecter avec un code » et associez les deux appareils."
       },
       "4": {
         "q": "Pourquoi des inconnus apparaissent-ils sur ShareDrop ?",
-        "a": "Bureaux, campus, hôtels et opérateurs mobiles partagent souvent une adresse IP publique entre de nombreuses personnes, et ShareDrop place tous ceux qui sont derrière cette adresse dans le même salon. Personne ne peut vous envoyer de fichier sans votre accord."
+        "a": "Bureaux, campus, hôtels et opérateurs mobiles partagent souvent une adresse IP publique entre de nombreuses personnes, et ShareDrop place tous ceux qui sont derrière cette adresse dans le même salon. Personne ne peut vous envoyer de fichier sans votre accord. La page refaite n'affiche plus non plus les appareils quand ils sont trop nombreux sur un même réseau."
       },
       "5": {
         "q": "ShareDrop est-il sûr ?",
-        "a": "Les transferts directs passent par des connexions WebRTC chiffrées. Le code du site actuel n'est plus publié et il charge maintenant des scripts LimeWire ; si cela compte pour vous, utilisez une alternative open source ou hébergez vous-même ShareDrop Classic."
+        "a": "Les transferts directs sont chiffrés entre les deux navigateurs, et le destinataire doit les accepter. LimeWire publie désormais le code de la page sur GitHub, mais pas le serveur d'appairage. Les fichiers envoyés avec « Partager un lien » sont stockés par LimeWire et ouverts à quiconque a le lien. Si le propriétaire compte pour vous, prenez une alternative open source ou hébergez vous-même ShareDrop Classic."
       },
       "6": {
         "q": "ShareDrop, est-ce la même chose que Snapdrop ?",
@@ -299,7 +307,7 @@
       },
       "7": {
         "q": "Peut-on envoyer avec ShareDrop à quelqu'un de déconnecté ?",
-        "a": "Non. Les deux navigateurs doivent être ouverts en même temps. Pour un fichier récupéré plus tard, utilisez un lien stocké comme celui de BIShare, disponible 6, 12 ou 24 heures."
+        "a": "Pas directement : les deux navigateurs doivent être ouverts en même temps. « Partager un lien », sur la même page, envoie le fichier chez LimeWire, jusqu'à 4 Go et 3 jours sans compte. Un lien BIShare transporte jusqu'à 100 Go, chiffrés, pendant 6, 12 ou 24 heures."
       },
       "8": {
         "q": "Puis-je héberger ShareDrop moi-même ?",
@@ -308,6 +316,10 @@
       "9": {
         "q": "BIShare est-il gratuit ?",
         "a": "Oui. BIShare ne coûte rien, publie son code sous Apache 2.0, ne demande d'inscription ni à l'expéditeur ni au destinataire, et chaque lien contient jusqu'à 100 Go pendant 6, 12 ou 24 heures."
+      },
+      "10": {
+        "q": "ShareDrop a-t-il un QR code ?",
+        "a": "Oui. Appuyez sur « Se connecter avec un code » sur sharedrop.io et la page affiche un QR code à côté d'un code à 6 chiffres. Scannez-le avec l'appareil photo de l'autre appareil, confirmez l'association là-bas, et les deux se retrouvent depuis n'importe quel réseau pendant 30 jours."
       }
     }
   },

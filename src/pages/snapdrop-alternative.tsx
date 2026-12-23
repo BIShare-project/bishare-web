@@ -23,10 +23,15 @@ import { breadcrumbLd } from "@/lib/breadcrumb-ld";
  * and the pages ranking for it are either stale listicles of Android-only
  * apps or obituaries claiming the site is gone. Both are wrong in ways a
  * reader can check in ten seconds, so this page leads with what we actually
- * verified by opening snapdrop.net, sharedrop.io and the repositories in
- * September 2026: the sites still work, the acquisition is announced in
- * Snapdrop's own README, and the real loss is that the running site's source
- * is no longer published.
+ * verified by opening snapdrop.net, sharedrop.io and the repositories. The
+ * sites still work and the acquisition is announced in Snapdrop's own README.
+ *
+ * Re-checked on 23 December 2026, after LimeWire rebuilt both sites in
+ * November: transfers are browser to browser again (WebRTC, STUN only, no
+ * relay), a 6-digit code crosses networks, "Share a Link" is a separate
+ * upload, and the page code is public at LimeWireOfficial/snapdrop.net and
+ * LimeWireOfficial/sharedrop.io. The pairing server is not, and both pages
+ * still carry ads.
  *
  * `status` carries that, `keep` states what a replacement has to preserve,
  * and the ranking covers browser tools, installed apps and self-hosting
@@ -38,10 +43,11 @@ import { breadcrumbLd } from "@/lib/breadcrumb-ld";
 
 const SLUG = "/snapdrop-alternative";
 const NS = "snapdropAlt";
-const LAST_UPDATED = "2026-09-19";
+const LAST_UPDATED = "2026-12-23";
 
 const QUICK_ITEMS = ["0", "1", "2", "3", "4", "5"] as const;
-const STATUS_ITEMS = ["0", "1", "2", "3", "4"] as const;
+/* Item 5 (the November 2026 rebuild) follows the ownership news it answers. */
+const STATUS_ITEMS = ["0", "1", "5", "2", "3", "4"] as const;
 const KEEP_ITEMS = ["0", "1", "2", "3"] as const;
 const ALT_ITEMS = ["0", "1", "2", "3", "4", "5", "6"] as const;
 const SITUATION_ITEMS = ["0", "1", "2", "3", "4", "5"] as const;
@@ -51,8 +57,9 @@ const SECURITY_ITEMS = ["0", "1", "2"] as const;
 const FAQ_ITEMS = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"] as const;
 
 /* Comparison truth table. Columns: Snapdrop · BIShare · PairDrop ·
-   LocalSend · Transfer.zip · Wormhole, checked in September 2026 by opening
-   each service; table.note carries the conditions behind the crosses. */
+   LocalSend · Transfer.zip · Wormhole, checked by opening each service:
+   Snapdrop on 23 December 2026, the rest in September 2026. table.note
+   carries the conditions behind the ticks and crosses. */
 const APPS = ["snapdrop", "bishare", "pairdrop", "localsend", "transferzip", "wormhole"] as const;
 
 const ROWS: Array<{ id: string; v: boolean[] }> = [
@@ -61,12 +68,12 @@ const ROWS: Array<{ id: string; v: boolean[] }> = [
   // · free with no paid tier
   { id: "r0", v: [true, true, true, false, true, true] },
   { id: "r1", v: [true, true, true, true, false, false] },
-  { id: "r2", v: [false, true, true, false, true, true] },
+  { id: "r2", v: [true, true, true, false, true, true] },
   { id: "r3", v: [false, true, false, true, false, false] },
-  { id: "r4", v: [false, true, false, false, false, true] },
+  { id: "r4", v: [true, true, false, false, false, true] },
   { id: "r5", v: [true, true, true, true, true, true] },
-  { id: "r6", v: [false, true, true, true, true, false] },
-  { id: "r7", v: [true, true, true, true, false, true] },
+  { id: "r6", v: [true, true, true, true, true, false] },
+  { id: "r7", v: [false, true, true, true, false, true] },
 ];
 
 export const generateMetadata = articleMetadata(NS, SLUG);

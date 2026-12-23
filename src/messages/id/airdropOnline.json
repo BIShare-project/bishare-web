@@ -9,7 +9,7 @@
     "body": "AirDrop tidak pernah keluar dari perangkat Apple, dan Apple tidak punya versi webnya. Kalau Anda mencari AirDrop online, AirDrop web atau situs AirDrop, yang Anda temukan adalah halaman yang dibuka di dua perangkat supaya file bisa berpindah dari satu ke yang lain. Alat seperti itu memang ada, gratis, dan tidak peduli apakah perangkatnya iPhone, ponsel Android, PC Windows, Mac atau laptop Linux. <strong>BIShare</strong> melakukannya di bishare.app/transfer dan langsung di halaman ini. Di bawah, kami membandingkannya dengan empat alat lain yang kami buka dan coba bulan ini. <highlight>Tanpa akun, tanpa instal, dan tidak ada salinan yang disimpan di server.</highlight>",
     "ctaPrimary": "Unduh aplikasi BIShare"
   },
-  "updated": "Diperbarui Oktober 2026 · Kelima alat dibuka dan dicoba pada 3 Oktober 2026",
+  "updated": "Diperbarui Desember 2026 · Kelima alat dibuka dan dicoba pada 3 Oktober 2026, Snapdrop dan ShareDrop dicek ulang pada 23 Desember 2026",
   "disclosure": "BIShare buatan kami, jadi bacalah urutan di bawah dengan catatan itu. Setiap klaim tentang alat lain berasal dari halaman atau repositorinya sendiri, dan kalau ada yang lebih cocok, kami sebutkan.",
   "quick": {
     "title": "Jawaban singkat",
@@ -86,16 +86,16 @@
       "2": {
         "name": "Snapdrop",
         "tag": "Halaman yang mempopulerkan idenya, kini milik LimeWire",
-        "facts": "snapdrop.net · browser apa pun · gratis · hanya jaringan sama · tanpa akun",
-        "body": "Snapdrop masih bisa dibuka dan masih menampilkan perangkat di jaringan Anda. README GitHub-nya mengumumkan bahwa LimeWire telah mengakuisisinya, dan logo di halaman aslinya disajikan sebagai snapdrop_by_lw.svg. Untuk dua perangkat di satu Wi-Fi, fungsinya tetap seperti dulu. <goSnapdrop>Apa yang berubah setelah penjualan itu</goSnapdrop> kami bahas di halaman tersendiri.",
-        "cons": "Kode yang menjalankan situs aslinya tidak dipublikasikan, jadi pihak luar tidak bisa memeriksa apa yang dilakukannya sekarang. Hanya jaringan sama, tanpa kode atau room untuk menyeberang ke jaringan lain."
+        "facts": "snapdrop.net · browser apa pun · gratis · jaringan sama, atau jaringan mana pun dengan kode 6 digit · tanpa akun",
+        "body": "Snapdrop menampilkan perangkat di jaringan Anda dan, sejak LimeWire membangunnya ulang pada November 2026, menyambungkan yang lain dengan kode 6 digit. README GitHub-nya mengumumkan bahwa LimeWire telah mengakuisisinya. Transfer langsung berjalan dari browser ke browser, dan mengunggah ke link LimeWire adalah tombol terpisah. <goSnapdrop>Apa yang berubah setelah penjualan itu</goSnapdrop> kami bahas di halaman tersendiri.",
+        "cons": "Kedua halaman harus tetap terbuka, dan tidak ada server perantara untuk jaringan yang memblokir sambungan langsung. Halamannya menampilkan iklan, dan server pemasangannya tidak dipublikasikan."
       },
       "3": {
         "name": "ShareDrop",
-        "tag": "Ide yang sama dengan link room, juga di bawah LimeWire",
-        "facts": "sharedrop.io · browser apa pun · gratis · alamat IP publik yang sama, atau link room · tanpa akun untuk transfer langsung",
-        "body": "ShareDrop menaruh semua orang dengan alamat IP publik yang sama dalam satu room, dan tombol + membuat link room yang bisa dikirim ke perangkat di tempat lain. Menjatuhkan file ke avatar seseorang adalah transfer langsung. Halamannya juga punya area Upload Files, dan yang ini berbeda: file disimpan di LimeWire. <goSharedrop>Halaman ShareDrop kami</goSharedrop> memuat apa lagi yang ditambahkan pemilik barunya.",
-        "cons": "Halaman aslinya memperingatkan bahwa ia tidak bekerja dengan VPN. Ada iklan, dan satu tombol yang salah mengirim file ke server, bukan ke perangkat di sebelah Anda."
+        "tag": "Ide yang sama dengan kode QR, juga di bawah LimeWire",
+        "facts": "sharedrop.io · browser apa pun · gratis · jaringan sama, atau jaringan mana pun dengan kode 6 digit atau kode QR · tanpa akun untuk transfer langsung",
+        "body": "ShareDrop menampilkan perangkat di jaringan Anda, dan kode QR atau kode 6 digit menautkan perangkat di tempat lain selama 30 hari. Mengetuk sebuah perangkat adalah transfer langsung. \"Bagikan Tautan\" berbeda: file diunggah ke LimeWire, yang menyimpannya 3 hari bila Anda tanpa akun. <goSharedrop>Halaman ShareDrop kami</goSharedrop> memuat apa lagi yang berubah.",
+        "cons": "Halamannya menyebut VPN biasanya memblokir transfer langsung. Ada iklan, dan \"Bagikan Tautan\" mengirim file ke server, bukan ke perangkat di sebelah Anda."
       },
       "4": {
         "name": "AirDrop Web",
@@ -124,7 +124,7 @@
       "r4": "Kode open source untuk halaman yang Anda pakai",
       "r5": "Ada juga aplikasi native untuk ponsel dan komputer"
     },
-    "note": "Diperiksa pada 3 Oktober 2026 dengan membuka tiap situs dan membaca repositorinya bila ada. PairDrop menyeberang jaringan dengan kode pasangan 6 digit atau room publik 5 huruf, ShareDrop dengan link room, BIShare dengan kode 6 karakter. Area Upload Files di ShareDrop adalah layanan penyimpanan LimeWire, bukan bagian dari transfer langsung, jadi tidak dihitung sebagai ambil nanti. Snapdrop dan ShareDrop dimiliki LimeWire dan kode di balik halaman aslinya tidak dipublikasikan. Kami tidak menemukan repositori publik untuk AirDrop Web, dan halamannya hanya menjelaskan transfer di jaringan yang sama. Aplikasi web dan aplikasi BIShare berlisensi Apache 2.0 di GitHub; server API-nya tidak publik."
+    "note": "Diperiksa pada 3 Oktober 2026 dengan membuka tiap situs dan membaca repositorinya bila ada, Snapdrop dan ShareDrop sekali lagi pada 23 Desember 2026. PairDrop menyeberang jaringan dengan kode pasangan 6 digit atau room publik 5 huruf, Snapdrop dan ShareDrop dengan kode 6 digit, BIShare dengan kode 6 karakter. Di Snapdrop dan ShareDrop, ambil nanti berarti \"Bagikan Tautan\", unggahan yang disimpan LimeWire 3 hari tanpa akun. LimeWire memiliki keduanya dan mempublikasikan kode halamannya, tetapi tidak server pemasangannya. Kami tidak menemukan repositori publik untuk AirDrop Web, dan halamannya hanya menjelaskan transfer di jaringan yang sama. Aplikasi web dan aplikasi BIShare berlisensi Apache 2.0 di GitHub; server API-nya tidak publik."
   },
   "steps": {
     "title": "AirDrop online dengan BIShare, langkah demi langkah",
@@ -157,7 +157,7 @@
       },
       "1": {
         "h": "VPN atau data seluler membuat perangkat tampak di tempat lain",
-        "b": "Penemuan perangkat mengelompokkan berdasarkan alamat yang dilihat server. Laptop yang memakai VPN, atau ponsel yang diam-diam pindah ke data seluler, menunjukkan alamat lain dan masuk ke daftar lain. Halaman ShareDrop sendiri memperingatkan bahwa ia tidak bekerja dengan VPN. Matikan VPN, atau pasangkan dengan kode."
+        "b": "Penemuan perangkat mengelompokkan berdasarkan alamat yang dilihat server. Laptop yang memakai VPN, atau ponsel yang diam-diam pindah ke data seluler, menunjukkan alamat lain dan masuk ke daftar lain. Halaman ShareDrop sendiri menyebut VPN biasanya memblokir transfer langsung. Matikan VPN, atau pasangkan dengan kode."
       },
       "2": {
         "h": "Orang asing muncul di daftar",
@@ -247,7 +247,7 @@
       },
       "2": {
         "q": "Apakah AirDrop online gratis?",
-        "a": "Kelima alat di halaman ini gratis. BIShare dan PairDrop open source, tanpa paket berbayar untuk mengirim. Snapdrop dan ShareDrop juga gratis, walaupun keduanya kini milik LimeWire dan ShareDrop menampilkan iklan."
+        "a": "Kelima alat di halaman ini gratis. BIShare dan PairDrop open source, tanpa paket berbayar untuk mengirim. Snapdrop dan ShareDrop juga gratis, walaupun keduanya milik LimeWire dan menampilkan iklan."
       },
       "3": {
         "q": "Apakah AirDrop online bekerja antara iPhone dan Android?",
@@ -255,11 +255,11 @@
       },
       "4": {
         "q": "Apakah kedua perangkat harus di Wi-Fi yang sama?",
-        "a": "Untuk penemuan otomatis, ya. Untuk menyambung lintas dua jaringan diperlukan alat yang punya kode atau room: BIShare memakai kode 6 karakter, PairDrop kode pasangan 6 digit atau room 5 huruf, ShareDrop link room. Snapdrop dan AirDrop Web hanya bekerja di satu jaringan."
+        "a": "Untuk penemuan otomatis, ya. Untuk menyambung lintas dua jaringan diperlukan alat yang punya kode atau room: BIShare memakai kode 6 karakter, PairDrop kode pasangan 6 digit atau room 5 huruf, Snapdrop dan ShareDrop kode 6 digit. AirDrop Web hanya bekerja di satu jaringan."
       },
       "5": {
         "q": "Ke mana file saya pergi saat memakai AirDrop online?",
-        "a": "Pada transfer langsung, file berpindah dari satu browser ke browser lain dalam keadaan terenkripsi, dan tidak ada server yang menyimpan salinannya. Pengecualiannya adalah tombol unggah: area Upload Files di ShareDrop menyimpan file di LimeWire, dan link BIShare menyimpan salinan terenkripsi hingga 24 jam."
+        "a": "Pada transfer langsung, file berpindah dari satu browser ke browser lain dalam keadaan terenkripsi, dan tidak ada server yang menyimpan salinannya. Pengecualiannya adalah tombol unggah: \"Bagikan Tautan\" di Snapdrop dan ShareDrop menyimpan file di LimeWire, dan link BIShare menyimpan salinan terenkripsi hingga 24 jam."
       },
       "6": {
         "q": "Apakah ada batas ukuran file?",

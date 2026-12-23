@@ -10,13 +10,13 @@
     "ctaPrimary": "Obtenir BIShare gratuitement",
     "ctaSecondary": "Comment ça marche"
   },
-  "updated": "Mis à jour en septembre 2026 · Chaque service ci-dessous a été ouvert et vérifié à la main ce mois-ci",
+  "updated": "Mis à jour en décembre 2026 · snapdrop.net et sharedrop.io rouverts et revérifiés le 23 décembre 2026, les autres services en septembre 2026",
   "disclosure": "BIShare est notre produit, pondérez le classement en conséquence. Tout ce qui suit se vérifie dans les dépôts et sur les pages des projets, et quand un autre outil est la meilleure réponse, nous le nommons.",
   "quick": {
     "title": "Réponse rapide",
     "items": [
-      "<strong>Snapdrop n'est pas mort.</strong> LimeWire l'a racheté et snapdrop.net sert toujours une page de transfert à la marque Snapdrop. Ce qui a changé, c'est que le code derrière le site en service n'est plus publié : personne à l'extérieur ne peut donc vérifier ce que la version actuelle fait de vos fichiers.",
-      "<strong>Le remplaçant le plus proche, même geste :</strong> PairDrop. Un fork communautaire de Snapdrop, en GPL-3.0, toujours un simple onglet de navigateur, et il ajoute ce que Snapdrop n'a jamais eu : un code d'appairage à 6 chiffres, pour que deux appareils sur des réseaux différents se trouvent.",
+      "<strong>Snapdrop n'est pas mort.</strong> LimeWire l'a racheté, et depuis novembre 2026 snapdrop.net envoie de nouveau les fichiers directement d'un navigateur à l'autre. Les appareils d'un même Wi-Fi se voient, les autres se connectent avec un code à 6 chiffres, et le code de la page est public sur GitHub.",
+      "<strong>Le remplaçant le plus proche, même geste :</strong> PairDrop. Un fork communautaire de Snapdrop, en GPL-3.0, toujours un simple onglet de navigateur, avec un code d'appairage à 6 chiffres pour les appareils sur des réseaux différents et un relais pour les connexions qui ne peuvent pas être directes.",
       "<strong>Notre app :</strong> BIShare. Des applis natives sur cinq plateformes pour des transferts locaux à pleine vitesse, plus un lien navigateur de 100 Go pour quiconque n'est pas dans la pièce. Gratuit, open source, aucune inscription des deux côtés.",
       "<strong>Si vous voulez une appli et ne transférez qu'à la maison :</strong> LocalSend. Open source, même réseau uniquement, rien dans le cloud.",
       "<strong>Vous pouvez aussi héberger Snapdrop vous-même.</strong> Le code classique est toujours sur GitHub sous la licence d'origine, et un conteneur Docker le pose sur votre propre machine, seul moyen d'être certain que rien n'a changé à votre insu.",
@@ -25,7 +25,7 @@
   },
   "status": {
     "title": "Ce qui est réellement arrivé à Snapdrop",
-    "body": "Les résultats de recherche sur le sujet regorgent de nécrologies, et la plupart exagèrent. Voici ce que nous avons pu vérifier en ouvrant les sites et en lisant le dépôt en septembre 2026.",
+    "body": "Les résultats de recherche sur le sujet regorgent de nécrologies, et la plupart exagèrent. Voici ce que nous avons pu vérifier en ouvrant les sites et en lisant les dépôts en septembre 2026, puis de nouveau le 23 décembre 2026, après la refonte des deux pages par LimeWire.",
     "items": {
       "0": {
         "h": "LimeWire l'a racheté, et le dit dans le dépôt",
@@ -33,19 +33,23 @@
       },
       "1": {
         "h": "Septembre 2026 : LimeWire lui-même est vendu",
-        "b": "Le 14 septembre 2026, le projet de memecoin BabyDoge a annoncé l'acquisition de LimeWire, montant non divulgué, avec Abel Czupor aux commandes et un cap affiché sur les créateurs, le stockage décentralisé et des outils d'IA payés en jeton LMWR. Le communiqué ne mentionne pas Snapdrop. Le propriétaire de snapdrop.net a donc désormais son propre propriétaire, et une page de dépôt dans le navigateur n'apparaît nulle part dans ses plans — une raison de plus de vouloir le code dont vous dépendez au grand jour."
+        "b": "Le 14 septembre 2026, le projet de memecoin BabyDoge a annoncé l'acquisition de LimeWire, montant non divulgué, avec Abel Czupor aux commandes et un cap affiché sur les créateurs, le stockage décentralisé et des outils d'IA payés en jeton LMWR. Le communiqué ne mentionne pas Snapdrop. Le propriétaire de snapdrop.net a donc désormais son propre propriétaire, et c'est une raison de plus de vouloir le code dont vous dépendez au grand jour."
       },
       "2": {
         "h": "Le site est toujours debout, et ressemble toujours à Snapdrop",
-        "b": "Ouvrez snapdrop.net aujourd'hui et vous retrouvez la page familière : noms d'appareils, Upload Files, Upload Folder, Send a Message. Aucun mur d'inscription, aucun forfait de stockage sous le nez. Le logo est servi sous le nom snapdrop_by_lw.svg, le signe le plus clair du nouveau propriétaire. sharedrop.io reste lui aussi la page pair-à-pair classique. Si vous avez lu quelque part que les deux avaient disparu, ce n'était pas vrai ce mois-ci."
+        "b": "Ouvrez snapdrop.net aujourd'hui et vous trouvez une page conçue pour le transfert direct : votre appareil au centre sous un nom comme Lime Penguin, les autres du même Wi-Fi autour, et un bouton « Se connecter avec un code » pour le reste. Aucune inscription ne barre l'entrée. « Partager un lien » a son propre encadré et n'envoie quelque chose que si vous appuyez dessus. La page affiche aussi des publicités et une bannière pour un jeu de navigateur. sharedrop.io a reçu la même refonte. Si vous avez lu que les deux ont disparu, c'est faux."
       },
       "3": {
-        "h": "Ce qui a vraiment changé, c'est la transparence",
-        "b": "Ce qui se trouve sur GitHub est la version classique. Le code qui tourne sur le site en service n'est pas publié : personne hors de LimeWire ne peut donc confirmer comment un transfert est acheminé aujourd'hui, ni ce qui est journalisé. Pour un outil dont tout l'attrait tenait au fait que les fichiers passaient directement d'un navigateur à l'autre sans rien toucher, c'est une perte réelle, et c'est la raison honnête de partir, bien plus qu'une histoire de site disparu."
+        "h": "Le code de la page est de nouveau public",
+        "b": "En septembre 2026, le code du site en ligne n'était pas publié, et nous y voyions la raison honnête de partir. Cela a changé. Depuis le 25 novembre 2026, LimeWire conserve le code client de snapdrop.net dans un dépôt GitHub à lui, sous GPL-3.0, et le met à jour à chaque déploiement. Une partie reste fermée : le README indique que le serveur d'appairage n'est pas inclus et n'accepte que les connexions venant de snapdrop.net. Ce serveur présente les appareils ; les fichiers n'y passent pas."
       },
       "4": {
         "h": "Pourquoi les gens voulaient déjà une alternative avant ça",
-        "b": "Les deux appareils devaient être sur le même réseau, et sur un réseau d'hôtel ou de bureau qui isole les clients, ils ne se voyaient pas du tout. Il n'y avait pas d'appli, donc un gros transfert mourait avec l'onglet. Et rien n'atteignait une personne absente du bâtiment. Le rachat a donné un coup d'accélérateur à la recherche ; ces limites en ont toujours été le fond."
+        "b": "Les deux appareils devaient être sur le même réseau, et sur un réseau d'hôtel ou de bureau qui isole les clients, ils ne se voyaient pas du tout. Il n'y avait pas d'appli, donc un gros transfert mourait avec l'onglet. Et rien n'atteignait une personne absente du bâtiment. Le rachat a donné un coup d'accélérateur à la recherche ; ces limites en ont toujours été le fond. La page refaite supprime la première limite avec son code à 6 chiffres. Il n'y a toujours pas d'appli, et un transfert direct exige toujours que les deux pages restent ouvertes."
+      },
+      "5": {
+        "h": "Novembre 2026 : le transfert direct est de retour",
+        "b": "Pendant un temps, snapdrop.net était devenu une page d'envoi vers un serveur, et LimeWire écrit que beaucoup d'utilisateurs lui ont dit ne pas venir pour cela. La voie directe a donc été reconstruite. Les fichiers vont d'un navigateur à l'autre par WebRTC, chiffrés de bout en bout avec DTLS, et les appareils sur des réseaux différents s'associent avec un code à 6 chiffres ou un QR code. Il n'y a pas de relais : lors de notre connexion du 23 décembre 2026, le serveur d'appairage n'a fourni que des adresses STUN. Si deux réseaux bloquent la voie directe, la page vous le dit au lieu de faire passer le fichier ailleurs. « Partager un lien » est un envoi séparé et facultatif vers LimeWire, jusqu'à 4 Go et 3 jours sans compte. Un transfert direct reste dans la mémoire du navigateur destinataire jusqu'à la fin ; LimeWire recommande donc de ne pas dépasser environ 500 Mo par lot sur un téléphone et quelques gigaoctets sur un ordinateur."
       }
     }
   },
@@ -99,8 +103,8 @@
       "3": {
         "name": "ShareDrop",
         "tag": "L'autre page classique, le même nouveau propriétaire",
-        "facts": "Tout navigateur · gratuit · même réseau, ou un lien de salon · WebRTC · sans compte",
-        "body": "<goSharedrop>ShareDrop</goSharedrop> est antérieur à la popularité de Snapdrop et fonctionne pareil : ouvrez la page sur deux appareils, glissez, c'est fait. Il ajoute un lien de salon que vous pouvez envoyer à quelqu'un, ce qui assouplit un peu la contrainte du même réseau. Il marche encore aujourd'hui. À savoir avant de s'y installer : LimeWire a racheté celui-ci également, donc passer de Snapdrop à ShareDrop pour une raison de propriété ne vous déplace nulle part.",
+        "facts": "Tout navigateur · gratuit · même réseau, ou tout réseau avec un code à 6 chiffres ou un QR code · WebRTC, sans relais · sans compte",
+        "body": "<goSharedrop>ShareDrop</goSharedrop> est antérieur à la popularité de Snapdrop et fonctionne pareil : ouvrez la page sur deux appareils, glissez, c'est fait. Il a été refait en même temps que Snapdrop en novembre 2026. Un code à 6 chiffres ou un QR code associe désormais des appareils sur des réseaux différents pour 30 jours, et le code de sa page est public sous licence MIT. À savoir avant de s'y installer : LimeWire a racheté celui-ci également, donc passer de Snapdrop à ShareDrop pour une raison de propriété ne vous déplace nulle part.",
         "cons": "Même propriétaire que Snapdrop, pas d'applis, et la même contrainte d'onglet qui doit rester ouvert."
       },
       "4": {
@@ -147,7 +151,7 @@
       "r6": "Le code du service en fonctionnement est publié",
       "r7": "Gratuit, sans offre payante pour envoyer"
     },
-    "note": "Vérifié en septembre 2026 en ouvrant chaque service. Snapdrop et ShareDrop appartiennent tous deux à LimeWire ; le code classique de Snapdrop sur GitHub est publié, celui qui tourne sur snapdrop.net ne l'est pas, d'où la croix sur cette ligne. PairDrop appaire entre réseaux avec un code à 6 chiffres et propose des salons publics temporaires via un code à 5 lettres. L'offre gratuite de Transfer.zip n'a pas de limite de taille parce que le transfert est vivant : il se termine quand votre onglet se ferme."
+    "note": "Snapdrop vérifié le 23 décembre 2026, les autres services en septembre 2026, en ouvrant chacun d'eux. Snapdrop et ShareDrop appartiennent tous deux à LimeWire. Snapdrop franchit les réseaux avec un code à 6 chiffres. Le destinataire ne peut y récupérer un fichier plus tard que par « Partager un lien », un envoi que LimeWire garde 3 jours sans compte ; les offres payantes de LimeWire relèvent les limites de ces liens, d'où la croix sur la dernière ligne. La ligne du chiffrement décrit ses transferts directs. Le code de sa page est public et son serveur d'appairage ne l'est pas, tout comme BIShare publie ses applis et son application web mais pas son serveur d'API. PairDrop appaire entre réseaux avec un code à 6 chiffres et propose des salons publics temporaires via un code à 5 lettres. L'offre gratuite de Transfer.zip n'a pas de limite de taille parce que le transfert est vivant : il se termine quand votre onglet se ferme."
   },
   "situations": {
     "title": "Quoi ouvrir, selon la situation",
@@ -162,7 +166,7 @@
       },
       "2": {
         "h": "L'autre personne est sur un autre réseau",
-        "b": "Snapdrop n'a jamais su faire cela. Appairez-vous avec le code à 6 chiffres de PairDrop si vous restez tous les deux en ligne, ou <goTransfer>envoyez un lien BIShare</goTransfer> si elle doit pouvoir le récupérer plus tard, à son rythme."
+        "b": "L'ancien Snapdrop n'a jamais su faire cela. Le snapdrop.net d'aujourd'hui le fait avec un code à 6 chiffres, et PairDrop aussi, tant que vous restez tous les deux en ligne. Ou bien <goTransfer>envoyez un lien BIShare</goTransfer> si la personne doit pouvoir le récupérer plus tard, à son rythme."
       },
       "3": {
         "h": "Un réseau d'hôtel, de café ou de bureau",
@@ -205,7 +209,7 @@
       },
       "1": {
         "h": "Un transfert par navigateur s'arrête avec l'onglet",
-        "b": "C'est la limite pratique de tout outil façon Snapdrop, PairDrop compris. Refermez le capot, perdez la connexion, et un transfert de 30 Go repart de zéro. Une appli installée peut maintenir le transfert ouvert pendant que l'écran s'endort."
+        "b": "C'est la limite pratique de tout outil façon Snapdrop, PairDrop compris. Refermez le capot, perdez la connexion, et un transfert de 30 Go repart de zéro. Une appli installée peut maintenir le transfert ouvert pendant que l'écran s'endort. Snapdrop et ShareDrop reprennent désormais là où ils s'étaient arrêtés une fois les deux pages rouvertes, mais rien n'avance d'ici là."
       },
       "2": {
         "h": "Sur internet, votre débit montant décide de tout",
@@ -219,11 +223,11 @@
     "items": {
       "0": {
         "h": "Pair à pair, rien de stocké",
-        "b": "PairDrop, ShareDrop et un Snapdrop auto-hébergé déplacent les données entre navigateurs sur du WebRTC chiffré ; le serveur ne fait que présenter les deux côtés. Les transferts locaux de BIShare se comportent pareil, et <goEncrypted>ses liens sont chiffrés de bout en bout</goEncrypted> avec la clé dans le fragment de l'URL, nous ne pouvons donc pas les lire non plus."
+        "b": "Snapdrop, ShareDrop et PairDrop déplacent les données entre navigateurs sur du WebRTC chiffré ; le serveur ne fait que présenter les deux côtés. Les transferts locaux de BIShare se comportent pareil, et <goEncrypted>ses liens sont chiffrés de bout en bout</goEncrypted> avec la clé dans le fragment de l'URL, nous ne pouvons donc pas les lire non plus."
       },
       "1": {
         "h": "Le code publié est ce qui rend la promesse vérifiable",
-        "b": "PairDrop, LocalSend, Transfer.zip et BIShare publient le code qu'ils exécutent. Le snapdrop.net actuel ne le fait pas, ce qui ne prouve rien de mal : cela signifie seulement qu'il faut croire sa promesse de confidentialité au lieu de pouvoir la lire."
+        "b": "PairDrop, LocalSend et Transfer.zip publient le code qu'ils exécutent. BIShare publie ses applis et son application web, et depuis novembre 2026 LimeWire publie la page de snapdrop.net : chacun peut lire comment se fait un transfert. Dans ces deux derniers cas, le serveur derrière n'est pas public, il faut donc croire sur parole ce qu'il enregistre."
       },
       "2": {
         "h": "Regardez d'où une offre gratuite tire son argent",
@@ -240,19 +244,19 @@
       },
       "1": {
         "q": "Snapdrop fonctionne-t-il encore en 2026 ?",
-        "a": "Oui. LimeWire a racheté le projet et snapdrop.net sert toujours une page de transfert Snapdrop qui fonctionne, tout comme sharedrop.io sous le même propriétaire. Le changement qui compte, c'est que le code du site en service n'est plus publié, son comportement n'est donc plus vérifiable de l'extérieur."
+        "a": "Oui. LimeWire a racheté le projet et snapdrop.net fonctionne, tout comme sharedrop.io chez le même propriétaire. Depuis novembre 2026, les deux envoient de nouveau les fichiers directement entre navigateurs : les appareils d'un même Wi-Fi se trouvent, les autres se connectent avec un code à 6 chiffres. L'envoi vers un lien LimeWire est un bouton à part."
       },
       "2": {
         "q": "Que s'est-il passé entre Snapdrop et LimeWire ?",
-        "a": "Le README de Snapdrop sur GitHub annonce le rachat directement : « Snapdrop has been acquired by LimeWire. » La même note précise que le dépôt reste en l'état et que chacun peut continuer à faire tourner la version classique sur sa propre infrastructure. ShareDrop est allé au même propriétaire."
+        "a": "Le README de Snapdrop sur GitHub annonce le rachat directement : « Snapdrop has been acquired by LimeWire. » La même note précise que le dépôt reste en l'état et que chacun peut continuer à faire tourner la version classique sur sa propre infrastructure. ShareDrop est allé au même propriétaire. En novembre 2026, LimeWire a refait les deux sites autour du transfert direct."
       },
       "3": {
         "q": "Snapdrop est-il sûr à utiliser aujourd'hui ?",
-        "a": "Nous n'avons rien trouvé qui dise le contraire, et la page se comporte toujours comme l'original. Ce que vous ne pouvez plus faire, c'est le vérifier, puisque le code derrière le site en service n'est pas publié. Si cela compte pour ce que vous envoyez, prenez un outil dont le code en exécution est ouvert, ou hébergez vous-même Snapdrop ou PairDrop."
+        "a": "Rien de ce que nous avons trouvé n'indique le contraire. Un transfert direct est chiffré entre les deux navigateurs, ne passe par aucun relais, et le destinataire doit accepter les fichiers. Le code de la page est sur GitHub, on peut donc le vérifier ; pas le serveur d'appairage. Un lien de partage est autre chose : LimeWire stocke le fichier, et toute personne qui a le lien peut l'ouvrir. Si vous préférez ne dépendre de personne, hébergez vous-même Snapdrop ou PairDrop."
       },
       "4": {
         "q": "Existe-t-il une alternative à Snapdrop qui marche entre réseaux différents ?",
-        "a": "Deux approches. PairDrop appaire deux appareils avec un code à 6 chiffres, ou les place dans un salon public temporaire via un code à 5 lettres, puis transfère en pair à pair même entre réseaux. BIShare vous donne un lien que l'autre personne ouvre quand elle peut, jusqu'à 100 Go, sans exiger que vous soyez en ligne au même moment."
+        "a": "Oui. Snapdrop lui-même relie depuis novembre 2026 des appareils sur des réseaux différents avec un code à 6 chiffres, et PairDrop fait de même ou les place dans un salon public temporaire via un code à 5 lettres. Quand deux réseaux bloquent la connexion directe, PairDrop peut passer par un relais, tandis que Snapdrop propose un lien. BIShare vous donne un lien que l'autre personne ouvre quand elle peut, jusqu'à 100 Go, sans exiger que vous soyez en ligne au même moment."
       },
       "5": {
         "q": "Puis-je héberger Snapdrop moi-même ?",
@@ -260,7 +264,7 @@
       },
       "6": {
         "q": "Quelle différence entre Snapdrop, PairDrop et LocalSend ?",
-        "a": "Snapdrop et PairDrop sont des pages web : rien à installer, les deux appareils ouvrent une URL. PairDrop ajoute l'appairage entre réseaux et est activement maintenu. LocalSend est une appli installée sur cinq plateformes, plus rapide et plus stable pour de gros dossiers, mais elle ne fonctionne qu'à l'intérieur d'un réseau et les deux côtés en ont besoin."
+        "a": "Snapdrop et PairDrop sont des pages web : rien à installer, les deux appareils ouvrent une URL, et toutes deux appairent des appareils entre réseaux avec un code à 6 chiffres. Snapdrop appartient à LimeWire et ne relaie jamais un transfert. PairDrop est un projet communautaire qui peut utiliser un relais quand aucune voie directe n'existe, et il est facile à héberger soi-même. LocalSend est une appli installée sur cinq plateformes, plus rapide et plus stable pour de gros dossiers, mais elle ne fonctionne qu'à l'intérieur d'un réseau et les deux côtés en ont besoin."
       },
       "7": {
         "q": "Une alternative à Snapdrop fonctionne-t-elle sans internet ?",
@@ -294,9 +298,9 @@
       "right": "Son appareil"
     },
     "status": {
-      "alt": "Tableau avant et maintenant de Snapdrop : autrefois projet open source indépendant, aujourd'hui propriété de LimeWire ; le site est toujours en ligne avec le même aspect ; le code qui le fait tourner n'est plus publié ; la version classique peut encore être auto-hébergée.",
+      "alt": "Tableau avant et maintenant de Snapdrop : autrefois projet open source indépendant, aujourd'hui propriété de LimeWire ; le site est en ligne et envoie de nouveau les fichiers directement ; le code de la page est sur GitHub, le serveur d'appairage n'est pas public ; la version classique peut encore être auto-hébergée.",
       "title": "Snapdrop, avant et maintenant",
-      "sub": "Vérifié en ouvrant le site et en lisant le dépôt, septembre 2026",
+      "sub": "Vérifié en ouvrant le site et en lisant les dépôts, décembre 2026",
       "colRow": "",
       "colThen": "Snapdrop classique",
       "colNow": "snapdrop.net aujourd'hui",
@@ -309,12 +313,12 @@
         "site": {
           "label": "Le site est-il en ligne",
           "then": "Oui",
-          "now": "Oui, même page qu'avant"
+          "now": "Oui, le transfert direct est revenu"
         },
         "code": {
           "label": "Code du site en ligne",
           "then": "Publié sur GitHub",
-          "now": "Non publié"
+          "now": "Page sur GitHub, serveur non public"
         },
         "selfhost": {
           "label": "Héberger sa propre copie",

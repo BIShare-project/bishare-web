@@ -23,8 +23,12 @@ import { breadcrumbLd } from "@/lib/breadcrumb-ld";
  * "ShareDrop alternative" — the SERP is AlternativeTo, Semrush competitor
  * pages, storage.to and a generic 1,800-word Textunnel list that names no
  * products. None says what sharedrop.io does after the February 2025 LimeWire
- * takeover (ad slots, an upload box that stores files with LimeWire) or that
- * ShareDrop groups devices by public IP address.
+ * takeover or that ShareDrop groups devices by public IP address.
+ *
+ * Re-checked on 23 December 2026: the site was rebuilt in November around
+ * direct WebRTC transfers with a 6-digit code or QR code for other networks,
+ * "Share a Link" is a separate upload to LimeWire, the page code is public,
+ * and ads remain.
  *
  * This page dates the change, explains discovery and rooms, ranks seven
  * alternatives including self-hosted ShareDrop Classic, and compares live
@@ -36,18 +40,19 @@ import { breadcrumbLd } from "@/lib/breadcrumb-ld";
 
 const SLUG = "/sharedrop-alternative";
 const NS = "sharedropAlt";
-const LAST_UPDATED = "2026-09-19";
+const LAST_UPDATED = "2026-12-23";
 
-const QUICK_ITEMS = ["0", "1", "2", "3", "4", "5"] as const;
-const WHAT_ITEMS = ["0", "1", "2", "3", "4", "5"] as const;
+/* Item 5 answers "does sharedrop.io itself still work", so it leads. */
+const QUICK_ITEMS = ["5", "0", "1", "2", "3", "4"] as const;
+const WHAT_ITEMS = ["0", "1", "2", "3", "4", "5", "6"] as const;
 const HOW_ITEMS = ["0", "1", "2", "3"] as const;
-const LIMITS_ITEMS = ["0", "1", "2", "3", "4"] as const;
+const LIMITS_ITEMS = ["0", "1", "2", "3", "4", "5"] as const;
 const ALT_ITEMS = ["0", "1", "2", "3", "4", "5", "6"] as const;
 const ROOMS_ITEMS = ["0", "1", "2", "3"] as const;
 const SELFHOST_ITEMS = ["0", "1", "2", "3"] as const;
 const CHOOSE_ITEMS = ["0", "1", "2", "3", "4"] as const;
 const SECURITY_ITEMS = ["0", "1", "2"] as const;
-const FAQ_ITEMS = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"] as const;
+const FAQ_ITEMS = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "10"] as const;
 
 /* Comparison truth table. Columns: BIShare, PairDrop, FilePizza, ToffeeShare, LocalSend,
    Taildrop.

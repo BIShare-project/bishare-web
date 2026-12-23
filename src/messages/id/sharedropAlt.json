@@ -1,16 +1,16 @@
 {
   "meta": {
     "title": "Alternatif ShareDrop: sharedrop.io Masih Ada, Punya LimeWire",
-    "description": "sharedrop.io masih online, tetapi sejak Februari 2025 dimiliki LimeWire dan halamannya kini memuat iklan. Cara kerjanya, di mana kurangnya, dan apa penggantinya."
+    "description": "sharedrop.io masih online di bawah LimeWire, dan sejak November 2026 kembali mengirim file langsung antar browser. Cara kerjanya, di mana kurangnya, dan apa penggantinya."
   },
   "hero": {
     "eyebrow": "Alternatif ShareDrop",
     "title": "Alternatif ShareDrop terbaik",
-    "body": "ShareDrop adalah salah satu halaman web pertama yang meniru <goAirdropAlt>AirDrop</goAirdropAlt> di browser: buka sharedrop.io di dua perangkat, lihat avatar masing-masing, jatuhkan file, dan file langsung menyeberang lewat WebRTC. Di 2026 situsnya masih aktif, tetapi bukan lagi milik pembuatnya. LimeWire membelinya pada awal 2025, dan kini halamannya memuat skrip LimeWire untuk lima slot iklan serta tombol Upload Files yang mengirim file ke server LimeWire, bukan ke perangkat di sebelah Anda. Banyak orang ingin perilaku lamanya tanpa pemilik baru, dan sebagian memang sejak dulu butuh lebih dari yang bisa dilakukan satu tab. Panduan ini menjelaskan apa yang berubah, bagaimana ShareDrop sebenarnya menentukan perangkat yang terlihat, di mana kekurangannya, memeringkat tujuh alternatif termasuk ShareDrop Classic yang di-host sendiri, dan menunjukkan cara mengirim ke orang di jaringan lain. <strong>BIShare</strong> buatan kami ikut masuk: <strong>gratis dan berlisensi Apache 2.0, berjalan di browser lewat bishare.app dan sebagai aplikasi untuk Android, iPhone, Windows, macOS, dan Linux</strong>. <highlight><goNoAccount>Tanpa akun di kedua sisi</goNoAccount>.</highlight>",
+    "body": "ShareDrop adalah salah satu halaman web pertama yang meniru <goAirdropAlt>AirDrop</goAirdropAlt> di browser: buka sharedrop.io di dua perangkat, lihat avatar masing-masing, jatuhkan file, dan file langsung menyeberang lewat WebRTC. Di 2026 situsnya masih aktif, tetapi bukan lagi milik pembuatnya. LimeWire membelinya pada awal 2025, dan selama beberapa waktu tombol utamanya mengirim file ke server LimeWire, bukan ke perangkat di sebelah Anda. Pada November 2026 LimeWire mengembalikan transfer langsung dan menambahkan kode 6 digit serta kode QR untuk perangkat di jaringan lain; mengunggah ke tautan kini tombol terpisah. Masih banyak orang yang ingin perilaku lamanya tanpa pemilik baru, dan sebagian memang sejak dulu butuh lebih dari yang bisa dilakukan satu tab. Panduan ini menjelaskan apa yang berubah, bagaimana ShareDrop sebenarnya menentukan perangkat yang terlihat, di mana kekurangannya, memeringkat tujuh alternatif termasuk ShareDrop Classic yang di-host sendiri, dan menunjukkan cara mengirim ke orang di jaringan lain. <strong>BIShare</strong> buatan kami ikut masuk: <strong>gratis dan berlisensi Apache 2.0, berjalan di browser lewat bishare.app dan sebagai aplikasi untuk Android, iPhone, Windows, macOS, dan Linux</strong>. <highlight><goNoAccount>Tanpa akun di kedua sisi</goNoAccount>.</highlight>",
     "ctaPrimary": "Dapatkan BIShare gratis",
     "ctaSecondary": "Cara kerjanya"
   },
-  "updated": "Diperbarui September 2026 · Kode dan skrip sharedrop.io diperiksa 14 September 2026, data proyek dari repositori GitHub ShareDrop, PairDrop, dan FilePizza",
+  "updated": "Diperbarui Desember 2026 · sharedrop.io, skripnya, dan repositori publiknya dicek ulang pada 23 Desember 2026, fakta proyek dari repositori GitHub ShareDrop, PairDrop, dan FilePizza",
   "disclosure": "Kami yang membuat BIShare, jadi pertimbangkan peringkat ini dengan mengingat hal itu. Kalau alat berbasis browser saja seperti PairDrop lebih cocok, halaman ini mengatakannya.",
   "quick": {
     "title": "Jawaban singkat",
@@ -20,12 +20,12 @@
       "<strong>Satu file, satu penerima, tidak disimpan di mana pun:</strong> FilePizza atau ToffeeShare, asalkan tab Anda tetap terbuka sampai unduhan selesai.",
       "<strong><goLargeFiles>Folder besar</goLargeFiles> antara komputer dan HP milik sendiri:</strong> aplikasi lebih andal daripada tab. BIShare atau LocalSend di satu router, atau Taildrop kalau Anda sudah memakai Tailscale.",
       "<strong>Anda suka ShareDrop persis seperti dulu:</strong> kode aslinya yang berlisensi MIT masih utuh di GitHub dan siap di-host, tetapi butuh database Firebase.",
-      "<strong>Tetap memakai sharedrop.io:</strong> jatuhkan file ke avatar seseorang untuk transfer langsung. Area Upload Files justru mengirimnya ke LimeWire."
+      "<strong>Memakai sharedrop.io itu sendiri:</strong> berfungsi, dan kembali langsung. Ketuk perangkat di Wi-Fi yang sama, atau tekan \"Hubungkan dengan kode\" untuk perangkat di jaringan lain. \"Bagikan Tautan\" adalah tombol yang mengunggah file ke LimeWire."
     ]
   },
   "what": {
     "title": "Apa yang terjadi pada ShareDrop",
-    "body": "ShareDrop tidak pernah tutup, itulah sebabnya banyak panduan masih merekomendasikannya seolah tidak ada yang berubah. Tampilannya sama; siapa pengelolanya dan apa lagi yang dimuatnya, tidak.",
+    "body": "ShareDrop tidak pernah tutup, karena itu banyak panduan masih merekomendasikannya seolah tidak ada yang berubah. Ini yang memang berubah, berurutan, sampai pengecekan terakhir kami pada 23 Desember 2026.",
     "items": {
       "0": {
         "h": "2014: tiruan AirDrop di browser",
@@ -37,7 +37,7 @@
       },
       "2": {
         "h": "Kode klasiknya dibekukan",
-        "b": "README menyebut repositori akan dibiarkan apa adanya dan versi klasik tetap bisa dijalankan di infrastruktur sendiri. Perubahan terakhir di luar dokumentasi hanyalah perbaikan tautan kecil pada Januari 2024. Yang berjalan di sharedrop.io sekarang bukan kode dari repositori itu, jadi tidak ada pihak di luar LimeWire yang bisa mengauditnya."
+        "b": "README menyebut repositori akan dibiarkan apa adanya dan versi klasik tetap bisa dijalankan di infrastruktur sendiri. Perubahan terakhir di luar dokumentasi hanyalah perbaikan tautan kecil pada Januari 2024. Yang berjalan di sharedrop.io sekarang bukan kode dari repositori itu. Situsnya punya repositori baru sendiri, dijelaskan di bawah."
       },
       "3": {
         "h": "September 2026: slot iklan dan upload ke LimeWire",
@@ -48,8 +48,12 @@
         "b": "Pada 14 September 2026 proyek memecoin BabyDoge mengumumkan telah mengakuisisi LimeWire, nilai tidak diungkap, dengan Abel Czupor di pucuk pimpinan dan arah yang dinyatakan pada kepemilikan kreator, penyimpanan terdesentralisasi, dan alat AI yang dibayar dengan token LMWR. ShareDrop tidak disebut. Apa pun jadinya sharedrop.io berikutnya kini diputuskan dua pemilik jauh dari pengembang yang menulisnya."
       },
       "5": {
-        "h": "Bagian peer-to-peer masih ada",
-        "b": "Avatar, tombol + untuk room, dan teks yang menjelaskan bahwa file berpindah langsung dari pengirim ke penerima masih ada. Jadi ShareDrop tetap bisa dipakai sebagai halaman kirim file, selama Anda memakai avatar, bukan kotak upload. Alasan untuk pindah adalah kepercayaan dan kejelasan, bukan situs yang mati."
+        "h": "November 2026: transfer langsung kembali",
+        "b": "LimeWire membangun ulang halamannya dari nol. Perangkat di Wi-Fi yang sama muncul di layar masing-masing. Untuk perangkat di jaringan lain, tekan \"Hubungkan dengan kode\", pindai kode QR atau ketik 6 digit, lalu konfirmasi; setelah itu keduanya saling menemukan selama 30 hari. File berjalan lewat WebRTC, terenkripsi dengan DTLS, dan tidak ada yang diteruskan lewat perantara: pada 23 Desember 2026 server pemasangannya memberi kami alamat STUN tanpa server TURN. \"Bagikan Tautan\" adalah tombol terpisah yang mengunggah ke LimeWire, sampai 4 GB dan 3 hari tanpa akun. Tombol + untuk room sudah tidak ada di halaman itu."
+      },
+      "6": {
+        "h": "November 2026: kode halamannya terbuka",
+        "b": "Sejak 25 November 2026 kode klien sharedrop.io ada di repositori GitHub yang dikelola LimeWire, berlisensi MIT, dan diperbarui setiap kali situsnya diperbarui. README-nya menyebut proyek asli Szymon Nowak sebagai dasarnya, dan menyatakan server pemasangan tidak disertakan serta hanya menerima sambungan dari sharedrop.io. Iklannya tetap ada: pada kunjungan terakhir kami halamannya menampilkan banner game browser dan memuat skrip iklan pihak ketiga. Jadi alasan mencari yang lain adalah pemiliknya, iklannya, atau kebutuhan yang tidak dipenuhi halaman itu, bukan situs yang mati."
       }
     }
   },
@@ -63,15 +67,15 @@
       },
       "1": {
         "h": "Kenapa kadang muncul orang asing",
-        "b": "Jaringan besar sering menaruh ratusan orang di balik satu alamat publik: kampus, kantor, hotel, atau operator seluler yang memakai CGNAT. Di sana ShareDrop bisa menampilkan avatar orang yang tak pernah Anda temui, dan mereka melihat avatar Anda. Penerima tetap harus menerima, tetapi ini bukan lingkaran pribadi seperti yang dibayangkan banyak orang."
+        "b": "Jaringan besar sering menaruh ratusan orang di balik satu alamat publik: kampus, kantor, hotel, atau operator seluler yang memakai CGNAT. Di sana ShareDrop bisa menampilkan avatar orang yang tak pernah Anda temui, dan mereka melihat avatar Anda. Penerima tetap harus menerima, tetapi ini bukan lingkaran pribadi seperti yang dibayangkan banyak orang. Halaman yang baru berhenti menampilkan perangkat bila terlalu banyak yang berbagi satu jaringan, dan meminta Anda menautkan perangkat Anda dengan kode."
       },
       "2": {
         "h": "Kenapa laptop sendiri kadang hilang",
-        "b": "Kebalikannya juga terjadi. Laptop yang memakai VPN, HP yang memakai data seluler, atau PC yang lalu lintasnya keluar lewat gateway lain punya alamat publik berbeda, sehingga masuk room lain meski di meja yang sama. Halamannya kini memperingatkan bahwa ShareDrop tidak berfungsi dengan VPN."
+        "b": "Kebalikannya juga terjadi. Laptop yang memakai VPN, HP yang memakai data seluler, atau PC yang lalu lintasnya keluar lewat gateway lain punya alamat publik berbeda, sehingga masuk room lain meski di meja yang sama. Halamannya kini menyebut VPN biasanya memblokir transfer langsung dan menyarankan mematikannya selama file dikirim."
       },
       "3": {
-        "h": "Room untuk sisanya",
-        "b": "Untuk perangkat di jaringan berbeda, tombol + membuat room dengan URL sendiri. Siapa pun yang membuka URL itu bergabung ke room dan saling melihat, lalu transfer berjalan peer-to-peer lewat WebRTC. Penemuan dan signaling selalu butuh internet, bahkan saat kedua perangkat tersambung ke router yang sama."
+        "h": "Dulu room, sekarang kode 6 digit",
+        "b": "Untuk perangkat di jaringan berbeda, tombol + dulu membuat room dengan URL sendiri, dan semua yang membuka URL itu saling melihat. Sejak November 2026 tugas itu diambil kode 6 digit atau kode QR. Kodenya terus berganti, layar satunya harus mengonfirmasi, dan perangkat yang sudah ditautkan saling melihat dari jaringan mana pun selama 30 hari. Penemuan dan signaling selalu butuh internet, bahkan saat kedua perangkat tersambung ke router yang sama, dan itu tidak berubah."
       }
     }
   },
@@ -81,11 +85,11 @@
     "items": {
       "0": {
         "h": "Kedua tab harus tetap terbuka",
-        "b": "Transfer WebRTC hidup di dalam dua tab browser. Kalau pengirim menutup halaman, HP mengunci layar dan menangguhkan tab, atau laptop tidur, transfer berhenti dan harus diulang dari awal."
+        "b": "Transfer WebRTC hidup di dalam dua tab browser. Kalau pengirim menutup halaman, HP mengunci layar dan menangguhkan tab, atau laptop tidur, transfer berhenti. Sejak dibangun ulang, sharedrop.io menunggu perangkat satunya dan melanjutkan dari titik terhenti begitu halamannya dibuka lagi, tetapi selama itu tidak ada yang bergerak."
       },
       "1": {
         "h": "Tidak ada yang bisa diambil nanti",
-        "b": "ShareDrop hanya memindahkan file selama kedua orang online di saat yang sama. Tidak ada tautan yang menunggu rekan di zona waktu lain, dan tidak bisa mengirim sekarang agar diunduh besok."
+        "b": "Transfer langsung hanya berjalan saat kedua orang online di waktu yang sama. Untuk rekan di zona waktu lain ada \"Bagikan Tautan\", tetapi itu unggahan ke LimeWire: sampai 4 GB tanpa akun, dihapus setelah 3 hari, dan terbuka bagi siapa pun yang punya tautannya."
       },
       "2": {
         "h": "Penemuan bergantung pada server dan internet",
@@ -97,7 +101,11 @@
       },
       "4": {
         "h": "Dua tombol dengan fungsi sangat berbeda",
-        "b": "Di halaman sekarang, menjatuhkan file ke avatar berarti peer-to-peer, sedangkan area Upload Files menyimpannya di LimeWire. Keduanya ada di satu layar, dan orang yang terburu-buru bisa memilih yang salah tanpa sadar."
+        "b": "Mengetuk perangkat mengirim file secara peer-to-peer, sedangkan \"Bagikan Tautan\" mengunggahnya ke LimeWire. Sejak dibangun ulang, halamannya menuliskan itu dengan jelas di samping tombol. Keduanya tetap ada di satu layar, jadi periksa tombol mana yang Anda tekan."
+      },
+      "5": {
+        "h": "Memori membatasi transfer langsung",
+        "b": "FAQ LimeWire sendiri menyebut transfer langsung sekitar 500 MB sekali kirim ke HP dan beberapa gigabyte ke komputer, karena browser penerima harus menampung file di memori. Folder tidak bisa dikirim langsung, hanya sebagai tautan."
       }
     }
   },
@@ -110,14 +118,14 @@
         "name": "BIShare",
         "tag": "Terbaik saat penerima tidak perlu online bersamaan",
         "facts": "bishare.app di browser apa pun, plus aplikasi Android, iPhone, Windows, macOS, dan Linux · Apache 2.0 · tautan hingga 100 GB, terenkripsi, kedaluwarsa setelah 6, 12, atau 24 jam · room dengan mode cloud atau peer-to-peer lokal · tanpa akun",
-        "body": "BIShare menutupi dua sisi yang dikerjakan ShareDrop, plus bagian yang tidak pernah bisa ia lakukan. Di browser, upload file, dapatkan tautan dan kode enam karakter, tutup laptop, lalu penerima mengunduh nanti dari browser apa pun. Untuk grup, room yang dimasuki dengan kode pendek bisa berjalan dalam mode lokal, di mana file langsung berpindah antarbrowser di satu Wi-Fi, atau mode cloud untuk orang di tempat berbeda. Pasang aplikasinya di perangkat Anda dan mereka saling menemukan lewat Wi-Fi bersama atau hotspot HP, tanpa batas ukuran.",
+        "body": "BIShare menutupi dua sisi yang dikerjakan ShareDrop, dan tautannya memuat sampai 100 GB, sedangkan tautan ShareDrop berhenti di 4 GB tanpa akun. Di browser, upload file, dapatkan tautan dan kode enam karakter, tutup laptop, lalu penerima mengunduh nanti dari browser apa pun. Untuk grup, room yang dimasuki dengan kode pendek bisa berjalan dalam mode lokal, di mana file langsung berpindah antarbrowser di satu Wi-Fi, atau mode cloud untuk orang di tempat berbeda. Pasang aplikasinya di perangkat Anda dan mereka saling menemukan lewat Wi-Fi bersama atau hotspot HP, tanpa batas ukuran.",
         "cons": "Tautan dari browser menolak jenis file yang dapat dieksekusi seperti .exe, .msi, dan .sh, dan transfer langsung tercepat butuh aplikasi di kedua perangkat."
       },
       "1": {
         "name": "PairDrop",
         "tag": "Pengganti setara terbaik di browser",
         "facts": "Browser modern apa pun, bisa dipasang sebagai PWA · GPL-3.0 · penemuan di jaringan yang sama · pemasangan permanen dengan kode 6 digit atau QR · room publik sementara · relay TURN di balik NAT · image Docker untuk self-hosting",
-        "body": "PairDrop berasal dari <goSnapdrop>Snapdrop</goSnapdrop> dan berperilaku seperti ShareDrop yang diingat orang, dengan tambahan. Perangkat di satu jaringan muncul otomatis; perangkat yang dipasangkan saling menemukan di mana pun; dan room publik sementara berfungsi seperti tombol + di ShareDrop. FAQ-nya jelas soal jalur data: di jaringan yang sama file tidak pernah menyentuh server, dan perangkat terpasang di balik NAT memakai server TURN PairDrop.",
+        "body": "PairDrop berasal dari <goSnapdrop>Snapdrop</goSnapdrop> dan berperilaku seperti ShareDrop yang diingat orang, dengan tambahan. Perangkat di satu jaringan muncul otomatis; perangkat yang dipasangkan saling menemukan di mana pun; dan room publik sementara berfungsi seperti tombol + yang dulu ada di ShareDrop. FAQ-nya jelas soal jalur data: di jaringan yang sama file tidak pernah menyentuh server, dan perangkat terpasang di balik NAT memakai server TURN PairDrop.",
         "cons": "Seperti ShareDrop, kedua perangkat harus online bersamaan dengan tab terbuka, dan transfer lewat TURN lebih lambat daripada transfer langsung."
       },
       "2": {
@@ -184,7 +192,7 @@
     "items": {
       "0": {
         "h": "Room langsung: semua online bersamaan",
-        "b": "Room ShareDrop, room publik PairDrop, dan room lokal BIShare mengharapkan semua orang masuk di waktu yang sama. Cocok saat panggilan video atau di kelas, di mana Anda bisa bilang \"buka sekarang\", dan tidak berguna bagi orang yang baru melihat pesannya nanti."
+        "b": "Room ShareDrop yang lama, room publik PairDrop, dan room lokal BIShare mengharapkan semua orang masuk di waktu yang sama. Cocok saat panggilan video atau di kelas, di mana Anda bisa bilang \"buka sekarang\", dan tidak berguna bagi orang yang baru melihat pesannya nanti."
       },
       "1": {
         "h": "Tautan langsung: hanya pengirim yang menunggu",
@@ -196,7 +204,7 @@
       },
       "3": {
         "h": "Perangkat terpasang: peralatan sendiri di jaringan mana pun",
-        "b": "Pemasangan PairDrop dan Taildrop mengingat perangkat, sehingga HP dan laptop saling menemukan di jaringan mana pun tanpa membuat room baru. Pemasangan cocok untuk dua perangkat harian; Taildrop untuk sekumpulan perangkat yang sudah ada di Tailscale."
+        "b": "Pemasangan PairDrop dan Taildrop mengingat perangkat, sehingga HP dan laptop saling menemukan di jaringan mana pun tanpa membuat room baru. Pemasangan cocok untuk dua perangkat harian; Taildrop untuk sekumpulan perangkat yang sudah ada di Tailscale. sharedrop.io kini juga menautkan perangkat, sampai keduanya tidak bertemu selama 30 hari."
       }
     }
   },
@@ -206,7 +214,7 @@
     "items": {
       "0": {
         "h": "ShareDrop Classic",
-        "b": "Anda butuh Firebase Realtime Database dengan aturan dari repositori, Node dengan Yarn dan Ember CLI, SECRET untuk cookie dan nama room, serta tempat untuk menjalankannya; README memandu lewat Heroku. Firebase adalah layanan Google, jadi ShareDrop yang di-host sendiri tetap bergantung pada pihak ketiga untuk signaling."
+        "b": "Anda butuh Firebase Realtime Database dengan aturan dari repositori, Node dengan Yarn dan Ember CLI, SECRET untuk cookie dan nama room, serta tempat untuk menjalankannya; README memandu lewat Heroku. Firebase adalah layanan Google, jadi ShareDrop yang di-host sendiri tetap bergantung pada pihak ketiga untuk signaling. Halaman sharedrop.io yang sekarang juga terbuka kodenya, tetapi tanpa server pemasangan, jadi salinannya butuh server signaling Anda sendiri."
       },
       "1": {
         "h": "PairDrop",
@@ -254,15 +262,15 @@
     "items": {
       "0": {
         "h": "WebRTC mengenkripsi file saat transit",
-        "b": "ShareDrop, PairDrop, FilePizza, dan ToffeeShare mengirim data lewat WebRTC, yang mengenkripsinya dengan DTLS di antara dua browser. Orang di Wi-Fi kafe tidak bisa membaca file, dan relay TURN meneruskan paket terenkripsi yang tidak bisa dibukanya."
+        "b": "ShareDrop, PairDrop, FilePizza, dan ToffeeShare mengirim data lewat WebRTC, yang mengenkripsinya dengan DTLS di antara dua browser. Orang di Wi-Fi kafe tidak bisa membaca file, dan relay TURN meneruskan paket terenkripsi yang tidak bisa dibukanya. sharedrop.io sama sekali tidak memakai server perantara."
       },
       "1": {
         "h": "Server signaling tetap melihat metadata",
-        "b": "Untuk memperkenalkan dua browser, server mengetahui alamat IP dan waktu tersambungnya, dan di ShareDrop alamat publik Anda menentukan room. FAQ PairDrop menambahkan bahwa Anda tetap harus memercayai servernya dan enkripsi signaling baru direncanakan. Self-hosting memindahkan kepercayaan itu ke Anda."
+        "b": "Untuk memperkenalkan dua browser, server mengetahui alamat IP dan waktu tersambungnya, dan di ShareDrop klasik alamat publik Anda menentukan room. LimeWire menyebut servernya melihat nama perangkat seperti Lime Fox dan data penyambungan, bukan filenya. FAQ PairDrop menambahkan bahwa Anda tetap harus memercayai servernya dan enkripsi signaling baru direncanakan. Self-hosting memindahkan kepercayaan itu ke Anda."
       },
       "2": {
         "h": "Tombol upload adalah model yang berbeda",
-        "b": "Area Upload Files di sharedrop.io menyimpan file di LimeWire, dan tautan BIShare menyimpan salinan terenkripsi selama 6, 12, atau 24 jam. Tautan tersimpan praktis, tetapi baca apa yang disimpan tiap layanan dan berapa lama, dan pilih yang mengenkripsi di perangkat Anda sebelum upload. Di luar browser, <goBestApps>panduan aplikasi berbagi file terbaik</goBestApps> kami menunjukkan layanan mana yang mengenkripsi di perangkat Anda dan mana yang menyimpan salinan terbaca."
+        "b": "\"Bagikan Tautan\" di sharedrop.io menyimpan file di LimeWire selama 3 hari bila Anda tanpa akun, dan tautan BIShare menyimpan salinan terenkripsi selama 6, 12, atau 24 jam. Tautan tersimpan praktis, tetapi baca apa yang disimpan tiap layanan dan berapa lama, dan pilih yang mengenkripsi di perangkat Anda sebelum upload. Di luar browser, <goBestApps>panduan aplikasi berbagi file terbaik</goBestApps> kami menunjukkan layanan mana yang mengenkripsi di perangkat Anda dan mana yang menyimpan salinan terbaca."
       }
     }
   },
@@ -271,7 +279,7 @@
     "items": {
       "0": {
         "q": "Apakah ShareDrop masih berfungsi?",
-        "a": "Ya. sharedrop.io masih aktif, dan menjatuhkan file ke avatar perangkat lain tetap mengirimnya peer-to-peer. Sejak dibeli LimeWire pada 2025, halamannya juga memuat slot iklan dan area Upload Files yang menyimpan file di LimeWire."
+        "a": "Ya. LimeWire mengelola sharedrop.io, dan jalur langsungnya kembali pada November 2026: ketuk perangkat di Wi-Fi Anda, atau tautkan perangkat di tempat lain lewat kode QR atau 6 digit. Hanya yang Anda kirim dengan \"Bagikan Tautan\" yang masuk ke penyimpanan LimeWire."
       },
       "1": {
         "q": "Siapa pemilik ShareDrop sekarang?",
@@ -283,15 +291,15 @@
       },
       "3": {
         "q": "Kenapa ShareDrop tidak melihat perangkat saya yang lain?",
-        "a": "ShareDrop mengelompokkan perangkat berdasarkan alamat IP publik, bukan Wi-Fi. VPN, data seluler, atau gateway lain memberi perangkat alamat berbeda, sehingga masuk room lain. Matikan VPN atau buat room dengan tombol +."
+        "a": "ShareDrop mengelompokkan perangkat berdasarkan alamat IP publik, bukan Wi-Fi. VPN, data seluler, atau gateway lain memberi perangkat alamat berbeda, sehingga masuk room lain. Matikan VPN, atau tekan \"Hubungkan dengan kode\" dan tautkan kedua perangkat."
       },
       "4": {
         "q": "Kenapa orang asing muncul di ShareDrop?",
-        "a": "Kantor, kampus, hotel, dan operator seluler sering berbagi satu IP publik untuk banyak orang, dan ShareDrop memasukkan semua orang di balik alamat itu ke room yang sama. Tidak ada yang bisa mengirimi Anda file tanpa persetujuan Anda."
+        "a": "Kantor, kampus, hotel, dan operator seluler sering berbagi satu IP publik untuk banyak orang, dan ShareDrop memasukkan semua orang di balik alamat itu ke room yang sama. Tidak ada yang bisa mengirimi Anda file tanpa persetujuan Anda. Halaman yang baru juga berhenti menampilkan perangkat bila terlalu banyak yang berbagi satu jaringan."
       },
       "5": {
         "q": "Apakah ShareDrop aman?",
-        "a": "Transfer langsung memakai koneksi WebRTC terenkripsi. Kode situs yang aktif sekarang tidak lagi dipublikasikan dan kini memuat skrip LimeWire, jadi kalau itu penting bagi Anda, pakai alternatif open source atau host ShareDrop Classic sendiri."
+        "a": "Transfer langsung terenkripsi di antara kedua browser, dan pihak penerima harus menerimanya. LimeWire kini mempublikasikan kode halamannya di GitHub, meski server pemasangannya tidak. File yang dikirim dengan \"Bagikan Tautan\" disimpan LimeWire dan terbuka bagi siapa pun yang punya tautannya. Kalau pemiliknya jadi soal bagi Anda, pakai alternatif open source atau host sendiri ShareDrop Classic."
       },
       "6": {
         "q": "Apakah ShareDrop sama dengan Snapdrop?",
@@ -299,7 +307,7 @@
       },
       "7": {
         "q": "Bisakah mengirim lewat ShareDrop ke orang yang sedang offline?",
-        "a": "Tidak. Kedua browser harus terbuka bersamaan. Untuk file yang diambil nanti, pakai tautan tersimpan seperti milik BIShare, yang tersedia 6, 12, atau 24 jam."
+        "a": "Tidak secara langsung: kedua browser harus terbuka di waktu yang sama. \"Bagikan Tautan\" di halaman yang sama mengunggah file ke LimeWire, sampai 4 GB dan 3 hari tanpa akun. Tautan BIShare membawa sampai 100 GB, terenkripsi, selama 6, 12, atau 24 jam."
       },
       "8": {
         "q": "Bisakah saya meng-host ShareDrop sendiri?",
@@ -308,6 +316,10 @@
       "9": {
         "q": "Apakah BIShare gratis?",
         "a": "Ya. BIShare tidak berbayar, menerbitkan kodenya dengan lisensi Apache 2.0, tidak meminta pengirim maupun penerima mendaftar, dan tiap tautan memuat hingga 100 GB selama 6, 12, atau 24 jam."
+      },
+      "10": {
+        "q": "Apakah ShareDrop punya kode QR?",
+        "a": "Ya. Tekan \"Hubungkan dengan kode\" di sharedrop.io dan halamannya menampilkan kode QR di samping kode 6 digit. Pindai dengan kamera perangkat satunya, konfirmasi di sana, dan keduanya saling menemukan dari jaringan mana pun selama 30 hari."
       }
     }
   },

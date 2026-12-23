@@ -9,7 +9,7 @@
     "body": "AirDrop nunca sale del hardware de Apple, y Apple no ofrece una versión web. Quien busca AirDrop online, AirDrop web o una página de AirDrop encuentra un sitio que se abre en dos dispositivos para que un archivo salte de uno a otro. Eso existe, no cuesta nada y le da igual que los dispositivos sean un iPhone, un móvil Android, un PC con Windows, un Mac o un portátil con Linux. <strong>BIShare</strong> lo hace en bishare.app/transfer y aquí mismo, en esta página. Más abajo lo comparamos con otras cuatro herramientas que abrimos y probamos este mes. <highlight>Sin cuenta, sin instalación y sin copia guardada en un servidor.</highlight>",
     "ctaPrimary": "Descargar la app de BIShare"
   },
-  "updated": "Actualizado en octubre de 2026 · Las cinco herramientas se abrieron y probaron el 3 de octubre de 2026",
+  "updated": "Actualizado en diciembre de 2026 · Las cinco herramientas se abrieron y probaron el 3 de octubre de 2026; Snapdrop y ShareDrop se revisaron de nuevo el 23 de diciembre de 2026",
   "disclosure": "BIShare es nuestro, así que lee la clasificación con eso presente. Cada afirmación sobre otra herramienta sale de su propia página o repositorio, y cuando alguna encaja mejor lo decimos.",
   "quick": {
     "title": "Respuesta rápida",
@@ -86,16 +86,16 @@
       "2": {
         "name": "Snapdrop",
         "tag": "La página que popularizó la idea, ahora propiedad de LimeWire",
-        "facts": "snapdrop.net · cualquier navegador · gratis · solo misma red · sin cuenta",
-        "body": "Snapdrop sigue cargando y sigue mostrando los dispositivos de tu red. Su README en GitHub anuncia que LimeWire lo adquirió, y el logotipo de la página en producción se sirve como snapdrop_by_lw.svg. Para dos dispositivos en una Wi-Fi hace lo que siempre hizo. <goSnapdrop>Lo que cambió tras la venta</goSnapdrop> lo tratamos en una página aparte.",
-        "cons": "El código que ejecuta el sitio en producción no está publicado, así que nadie de fuera puede comprobar qué hace hoy. Solo misma red, sin código ni sala para pasar a otra."
+        "facts": "snapdrop.net · cualquier navegador · gratis · misma red, o cualquier red con un código de 6 dígitos · sin cuenta",
+        "body": "Snapdrop muestra los dispositivos de tu red y, desde que LimeWire lo rehízo en noviembre de 2026, conecta otros con un código de 6 dígitos. Su README en GitHub anuncia que LimeWire lo adquirió. Las transferencias directas van de navegador a navegador, y subir a un enlace de LimeWire es un botón aparte. <goSnapdrop>Lo que cambió tras la venta</goSnapdrop> lo tratamos en una página aparte.",
+        "cons": "Las dos páginas tienen que seguir abiertas, y no hay relé para las redes que bloquean la conexión directa. La página muestra anuncios, y su servidor de emparejamiento no está publicado."
       },
       "3": {
         "name": "ShareDrop",
-        "tag": "La misma idea con enlace de sala, también bajo LimeWire",
-        "facts": "sharedrop.io · cualquier navegador · gratis · misma dirección IP pública o enlace de sala · sin cuenta para transferencias directas",
-        "body": "ShareDrop pone en una misma sala a todos los que comparten dirección IP pública, y su botón + crea un enlace de sala que puedes mandar a un dispositivo que esté en otro sitio. Soltar un archivo sobre el avatar de alguien es una transferencia directa. La página tiene además una zona Upload Files, y esa es otra cosa: guarda el archivo en LimeWire. <goSharedrop>Nuestra página sobre ShareDrop</goSharedrop> recoge qué más añadió el nuevo dueño.",
-        "cons": "La propia página avisa de que no funciona con VPN. Carga publicidad, y un botón equivocado manda el archivo a un servidor en vez de al dispositivo que tienes al lado."
+        "tag": "La misma idea con código QR, también bajo LimeWire",
+        "facts": "sharedrop.io · cualquier navegador · gratis · misma red, o cualquier red con un código de 6 dígitos o QR · sin cuenta para transferencias directas",
+        "body": "ShareDrop muestra los dispositivos de tu red, y un código QR o uno de 6 dígitos vincula durante 30 días uno que esté en otro sitio. Tocar un dispositivo es una transferencia directa. «Compartir enlace» es otra cosa: sube el archivo a LimeWire, que lo guarda 3 días si no tienes cuenta. <goSharedrop>Nuestra página sobre ShareDrop</goSharedrop> recoge qué más ha cambiado.",
+        "cons": "La página dice que una VPN suele bloquear las transferencias directas. Carga publicidad, y «Compartir enlace» manda el archivo a un servidor en vez de al dispositivo que tienes al lado."
       },
       "4": {
         "name": "AirDrop Web",
@@ -124,7 +124,7 @@
       "r4": "Código abierto de la página que estás usando",
       "r5": "También tiene apps nativas para móvil y ordenador"
     },
-    "note": "Comprobado el 3 de octubre de 2026 abriendo cada sitio y leyendo su repositorio cuando existe. PairDrop cruza redes con un código de emparejamiento de 6 dígitos o una sala pública de 5 letras, ShareDrop con un enlace de sala y BIShare con un código de 6 caracteres. La zona Upload Files de ShareDrop es el servicio de almacenamiento de LimeWire, no parte de la transferencia directa, por lo que no cuenta como recoger después. Snapdrop y ShareDrop pertenecen a LimeWire y el código de sus páginas en producción no está publicado. No encontramos ningún repositorio público de AirDrop Web, y su página solo describe transferencias en la misma red. La aplicación web y las apps de BIShare tienen licencia Apache 2.0 en GitHub; su servidor de API no es público."
+    "note": "Comprobado el 3 de octubre de 2026 abriendo cada sitio y leyendo su repositorio cuando existe; Snapdrop y ShareDrop, otra vez el 23 de diciembre de 2026. PairDrop cruza redes con un código de emparejamiento de 6 dígitos o una sala pública de 5 letras, Snapdrop y ShareDrop con un código de 6 dígitos y BIShare con un código de 6 caracteres. En Snapdrop y ShareDrop, recoger después significa «Compartir enlace», una subida que LimeWire guarda 3 días sin cuenta. LimeWire es dueño de ambos y publica el código de sus páginas, pero no el servidor de emparejamiento. No encontramos ningún repositorio público de AirDrop Web, y su página solo describe transferencias en la misma red. La aplicación web y las apps de BIShare tienen licencia Apache 2.0 en GitHub; su servidor de API no es público."
   },
   "steps": {
     "title": "AirDrop online con BIShare, paso a paso",
@@ -157,7 +157,7 @@
       },
       "1": {
         "h": "Una VPN o los datos móviles sitúan el dispositivo en otra parte",
-        "b": "El descubrimiento agrupa los dispositivos por la dirección que ve el servidor. Un portátil con VPN, o un móvil que ha pasado sin avisar a datos móviles, muestra otra dirección y cae en otra lista. La propia página de ShareDrop advierte de que no funciona con VPN. Desactiva la VPN o empareja por código."
+        "b": "El descubrimiento agrupa los dispositivos por la dirección que ve el servidor. Un portátil con VPN, o un móvil que ha pasado sin avisar a datos móviles, muestra otra dirección y cae en otra lista. La propia página de ShareDrop dice que una VPN suele bloquear las transferencias directas. Desactiva la VPN o empareja por código."
       },
       "2": {
         "h": "Aparecen desconocidos en la lista",
@@ -247,7 +247,7 @@
       },
       "2": {
         "q": "¿El AirDrop online es gratis?",
-        "a": "Las cinco herramientas de esta página son gratuitas. BIShare y PairDrop son de código abierto, y enviar con ellos no tiene plan de pago. Snapdrop y ShareDrop también son gratuitas, aunque ahora pertenecen a LimeWire y ShareDrop muestra publicidad."
+        "a": "Las cinco herramientas de esta página son gratuitas. BIShare y PairDrop son de código abierto, y enviar con ellos no tiene plan de pago. Snapdrop y ShareDrop también son gratuitas, aunque pertenecen a LimeWire y llevan publicidad."
       },
       "3": {
         "q": "¿Funciona el AirDrop online entre iPhone y Android?",
@@ -255,11 +255,11 @@
       },
       "4": {
         "q": "¿Tienen que estar los dos dispositivos en la misma Wi-Fi?",
-        "a": "Para el descubrimiento automático, sí. Para conectar entre dos redes necesitas una herramienta con código o sala: BIShare usa un código de 6 caracteres, PairDrop un código de emparejamiento de 6 dígitos o una sala de 5 letras, y ShareDrop un enlace de sala. Snapdrop y AirDrop Web solo funcionan en una misma red."
+        "a": "Para el descubrimiento automático, sí. Para conectar entre dos redes necesitas una herramienta con código o sala: BIShare usa un código de 6 caracteres, PairDrop un código de emparejamiento de 6 dígitos o una sala de 5 letras, y Snapdrop y ShareDrop un código de 6 dígitos. AirDrop Web solo funciona en una misma red."
       },
       "5": {
         "q": "¿A dónde van mis archivos cuando uso AirDrop online?",
-        "a": "En una transferencia directa van de un navegador al otro, cifrados, y ningún servidor guarda copia. La excepción es cualquier botón de subida: la zona Upload Files de ShareDrop almacena el archivo en LimeWire, y un enlace de BIShare guarda una copia cifrada hasta 24 horas."
+        "a": "En una transferencia directa van de un navegador al otro, cifrados, y ningún servidor guarda copia. La excepción es cualquier botón de subida: «Compartir enlace» en Snapdrop y ShareDrop almacena el archivo en LimeWire, y un enlace de BIShare guarda una copia cifrada hasta 24 horas."
       },
       "6": {
         "q": "¿Hay un límite de tamaño de archivo?",

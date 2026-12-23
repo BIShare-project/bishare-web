@@ -45,7 +45,7 @@ import { ArrowRight } from "@/ui/icons";
 
 const SLUG = "/airdrop-online";
 const NS = "airdropOnline";
-const LAST_UPDATED = "2026-10-03";
+const LAST_UPDATED = "2026-12-23";
 
 const QUICK_ITEMS = ["0", "1", "2", "3", "4"] as const;
 const REALITY_ITEMS = ["0", "1", "2"] as const;
@@ -59,7 +59,8 @@ const SECURITY_ITEMS = ["0", "1", "2"] as const;
 const FAQ_ITEMS = ["0", "1", "2", "3", "4", "5", "6", "7", "8", "9"] as const;
 
 /* Comparison truth table. Columns: BIShare · PairDrop · Snapdrop · ShareDrop
-   · AirDrop Web, checked on 3 October 2026 by opening each site;
+   · AirDrop Web, checked on 3 October 2026 by opening each site, Snapdrop
+   and ShareDrop again on 23 December 2026 after LimeWire rebuilt them;
    table.note carries the conditions behind the ticks and crosses. */
 const APPS = ["bishare", "pairdrop", "snapdrop", "sharedrop", "airdropweb"] as const;
 
@@ -68,9 +69,9 @@ const ROWS: Array<{ id: string; v: boolean[] }> = [
   // · collect later · running code published · native apps too
   { id: "r0", v: [true, true, true, true, true] },
   { id: "r1", v: [true, true, true, true, true] },
-  { id: "r2", v: [true, true, false, true, false] },
-  { id: "r3", v: [true, false, false, false, false] },
-  { id: "r4", v: [true, true, false, false, false] },
+  { id: "r2", v: [true, true, true, true, false] },
+  { id: "r3", v: [true, false, true, true, false] },
+  { id: "r4", v: [true, true, true, true, false] },
   { id: "r5", v: [true, false, false, false, false] },
 ];
 

@@ -9,7 +9,7 @@
     "body": "AirDrop 從不離開 Apple 的硬體，Apple 也沒有推出網頁版。搜尋 AirDrop 線上版、網頁版 AirDrop 或 AirDrop 網站，找到的其實是一個頁面：在兩台裝置上開啟它，檔案就能從一台跳到另一台。這種工具確實存在，而且免費，不管裝置是 iPhone、Android 手機、Windows 電腦、Mac 還是 Linux 筆電。<strong>BIShare</strong> 在 bishare.app/transfer 提供這項功能，也可以直接在本頁使用。下文把它和我們本月開啟並試用過的另外四款工具做了比較。<highlight>不用帳號，不用安裝，伺服器上不留副本。</highlight>",
     "ctaPrimary": "取得 BIShare App"
   },
-  "updated": "2026 年 10 月更新 · 五款工具皆於 2026 年 10 月 3 日開啟並試用",
+  "updated": "2026 年 12 月更新 · 五款工具皆於 2026 年 10 月 3 日開啟並試用，Snapdrop 和 ShareDrop 於 2026 年 12 月 23 日再次查核",
   "disclosure": "BIShare 是我們自己的產品，閱讀排名時請把這一點考慮進去。關於其他工具的每一項說法都來自它自己的頁面或程式碼儲存庫，哪一款更合適，我們會直說。",
   "quick": {
     "title": "簡短回答",
@@ -86,16 +86,16 @@
       "2": {
         "name": "Snapdrop",
         "tag": "讓這個構想流行起來的頁面，現歸 LimeWire 所有",
-        "facts": "snapdrop.net · 任何瀏覽器 · 免費 · 僅限同一網路 · 不需帳號",
-        "body": "Snapdrop 仍然打得開，仍然會顯示你網路中的裝置。它的 GitHub README 宣布已被 LimeWire 收購，線上頁面的標誌以 snapdrop_by_lw.svg 的檔名提供。對於同一 Wi-Fi 下的兩台裝置，它的表現一如往常。<goSnapdrop>出售之後發生了哪些變化</goSnapdrop>，我們另有一頁說明。",
-        "cons": "線上網站執行的程式碼沒有公開，外人無法查證它現在做了什麼。僅限同一網路，沒有可以跨到另一個網路的代碼或房間。"
+        "facts": "snapdrop.net · 任何瀏覽器 · 免費 · 同一網路，或用 6 位數代碼連接任何網路 · 不需帳號",
+        "body": "Snapdrop 會顯示你網路中的裝置，自從 LimeWire 在 2026 年 11 月重做之後，還能用 6 位數代碼連接其他裝置。它的 GitHub README 宣布已被 LimeWire 收購。直接傳輸從瀏覽器到瀏覽器，上傳成 LimeWire 連結則是另一個按鈕。<goSnapdrop>出售之後發生了哪些變化</goSnapdrop>，我們另有一頁說明。",
+        "cons": "兩邊的頁面都得開著，而且對於擋住直連的網路沒有中繼可用。頁面上有廣告，它的配對伺服器也沒有公開。"
       },
       "3": {
         "name": "ShareDrop",
-        "tag": "同樣的構想加上房間連結，同樣屬於 LimeWire",
-        "facts": "sharedrop.io · 任何瀏覽器 · 免費 · 相同的公共 IP 位址，或房間連結 · 直接傳輸不需帳號",
-        "body": "ShareDrop 把公共 IP 位址相同的所有人放進同一個房間，它的 + 按鈕會產生一個房間連結，可以傳給別處的裝置。把檔案拖到某人的頭像上是直接傳輸。頁面上還有一個 Upload Files 區域，那是另一回事：它把檔案存到 LimeWire。新東家還加了什麼，見<goSharedrop>我們的 ShareDrop 頁面</goSharedrop>。",
-        "cons": "頁面自己提醒，使用 VPN 時無法運作。它會載入廣告，而且按錯一個按鈕，檔案就會送往伺服器，而不是你身邊的裝置。"
+        "tag": "同樣的構想加上 QR code，同樣屬於 LimeWire",
+        "facts": "sharedrop.io · 任何瀏覽器 · 免費 · 同一網路，或用 6 位數代碼、QR code 連接任何網路 · 直接傳輸不需帳號",
+        "body": "ShareDrop 會列出你網路中的裝置，QR code 或 6 位數代碼則可以把別處的裝置連結 30 天。點裝置就是直接傳輸。「Share a Link」是另一回事：它把檔案上傳到 LimeWire，沒有帳號時保存 3 天。還有哪些變化，見<goSharedrop>我們的 ShareDrop 頁面</goSharedrop>。",
+        "cons": "頁面自己寫明，VPN 通常會擋住直接傳輸。它會載入廣告，而且「Share a Link」會把檔案送往伺服器，而不是你身邊的裝置。"
       },
       "4": {
         "name": "AirDrop Web",
@@ -124,7 +124,7 @@
       "r4": "你正在使用的頁面程式碼是開源的",
       "r5": "另有手機和電腦的原生 App"
     },
-    "note": "2026 年 10 月 3 日查證：逐一開啟每個網站，有程式碼儲存庫的也讀了儲存庫。PairDrop 透過 6 位數配對碼或 5 個字母的公開房間跨網路，ShareDrop 透過房間連結，BIShare 透過 6 碼代碼。ShareDrop 的 Upload Files 區域是 LimeWire 的儲存服務，不屬於直接傳輸，因此不算作稍後領取。Snapdrop 和 ShareDrop 歸 LimeWire 所有，它們線上頁面背後的程式碼沒有公開。我們沒有找到 AirDrop Web 的公開儲存庫，它的頁面只描述了同一網路內的傳輸。BIShare 的網頁應用程式和各平台 App 在 GitHub 上以 Apache 2.0 授權開源；它的 API 伺服器不公開。"
+    "note": "2026 年 10 月 3 日查證：逐一開啟每個網站，有程式碼儲存庫的也讀了儲存庫；Snapdrop 和 ShareDrop 於 2026 年 12 月 23 日再次查核。PairDrop 透過 6 位數配對碼或 5 個字母的公開房間跨網路，Snapdrop 和 ShareDrop 透過 6 位數代碼，BIShare 透過 6 碼代碼。在 Snapdrop 和 ShareDrop 上，稍後領取指的是「Share a Link」，即上傳到 LimeWire、免帳號保存 3 天的檔案。兩者都歸 LimeWire 所有，它公開了頁面程式碼，但沒有公開配對伺服器。我們沒有找到 AirDrop Web 的公開儲存庫，它的頁面只描述了同一網路內的傳輸。BIShare 的網頁應用程式和各平台 App 在 GitHub 上以 Apache 2.0 授權開源；它的 API 伺服器不公開。"
   },
   "steps": {
     "title": "用 BIShare 實現 AirDrop 線上版，分步說明",
@@ -157,7 +157,7 @@
       },
       "1": {
         "h": "VPN 或行動數據會讓裝置看起來在別處",
-        "b": "裝置探索是依伺服器看到的位址分組的。掛著 VPN 的筆電，或者悄悄切到行動數據的手機，會顯示另一個位址，落到另一份清單裡。ShareDrop 自己的頁面就提醒，使用 VPN 時無法運作。關掉 VPN，或者用代碼配對。"
+        "b": "裝置探索是依伺服器看到的位址分組的。掛著 VPN 的筆電，或者悄悄切到行動數據的手機，會顯示另一個位址，落到另一份清單裡。ShareDrop 自己的頁面就寫明，VPN 通常會擋住直接傳輸。關掉 VPN，或者用代碼配對。"
       },
       "2": {
         "h": "清單裡出現陌生人",
@@ -247,7 +247,7 @@
       },
       "2": {
         "q": "AirDrop 線上版免費嗎？",
-        "a": "本頁的五款工具都免費。BIShare 和 PairDrop 是開源的，傳送沒有付費方案。Snapdrop 和 ShareDrop 也免費，不過現在都屬於 LimeWire，ShareDrop 還會顯示廣告。"
+        "a": "本頁的五款工具都免費。BIShare 和 PairDrop 是開源的，傳送沒有付費方案。Snapdrop 和 ShareDrop 也免費，不過都屬於 LimeWire，也都帶有廣告。"
       },
       "3": {
         "q": "AirDrop 線上版能在 iPhone 和 Android 之間使用嗎？",
@@ -255,11 +255,11 @@
       },
       "4": {
         "q": "兩台裝置必須在同一個 Wi-Fi 下嗎？",
-        "a": "自動探索需要這樣。要跨兩個網路連線，需要有代碼或房間的工具：BIShare 用 6 碼代碼，PairDrop 用 6 位數配對碼或 5 個字母的房間，ShareDrop 用房間連結。Snapdrop 和 AirDrop Web 只能在同一個網路內運作。"
+        "a": "自動探索需要這樣。要跨兩個網路連線，需要有代碼或房間的工具：BIShare 用 6 碼代碼，PairDrop 用 6 位數配對碼或 5 個字母的房間，Snapdrop 和 ShareDrop 用 6 位數代碼。AirDrop Web 只能在同一個網路內運作。"
       },
       "5": {
         "q": "使用 AirDrop 線上版時，我的檔案去了哪裡？",
-        "a": "直接傳輸時，檔案加密後從一個瀏覽器到另一個瀏覽器，沒有伺服器保留副本。例外是各種上傳按鈕：ShareDrop 的 Upload Files 區域會把檔案存到 LimeWire，BIShare 連結會保存一份加密副本，最長 24 小時。"
+        "a": "直接傳輸時，檔案加密後從一個瀏覽器到另一個瀏覽器，沒有伺服器保留副本。例外是各種上傳按鈕：Snapdrop 和 ShareDrop 的「Share a Link」會把檔案存到 LimeWire，BIShare 連結會保存一份加密副本，最長 24 小時。"
       },
       "6": {
         "q": "檔案大小有限制嗎？",
